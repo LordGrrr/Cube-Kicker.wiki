@@ -1,1 +1,1 @@
-[Claude Lévi-Strauss](https://fr.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
+Référence: [Claude Lévi-Strauss](https://fr.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
