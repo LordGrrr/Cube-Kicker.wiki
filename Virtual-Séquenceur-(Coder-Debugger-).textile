@@ -1,4 +1,6 @@
 ### Virtual Canvas: SlotA + SlotB = SlotC
+
+
 a => 1
 b => 2
 c => 3
