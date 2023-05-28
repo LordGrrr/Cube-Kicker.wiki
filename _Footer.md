@@ -1,2 +1,1 @@
-### Je mets un pied parce que cela est possible.
-### Voilà pourquoi.
+### Psychée engendre la pensée, qui fait l'Amour à la psyché, qui engendre les idées, qui nourrissent la pensée, …
