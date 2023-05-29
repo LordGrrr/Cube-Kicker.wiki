@@ -1,15 +1,9 @@
 ### Virtual Canvas: SlotA + SlotB = SlotC
 * SlotA and SlotB maxValue = 2
 * SlotC maxValue = 4
+***
 SlodMode (associatif '+')
 ***
-* a => 1
-* b => 2
-* c => 3
-* d => 4
-
-
-
 10 Combinaisons possibles:
 `1 + 1 = 1`
 `1 + 1 = 2`
