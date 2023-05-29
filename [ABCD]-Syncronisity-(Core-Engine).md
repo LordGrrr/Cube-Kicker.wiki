@@ -1,1 +1,4 @@
-To do
+One shot
+aSync
+Sync
+dSync
