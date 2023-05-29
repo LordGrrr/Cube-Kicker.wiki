@@ -3,6 +3,7 @@
 # Welcome to the Cube-Kicker wiki!
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
 * Ton tube: https://fb.watch/kQhSwhuo8S/
+* _(oops! dyslexia detected)_
 
 ### Concept Game
 No tutorial, no predetermination purpose.
