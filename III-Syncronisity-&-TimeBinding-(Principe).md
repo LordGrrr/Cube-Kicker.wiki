@@ -1,6 +1,6 @@
 ## Core Engine
 ### Fonction de syncronisation
-
+Mise en relation **holistique**.
 1. **OneShot**
 2. **22 seed** [(John ConWay. Section Look'n'Say)](https://en.wikipedia.org/wiki/Look-and-say_sequence)
 3. **aSync**
