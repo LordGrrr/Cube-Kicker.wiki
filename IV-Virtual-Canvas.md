@@ -1,5 +1,5 @@
 # Coder & Debugger
-### Virtual Canvas: [SlotA] [+] [SlotB] [=] [SlotC]
+### Virtual Canvas: [SlotA](1) [+](2) [SlotB](3) [=](4) [SlotC](5)
 * SlotA and SlotB maxValue = 2
 * SlotC maxValue = 4
 ***
