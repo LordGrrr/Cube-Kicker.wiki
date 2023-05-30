@@ -1,7 +1,7 @@
 ### Core Engine
 
 1. One shot
-1. 22 seed (c.f.: John ConWay Look'n'Say)
+1. 22 seed [(c.f.: John ConWay. Section Look'n'Say)](https://en.wikipedia.org/wiki/John_Horton_Conway)
 1. aSync
 1. Sync
 1. dSync
