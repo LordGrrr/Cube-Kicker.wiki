@@ -2,11 +2,11 @@
 * SlotA and SlotB maxValue = 2
 * SlotC maxValue = 4
 ***
-### SlotMode:
-* associative '+' for integration to the CoreEngine
-* Dissociative '-' for analyse (Representaton).
+### Slot Mode:
+* Associative '+' for integration to the Core-engine
+* Dissociative '-' for analyse (Representation).
 ***
-10 Combinaisons possibles:
+10 possible combinations:
 `1 + 1 => 1`
 `1 + 1 => 2`
 `2 + 1 => 1`
