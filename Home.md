@@ -7,3 +7,4 @@
 
 ### Concept Game
 No tutorial, no predetermination purpose.
+### Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte.
