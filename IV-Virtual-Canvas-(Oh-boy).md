@@ -14,7 +14,7 @@ Associative Mode: 10 possible combinations:
 * `1 + 2 => 1` Free
 * `2 + 1 => 3` Addition
 * `1 + 2 => 3` Addition
-* `2 + 2 => 1` Free
+* `2 + 2 => 1` OneShot
 * `2 + 2 => 2` Free
 * `2 + 2 => 3` Free
 * `2 + 2 => 4` Addition
