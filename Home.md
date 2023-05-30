@@ -6,5 +6,5 @@
 * _(oops! dyslexia detected)_
 
 ### Concept Game
-No tutorial, no predetermination purpose.
+No tutorial, no predetermination purpose. Like Mother Nature, Cube-Kicker is an OpenSource project wher you take what you want in it and do your shit else where.
 ### Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte.
