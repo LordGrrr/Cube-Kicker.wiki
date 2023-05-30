@@ -8,13 +8,13 @@
 * Dissociative '-' for analyse (representation) fitting function (fonction raccord).
 ***
 Associative Mode: 10 possible combinations:
-* `1 + 1 => 1` OneShot
+* `1 + 1 => 1` OneShot `XnOR` Manual
 * `1 + 1 => 2` Addition
 * `2 + 1 => 1` Free
 * `1 + 2 => 1` Free
 * `2 + 1 => 3` Addition
 * `1 + 2 => 3` Addition
-* `2 + 2 => 1` OneShot
+* `2 + 2 => 1` OneShot `XnOR` Auto
 * `2 + 2 => 2` Free
 * `2 + 2 => 3` Free
 * `2 + 2 => 4` Addition
