@@ -5,5 +5,5 @@ Mise en relation **holistique**.
 2. **22 seed** [(John ConWay. Section Look'n'Say)](https://en.wikipedia.org/wiki/Look-and-say_sequence)
 3. **aSync**
 4. **Sync** might be Xand `XnOR`
-5. **dSync** `OR` **NOT** (Conditionnal state before integretion. Meaning no reverse.)
+5. **dSync** `OR` **NOT** (Conditionnal state before integretion. Meaning no reverse c.f.:Principle of causality)
 
