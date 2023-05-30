@@ -20,3 +20,11 @@ Associative Mode: 10 possible combinations:
 
 ![image](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/67643cdc-25cc-45b6-9231-6da0a8c4bccf)
 
+***
+Dissociative Mode:
+1! => 1 **(Bingo alias OneShot)**
+1! + 1! => 2
+(1 + 1)! => 4
+2! + 2! => 8
+(2 + 2)! = > 24
+
