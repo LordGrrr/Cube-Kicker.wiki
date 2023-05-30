@@ -5,7 +5,7 @@
 ***
 ### Slot Mode:
 * Associative '+' for integration to the Core-engine
-* Dissociative '-' for analyse (representation).
+* Dissociative '-' for analyse (representation) fitting function (fonction raccord).
 ***
 Associative Mode: 10 possible combinations:
 * `1 + 1 => 1`
