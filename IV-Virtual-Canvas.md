@@ -23,7 +23,7 @@ Associative Mode: 10 possible combinations:
 
 ***
 Dissociative Mode: 5 possible combinations:
-* `1! => 1 **Bingo alias [One Shot](https://github.com/LordGrrr/Cube-Kicker/wiki/III-Syncronisity)**`
+* `1! => 1` **Bingo alias [One Shot](https://github.com/LordGrrr/Cube-Kicker/wiki/III-Syncronisity)**
 * `1! + 1! => 2`
 * `(1 + 1)! => 4`
 * `2! + 2! => 8`
