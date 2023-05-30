@@ -22,7 +22,7 @@ Associative Mode: 10 possible combinations:
 
 ***
 Dissociative Mode: 5 possible combinations:
-* `1! => 1 **(Bingo alias OneShot)**`
+* `1! => 1 **(Bingo alias [One Shot](WikiPage))**`
 * `1! + 1! => 2`
 * `(1 + 1)! => 4`
 * `2! + 2! => 8`
