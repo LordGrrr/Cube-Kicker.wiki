@@ -3,7 +3,7 @@
 # Welcome to the Cube-Kicker wiki!
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
 * Ton tube: https://fb.watch/kQhSwhuo8S/
-* _(oops! dyslexia detected)_
+* _(oops! dyslexia detected)_ https://youtu.be/J0objyJ6628
 
 ### Concept Game
 No tutorial, no predetermination purpose. Like Mother-Nature, Cube-Kicker is an OpenSource project where you take what you want in it and do your own shit else where.
