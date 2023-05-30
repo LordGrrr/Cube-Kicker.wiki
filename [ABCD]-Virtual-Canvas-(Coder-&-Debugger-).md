@@ -3,8 +3,8 @@
 * SlotC maxValue = 4
 ***
 ### SlotMode:
-Associatif '+' for integration.
-Dissociation '-' for analyse.
+* associative '+' for integration.
+* Dissociative '-' for analyse.
 ***
 10 Combinaisons possibles:
 `1 + 1 => 1`
