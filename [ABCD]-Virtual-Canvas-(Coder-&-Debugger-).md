@@ -2,7 +2,9 @@
 * SlotA and SlotB maxValue = 2
 * SlotC maxValue = 4
 ***
-SlodMode (associatif '+')
+### SlotMode:
+Associatif '+' for integration.
+Dissociation '-' for analyse.
 ***
 10 Combinaisons possibles:
 `1 + 1 => 1`
