@@ -1,4 +1,4 @@
-Référence: [Alfred Korzybski](https://fr.wikipedia.org/wiki/Alfred_Korzybski)
+Référence: [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 
 
 
