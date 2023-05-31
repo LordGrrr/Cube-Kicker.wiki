@@ -7,8 +7,8 @@
 
 ***
 ### Function slots are:
-* Associative '+' for integration to the Core-engine state.
-* Differential '+' for analyse (representation) and to be apply on the fitting function (Time-Binding).
+* Associative for integration to the Core-engine state.
+* Differential for analyzes (representation) and to be apply on the fitting function (Time-Binding).
 ***
 Associative Mode: 10 possible combinations for level 2:
 * `1 thing  + 1 thing  => 1 thing  ` OneShot `XnOR Manual`
@@ -25,12 +25,12 @@ Associative Mode: 10 possible combinations for level 2:
 ![image](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/67643cdc-25cc-45b6-9231-6da0a8c4bccf)
 
 ***
-Dissociative Mode: 4 possible combinations for all levels:
+Differential Mode: 4 possible combinations for all levels:
 * ` 1! + 1!  => 2`
 * `(1  + 1)! => 2`
 * ` 2! + 2!  => 4`
 * `(2  + 2)! => 24`
-***
+
 To do: 
 * 2 + 2 = 4 `manuel`
 * 2 * 2 = 4 `semi-automatique`
