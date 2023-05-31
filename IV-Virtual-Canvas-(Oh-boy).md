@@ -3,7 +3,7 @@
 ### Virtual Canvas is made of 5 Slots  only [ABCDE]
 ### Data slots are [ACE] and function slots are [BD] where slot [E] is the resultant.
 * Data slots maximum value is 1 thing for level 1, 2 things for level 2, 3 things for level 3 and 4 things for level 4 _should be simple..._
-* Function maximum value  is  factorial of player level.
+* Function slots maximum value  is  factorial of player level.
 
 ***
 ### Function slots are:
