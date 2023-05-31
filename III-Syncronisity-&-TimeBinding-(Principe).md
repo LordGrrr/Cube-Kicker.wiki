@@ -6,7 +6,7 @@ Mise en relation **holistique**.
 2. **OneShot**
 3. **aSync**
 4. **Sync** might be Xand `XnOR` 
-5. **dSync** `OR` **NOT** (Conditional state before integration. c.f.:Principle of causality. Last chance before not editable.)
+5. **dSync** `OR` **NOT** (Conditional state before integration is the last chance before not editable. _Principle of causality_)
 
 ***
 **Anti-Sync is auto-integrated, meaning what ever.**
