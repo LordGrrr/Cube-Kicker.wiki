@@ -30,4 +30,5 @@ Dissociative Mode: 4 possible combinations for all levels:
 * `(1  + 1)! => 2`
 * ` 2! + 2!  => 4`
 * `(2  + 2)! => 24`
-
+***
+To do: 2 + 2 = 2 x 2 = 2²
