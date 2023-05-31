@@ -1,16 +1,16 @@
 # Coder & Debugger
 ### Player level 1 to 4 (Warning: Any player can be downgraded and reach the OOPS level (zero))
-### Virtual Canvas: 5 Slots [ABCDE]
+### Virtual Canvas is made of 5 Slots  only [ABCDE]
 ### Data slots are [ACE]
-* Data slots maximum value is 1 thing for level 1. 2 things for level 2. 3 things for level 3 and 4 things for level 4)
+* Data slots maximum value is 1 thing for level 1. 2 things for level 2. 3 things for level 3 and 4 things for level 4) _should be simple..._
 ### Functions slots are [E] (resultant)
 * Function maximum value  is  factorial of player level.
 ***
-### Slot Mode:
-* Associative '+' for integration to the Core-engine
-* Dissociative '-' for analyse (representation) fitting function (fonction raccord).
+### Function slots are:
+* Associative '+' for integration to the Core-engine state.
+* Dissociative '-' for analyse (representation) and to be apply on the fitting function (Time-Binding).
 ***
-Associative Mode: 10 possible combinations for lvl2:
+Associative Mode: 10 possible combinations for level 2:
 * `1 thing  + 1 thing  => 1 thing  ` OneShot `XnOR Manual`
 * `1 thing  + 1 thing  => 2 things ` Addition
 * `2 things + 1 thing  => 1 things ` Free
@@ -25,7 +25,7 @@ Associative Mode: 10 possible combinations for lvl2:
 ![image](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/67643cdc-25cc-45b6-9231-6da0a8c4bccf)
 
 ***
-Dissociative Mode: 5 possible combinations:
+Dissociative Mode: 5 possible combinations for all levels:
 * `1! => 1` Bingo alias OneShot
 * `1! + 1! => 2`
 * `(1 + 1)! => 2`
