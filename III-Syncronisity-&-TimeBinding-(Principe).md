@@ -9,5 +9,5 @@ Mise en relation **holistique**.
 5. **dSync** `OR` **NOT** (Conditional state before integration. c.f.:Principle of causality)
 
 ***
-Anti-Sync is auto-integrated, meaning what ever.**
+**Anti-Sync is auto-integrated, meaning what ever.**
 
