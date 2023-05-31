@@ -1,7 +1,7 @@
 # Coder & Debugger
 ### Virtual Canvas: 1:|SlotA| 2:|+| 3:|SlotB| 4:|=| 5:|SlotC|
 * SlotA and SlotB maxValue = (lvl1 = 1 thing, lvl2 = 2 things, lvl3 = 3 things, lvl4 = 4 things )
-* SlotC maxValue = (lvl1 = 1 thing, lvl2 = 4 things, lvl3 = 6 things, lvl4 = 24 things ) `lvl!`
+* SlotC maxValue = (lvl1 = 1 thing, lvl2 = 4 things, lvl3 = 6 things, lvl4 = 24 things ) `lvl_maxValue!`
 ***
 ### Slot Mode:
 * Associative '+' for integration to the Core-engine
