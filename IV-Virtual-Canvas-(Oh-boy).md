@@ -1,5 +1,5 @@
 # Coder & Debugger
-### Player level 1 to 4 (Warning: Any player can be downgraded and reach the oops level (zero))
+### Player level 1 to 4 (Warning: Any player can be downgraded and reach the OOPS level (zero))
 ### Virtual Canvas: 5 Slots [ABCDE]
 ### Data slots are [ACE]
 * Data slots maximum value is 1 thing for level 1. 2 things for level 2. 3 things for level 3 and 4 things for level 4)
