@@ -31,4 +31,7 @@ Dissociative Mode: 4 possible combinations for all levels:
 * ` 2! + 2!  => 4`
 * `(2  + 2)! => 24`
 ***
-To do: 2 + 2 = 2 x 2 = 2² = 4
+To do: 
+* 2 + 2 = 4 `manuel`
+* 2 + 2 = 4 `semi-automatique`
+* 2² = 4 `automatique`
