@@ -8,7 +8,7 @@
 ***
 ### Function slots are:
 * Associative '+' for integration to the Core-engine state.
-* Dissociative '-' for analyse (representation) and to be apply on the fitting function (Time-Binding).
+* Differential'+' for analyse (representation) and to be apply on the fitting function (Time-Binding).
 ***
 Associative Mode: 10 possible combinations for level 2:
 * `1 thing  + 1 thing  => 1 thing  ` OneShot `XnOR Manual`
