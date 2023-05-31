@@ -1,6 +1,8 @@
 **DISCLAMER/WARNING:**
 **Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
 # Welcome to the Cube-Kicker wiki!
+Cube-Kicker belongs to the **manufactured intelligence** field.
+
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
 * Ton tube: https://fb.watch/kQhSwhuo8S/
 * _(oops! dyslexia detected)_ https://youtu.be/J0objyJ6628
