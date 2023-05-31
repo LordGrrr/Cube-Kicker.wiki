@@ -1,7 +1,10 @@
 # Coder & Debugger
-### Virtual Canvas: A:|SlotA| B:|+| C:|SlotB| D:|=| E:|SlotC|
-* SlotA and SlotB maxValue = (lvl1 = 1 thing, lvl2 = 2 things, lvl3 = 3 things, lvl4 = 4 things )
-* SlotC maxValue = (lvl1 = 1 thing, lvl2 = 4 things, lvl3 = 6 things, lvl4 = 24 things ) `lvl_maxValue!`
+## Player level 1 to 4
+### Virtual Canvas: 5 Slots [ABCDE]
+### Data slots are [ACE]
+* Data slots maximum value is 1 thing for level 1. 2 things for level 2. 3 things for level 3 and 4 things for level 4)
+### Functions slots are [E] (resultant)
+* Function maximum  is  factorial of Data 
 ***
 ### Slot Mode:
 * Associative '+' for integration to the Core-engine
