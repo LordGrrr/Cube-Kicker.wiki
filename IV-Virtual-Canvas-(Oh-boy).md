@@ -36,4 +36,4 @@ To do:
 * 2 * 2 = 4 `semi-automatique`
 * 2²    = 4 `automatique`
 
-* A:What_ever B:* C:(-1) D:= E:mon cul. Sous entendu C = A:( B:- C:1 D:) | Oops, pas de résultante [E]!
+* A:[What_ever] B:[*] C:[(-1)] D:[=] E:[mon cul]. Sous entendu C = A:[(] B:[-] C:[] D:[)] | Oops, pas de résultante [E]!
