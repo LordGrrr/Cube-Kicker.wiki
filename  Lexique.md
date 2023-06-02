@@ -8,4 +8,4 @@ Meaning no reverse (that the way it is).
 
 ### Holographique (fr)
 
-### Holomorphique (en)
+### Holomorphique (fr)
