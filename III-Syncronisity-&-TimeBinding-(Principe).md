@@ -11,3 +11,5 @@ Mise en relation **holistique**.
 ***
 **Anti-Sync is auto-integrated, meaning what ever.**
 
+**OneShot types:** `firstShot` `mainShot ` `secondShot` `222222222222222222222222222...` alias carrier wave
+
