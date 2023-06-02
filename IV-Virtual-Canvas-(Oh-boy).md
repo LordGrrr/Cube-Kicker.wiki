@@ -26,6 +26,7 @@ Associative Mode: 10 possible combinations for level 2:
 
 ***
 Differential Mode: 4 possible combinations for all levels:
+*
 * ` 1! + 1!  => 2 things`
 * `(1  + 1)! => 2 things`
 * ` 2! + 2!  => 4 things`
