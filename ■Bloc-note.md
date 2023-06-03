@@ -4,7 +4,11 @@
 
 * Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe.
 
+***
+
 * A: Je t'en l'oreille
 * je tente de percevoir
 * je 'ai du mal à rendre cohérent (oops inv psyché/conscience)
-* B: je ressers, je pousse volonté vers oreille. 90° de regard.
+* B: je resserre, je pousse volonté vers oreille. 90° de regard.
+
+***
