@@ -19,8 +19,11 @@ Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 ### Mimétique (fr)[Anti-Relou]
 Individu exan de conviction ayant subit trop de coups de gloriole dans la gueule (Dramatique après 40 ans).
 
-### Non-GitHubien (fr) [SNOB]
+### Non-GitHubien (fr)[SNOB]
 Sac de merde qui m'emerde et sur qui je chie de la merde
 
-### Hyper-GitHubien (fr) [SNOB]
+### Hyper-GitHubien (fr)[SNOB]
 Suceur de boule GitHubienne-expirimenté.
+
+### Non-Français(fr)[SNOB]
+exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
