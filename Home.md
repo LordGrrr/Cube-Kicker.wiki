@@ -13,7 +13,8 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 
 ### Concept Game
 * De temps du réel à temps réel.
-No tutorial, no predetermination purpose. Like Mother-Nature, Cube-Kicker is an OpenSource project where you take what you want in it and do your own shit else where.
+* No tutorial, no predetermination purpose. Like Mother-Nature, Cube-Kicker is an OpenSource project where you take what you want in it and do your own shit else where.
+* Un apprentissage par le cœur.
 ### Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.
 
 Spirit/inspiration: `Tiphanie BEYSSON` `Paula Guastella Onzari ` `Federica Marrone` `Jean-Pierre PETIT`
