@@ -16,9 +16,8 @@ Contexte:
 * `WHAT EVER`: Quand une porteuse à été trouvé. 
 * `MAGIC`: Un filtre-actif à été généré mais on ne sait pas pourquoi (Warning/Discalimer: on est un con).
 ***
-
-OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]:`non-carrier-wave`
+* `non`-`thing`: Everything except `thing`.
 ***
-Where [D] is a 22 seed `WITH OR WITHOUT` its active-filter [E] .
+* OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]:`active-filter`
 ***
 CMD: `PAUSE` => (w8)
