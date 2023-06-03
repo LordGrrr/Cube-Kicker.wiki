@@ -9,8 +9,16 @@ Mise en relation **holistique**.
 5. **dSync** `OR NOT` (Conditional state before integration is the last chance before not editable. _Principle of causality_) with or without active-filter.
 
 ***
-**`SECURITY` Anti-Sync is auto-integrated, meaning what ever.**
+## `SECURITY` Anti-Sync is auto-integrated, meaning what ever.**
 
-**OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]: `non-carrier-wave`**
-## Where [D] is 22222222222222222222222222222... 'n' [E] it's active-filter.
-## CMD: `PAUSE` => (w8)
+***
+
+** OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]: `non-carrier-wave`**
+
+***
+
+** Where [D] is 22222222222222222222222222222... 'n' [E] it's active-filter.
+
+***
+
+** CMD: `PAUSE` => (w8)
