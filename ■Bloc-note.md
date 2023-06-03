@@ -1,0 +1,1 @@
+* Dans l'éléctronique, toutes questions amènent à un silence.
