@@ -10,8 +10,9 @@ Mise en relation **holistique**.
 
 
 ***
-## `SECURITY` Anti-Sync is auto-integrated, meaning what ever.
-Quand une porteuse à été trouvé, un filtre-actif à été généré. la securité y est AUTOMATIQUEMENT intégrée.
+## `SECURITY` Anti-Sync is auto-integrated.
+Quand une porteuse à été trouvé, un filtre-actif à été généré `WHAT EVER` or `ALWAYS`. La securité y est AUTOMATIQUEMENT intégrée.
+
 ***
 
 OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]: `non-carrier-wave`
