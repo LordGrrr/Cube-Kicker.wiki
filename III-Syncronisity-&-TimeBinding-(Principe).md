@@ -13,3 +13,4 @@ Mise en relation **holistique**.
 
 **OneShot types:** `firstShot` `mainShot ` `secondShot` `222222222222222222222222222...` alias carrier wave
 
+** CMD: `PAUSE` => (w8)
