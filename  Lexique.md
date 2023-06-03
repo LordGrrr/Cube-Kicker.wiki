@@ -15,3 +15,6 @@ Meaning no reverse (that the way it is).
 
 ### On est un con (fr) [Laurent BEYSSON]
 Meaning the system.
+
+### Mimétique (fr)[TAXONOMIE]
+Individu exan de conviction.
