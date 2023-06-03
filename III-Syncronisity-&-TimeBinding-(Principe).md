@@ -6,7 +6,7 @@ Mise en relation **holistique**.
 2. **OneShot**
 3. **aSync**
 4. **dSync** `OR NOT` (Conditional state before integration is the last chance before not editable. _Principle of causality_) `WITH OR WITHOUT` active-filter because bugs can occur `SHIT HAPPENS`.
-5. **Sync** XAND `XnOR` 
+5. **Sync** `XAND `(XnOR)
 
 
 ***
