@@ -24,5 +24,4 @@ _En France des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
 * La première marche c'est la physique (Chimie). Référence: [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.)
 * La deuxième c'est la biologie (Division cellulaire).
 * La troisième est la phisiologie (Médecine).
-* Et la quatrième est la psyché (Algorithmie).
-# A partir de là, on arrête l'escalier!
+* !!! A partir de là, on arrête l'escalier !!!
