@@ -13,7 +13,7 @@ Meaning no reverse (that the way it is).
 
 ### Holomorphique (fr)
 
-### On est un con (fr) [Laurent BEYSSON]
+### "On est un con" (fr) [Laurent BEYSSON]
 Meaning the system.
 
 ### Mimétique (fr)[TAXONOMIE]
