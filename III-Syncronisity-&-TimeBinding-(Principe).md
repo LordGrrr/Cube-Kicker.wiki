@@ -19,4 +19,6 @@ Contexte:
 * `non`-`thing`: Everything except `thing`.
 ***
 * [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]:`active-filter`
+* If ([E] == null) (meaning without active-filter), the command `PAUSE` is thrown and [E] => ([A]:`firstShot` [B]:`mainShot` [C]:`secondShot`). Limit is Stack_overflow
+
 ***
