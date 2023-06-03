@@ -12,3 +12,4 @@
 * B: je resserre, je pousse volonté vers oreille. 90° de regard.
 
 ***
+Transversales éléctronique égale c'est _le bordel_
