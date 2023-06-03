@@ -13,7 +13,7 @@ Mise en relation **holistique**.
 ## `SECURITY` Anti-Sync is auto-integrated.
 Contexte:
 * `ONLY IF`: Quand une porteuse à été trouvé, un filtre-actif y est automatiquement généré. 
-* `WHAT EVER`: Quand une porteuse à été trouvé. 
+* `WHAT EVER`: Quand une porteuse à été trouvé mais aucun filtre n'a été généré (Warning: reaching `stack-overflow`). 
 * `MAGIC`: Un filtre-actif à été généré mais on ne sait pas pourquoi (Warning/Discalimer: on est un con).
 ***
 * `non`-`thing`: Everything except `thing`.
