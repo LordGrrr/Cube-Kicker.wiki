@@ -1,3 +1,6 @@
+**DISCLAMER/WARNING:**
+**To do**
+
 Référence: [Claude Lévi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 
 ### Un plan de travail pour travailler sur le plan sans avoir de plan...
