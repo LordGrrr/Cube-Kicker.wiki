@@ -1,4 +1,4 @@
-**Porte aux étoiles, liste de course:**
+** Porte aux étoiles, liste des concept à peupler:**
 * Cosmos
 * Tempos
 * Ethos
