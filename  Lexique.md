@@ -7,11 +7,11 @@ Cause première active. Connaissance, recherche des principes (métaphysique, ph
 ### Causality (en) [PHYSICS]
 Meaning no reverse (that the way it is).
 
-### Holistic (en)
+### Holistique (fr)
 
-### Holographique (fr)
+### Holographique (fr)[HOLISTIQUE]
 
-### Holomorphique (fr)
+### Holomorphique (fr)[HOLISTIQUE]
 
 ### Mécréant (fr)[Anti-Relou]
 Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
@@ -20,10 +20,13 @@ Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 Individu exan de conviction ayant subit trop de coups de gloriole dans la gueule (Dramatique après 40 ans).
 
 ### Non-GitHubien (fr)[SNOB]
-Sac de merde qui m'emerde et sur qui je chie de la merde
+Sac de merde qui m'emerde et sur qui je chie de la merde.
 
 ### Hyper-GitHubien (fr)[SNOB]
 Suceur de boule GitHubienne-expirimenté.
 
 ### Non-Français(fr)[SNOB]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
+
+### Sapiophile (fr) [Sexualité] [Néologisme]
+Laurent BEYSSON quand il pense à Paula. Eros se met à vibrer.
