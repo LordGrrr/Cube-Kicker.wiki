@@ -13,8 +13,8 @@ Meaning no reverse (that the way it is).
 
 ### Holomorphique (fr)
 
-### Mécréant [Anti-Relou]
+### Mécréant (fr)[Anti-Relou]
 Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 
 ### Mimétique (fr)[Anti-Relou]
-Individu exan de conviction.
+Individu exan de conviction ayant subit trop de coups de gloriole dans la gueule.
