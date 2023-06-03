@@ -14,7 +14,7 @@ Mise en relation **holistique**.
 Context:
 * Quand une porteuse à été trouvé, un filtre-actif y est automatiquement généré. `ONLY IF`
 * Quand une porteuse à été trouvé. `WHAT EVER`
-* Un filtre-actif à été généré mais on (le système) ne sait pas pourquoi. [MAGIC]
+* Un filtre-actif à été généré mais on (le système) ne sait pas pourquoi. `MAGIC`
 ***
 
 OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]: `non-carrier-wave`
