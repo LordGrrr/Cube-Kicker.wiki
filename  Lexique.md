@@ -23,7 +23,7 @@ Individu exan de conviction ayant subit trop de coups de gloriole dans la gueule
 Sac de merde qui m'emerde et sur qui je chie de la merde.
 
 ### Hyper-GitHubien (fr)[SNOB]
-Suceur de boule GitHubienne-expirimenté.
+Suceur de boule de GitHubienne-expirimenté.
 
 ### Non-Français(fr)[SNOB]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
