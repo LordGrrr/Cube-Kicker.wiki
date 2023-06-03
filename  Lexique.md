@@ -9,3 +9,5 @@ Meaning no reverse (that the way it is).
 ### Holographique (fr)
 
 ### Holomorphique (fr)
+
+### On est un con (fr) [Laurent BEYSSON]: meaning the system.
