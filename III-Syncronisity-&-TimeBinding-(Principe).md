@@ -18,6 +18,6 @@ Contexte:
 ***
 * `non`-`thing`: Everything except `thing`.
 ***
-* OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]:`active-filter`
+* [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]:`active-filter`
 ***
 CMD: `PAUSE` => (w8)
