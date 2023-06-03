@@ -20,4 +20,3 @@ Contexte:
 ***
 * [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]:`active-filter`
 ***
-CMD: `PAUSE` => (w8)
