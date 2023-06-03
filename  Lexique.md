@@ -13,5 +13,8 @@ Meaning no reverse (that the way it is).
 
 ### Holomorphique (fr)
 
-### Mimétique (fr)[TAXONOMIE]
+### Mécréant [Anti-Relou]
+Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
+
+### Mimétique (fr)[Anti-Relou]
 Individu exan de conviction.
