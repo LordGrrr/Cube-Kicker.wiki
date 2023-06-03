@@ -18,3 +18,4 @@ No tutorial, no predetermination purpose. Like Mother-Nature, Cube-Kicker is an 
 `Tiphanie BEYSSON` `Paula Guastella Onzari ` `Federica Marrone`
 
 _En France des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
+#_Un présent constant dans lequel il y a tous les mouvements_
