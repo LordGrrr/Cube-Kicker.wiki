@@ -18,4 +18,9 @@ No tutorial, no predetermination purpose. Like Mother-Nature, Cube-Kicker is an 
 `Tiphanie BEYSSON` `Paula Guastella Onzari ` `Federica Marrone`
 
 _En France des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
-#_Un présent constant dans lequel il y a tous les mouvements_
+# Un présent constant dans lequel il y a tous les mouvements
+* La première marche c'est la physique.
+* La deuxième c'est la biologie.
+* La troisième est la phisiologie.
+* Et la quatrième est la psyché.
+# A partir de là, on arrête l'escalier!
