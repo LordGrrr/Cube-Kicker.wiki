@@ -13,12 +13,8 @@ Mise en relation **holistique**.
 Quand une porteuse à été trouvé, un filtre-actif à été généré. la securité y est AUTOMATIQUEMENT intégrée.
 ***
 
-** OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]: `non-carrier-wave`**
-
+OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]: `non-carrier-wave`**
 ***
-
-** Where [D] is 22222222222222222222222222222... 'n' [E] it's active-filter.
-
+Where [D] is 22222222222222222222222222222... 'n' [E] it's active-filter.
 ***
-
-** CMD: `PAUSE` => (w8)
+CMD: `PAUSE` => (w8)
