@@ -12,3 +12,5 @@ No tutorial, no predetermination purpose. Like Mother-Nature, Cube-Kicker is an 
 ### Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte.
 
 `Tiphanie BEYSSON` `Paula Guastella Onzari ` `Federica Marrone`
+
+_En France des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
