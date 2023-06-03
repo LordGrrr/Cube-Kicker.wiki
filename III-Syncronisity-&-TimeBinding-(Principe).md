@@ -11,7 +11,7 @@ Mise en relation **holistique**.
 
 ***
 ## `SECURITY` Anti-Sync is auto-integrated.
-Context:
+Contexte:
 * Quand une porteuse à été trouvé, un filtre-actif y est automatiquement généré. `ONLY IF`
 * Quand une porteuse à été trouvé. `WHAT EVER`
 * Un filtre-actif à été généré mais on (le système) ne sait pas pourquoi. `MAGIC`
