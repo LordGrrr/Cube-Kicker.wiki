@@ -17,8 +17,8 @@ Contexte:
 * `MAGIC`: Un filtre-actif à été généré mais on ne sait pas pourquoi (Warning/Discalimer: on est un con).
 ***
 
-OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]: `non-carrier-wave`
+OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]:`non-carrier-wave`
 ***
-Where [D] is 22222222222222222222222222222... 'n' [E] it's active-filter.
+Where [D] is a 22 seed `WITH OR WITHOUT` its active-filter [E] .
 ***
 CMD: `PAUSE` => (w8)
