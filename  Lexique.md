@@ -23,4 +23,4 @@ Individu exan de conviction ayant subit trop de coups de gloriole dans la gueule
 Sac de merde qui m'emerde et sur qui je chie de la merde
 
 ### Hyper-GitHubien (fr) [SNOB]
-Suceur de boule GitHubienne
+Suceur de boule GitHubienne-expirimenté.
