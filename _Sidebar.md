@@ -4,4 +4,4 @@ Porte aux étoiles, liste des concepts à peupler:
 * Ethos (la résultante, le collectif, la cité)
 * Logos (ce que l'on constate par lucidité collective)
 * Pathos (plus ou moins sophistiqué)
-* Eros (Moteur du vivant chez les humain mais pas que)
+* Eros (Moteur du vivant chez les humains mais pas que)
