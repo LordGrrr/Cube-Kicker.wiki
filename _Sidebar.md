@@ -1,4 +1,4 @@
-** Porte aux étoiles, liste des concepts à peupler:**
+Porte aux étoiles, liste des concepts à peupler:
 * Cosmos
 * Tempos
 * Ethos
