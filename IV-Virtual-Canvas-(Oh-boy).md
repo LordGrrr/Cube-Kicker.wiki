@@ -1,9 +1,10 @@
 # Coder & Debugger
 ### Player level 1 to 4 (Warning: Any player can be downgraded and reach the OOPS level (zero))
 ### Virtual Canvas is made of 5 Slots  only [ABCDE]
-### Data slots are [ACE] and function slots are [BD](in this case) where slot [E] is always the resultant.
+### Data slots are [ACE] and function slots are [BD](in this case):
 * Data slots maximum value is 1 thing for level 1, 2 things for level 2, 3 things for level 3 and 4 things for level 4 _should be simple..._
 * Function slots maximum value  is  factorial of player level.
+# IMPORTANT: [E] is always the resultant.
 
 # New logical gates:  `OR NOT` 'n' `INV`
 ### Function slots are:
