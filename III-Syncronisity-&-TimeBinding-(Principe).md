@@ -9,7 +9,7 @@ Mise en relation **holistique**.
 5. **dSync** `OR NOT` (Conditional state before integration is the last chance before not editable. _Principle of causality_) with or without active-filter.
 
 ***
-## `SECURITY` Anti-Sync is auto-integrated, meaning what ever.**
+## `SECURITY` Anti-Sync is auto-integrated, meaning what ever.
 
 ***
 
