@@ -1,4 +1,4 @@
-**WIKI UNDER CONSTRUCTION**
+**WIKI UNDER CONSTRUCTION** (fr/en mixed)
 Accoustique (réel) / éléctronique (virtuel)
 ***
 
