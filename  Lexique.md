@@ -18,3 +18,6 @@ Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 
 ### Mimétique (fr)[Anti-Relou]
 Individu exan de conviction ayant subit trop de coups de gloriole dans la gueule.
+
+### Non-GitHubien (fr) [SNOB]
+Sac de merde qui m'emerde et sur qui je chie de la merde
