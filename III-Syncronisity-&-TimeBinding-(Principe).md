@@ -11,6 +11,6 @@ Mise en relation **holistique**.
 ***
 **Anti-Sync is auto-integrated, meaning what ever.**
 
-**OneShot types:** `firstShot` `mainShot ` `secondShot` `222222222222222222222222222...` alias carrier wave
-
-** CMD: `PAUSE` => (w8)
+**OneShot types: [A]:`firstShot` [B]:`mainShot` [C]:`secondShot` [D]:`carrier-wave` [E]: `non-carrier-wave`
+Where D is 22222222222222222222222222222... 'n' E it's active-filter.
+##CMD: `PAUSE` => (w8)
