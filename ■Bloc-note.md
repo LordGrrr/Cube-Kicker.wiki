@@ -1,4 +1,4 @@
-* Dans l'éléctronique, toutes questions amènent à un silence.
+* Dans l'éléctronique, toutes questions amènent à un silence, ou du moins ------------ devrait.
 *{Accoustique, éléctronique} , {linéaire, transversale}, {poly, multi, mono}
 * Une cacaphonie cohérente
 
