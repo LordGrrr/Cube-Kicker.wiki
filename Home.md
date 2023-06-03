@@ -1,6 +1,8 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
 ***
 Accoustique (réel) / éléctronique (virtuel)
+
+"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (consciences) afin de parfaire notre observation de l'instant."
 ***
 
 **DISCLAMER/WARNING:**
