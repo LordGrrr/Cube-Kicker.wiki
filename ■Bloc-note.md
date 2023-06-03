@@ -2,4 +2,4 @@
 * {Accoustique, éléctronique} (x2), {linéaire, transversale} (x2), {poly, multi, mono} (x3), ...
 * Une cacaphonie cohérente
 
-* volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe.
+* Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe.
