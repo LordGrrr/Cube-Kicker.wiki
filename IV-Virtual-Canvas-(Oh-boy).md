@@ -25,7 +25,7 @@ Associative Mode: 10 possible combinations for level 2:
 ![image](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/67643cdc-25cc-45b6-9231-6da0a8c4bccf)
 
 ***
-Differential Mode: 4 possible combinations for all levels:
+Dissociative Mode: 4 possible combinations (relative to [ABCD]) for all levels:
 * `0! => FirstShot`
 * ` 1! + 1!  => 2 things`
 * `(1  + 1)! => 2 things`
