@@ -5,10 +5,11 @@
 * Data slots maximum value is 1 thing for level 1, 2 things for level 2, 3 things for level 3 and 4 things for level 4 _should be simple..._
 * Function slots maximum value  is  factorial of player level.
 
-***
+new logical gates: 
+*** `OR NOT` & `INV`
 ### Function slots are:
 * Associative for integration to the Core-engine state.
-* Dissociative for analyzes (representation) and to be apply on the fitting function (Time-Binding).
+* Dissociative for analyzes (representation) and to be apply (`OR NOT`) on the fitting function (Time-Binding).
 ***
 Associative Mode: 10 possible combinations for level 2:
 * `1 thing  + 1 thing  => 1 thing  ` OneShot `XnOR Manual`
