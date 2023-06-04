@@ -14,4 +14,9 @@
 ***
 Transversales éléctronique égale c'est _le bordel_ (blocage dans la representation)
 ***
-* Sensation et muscle/naviguer par instinc/offre lecture
+* La sensation et le muscle (Data Input)
+* naviguer par instin (Conscience en mouvement)
+* offre lecture (representation)
+
+***
+L'opensource n'est pas une evidence, transversale vers cette evidence (sous entendu Nature).
