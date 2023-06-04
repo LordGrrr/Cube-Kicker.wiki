@@ -1,6 +1,6 @@
 * La sensation et le muscle **(Data Input)**
 * naviguer par instinct (Conscience en mouvement)
-* offre lecture (representation)
+* offre lecture (représentation)
 * permet A:d'observer (A:contempler, B:chercher, C:etc), B: de choisir (A:Stop, B:encore, C:gauche, D: droite, E:NADA)  **(Data output)**
 ***
 L'OpenSource n'est pas une evidence, il me faut donc trouver une transversale vers cette evidence (sous entendu Nature).
