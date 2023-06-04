@@ -12,7 +12,7 @@
 * C: Déduction: Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là ou je suis heureux à 0°.
 * D: Conséquence: Pouvoir de nuisance sur autre que toi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela".
 ***
-Transversales éléctronique égale c'est _le bordel_ (blocage dans la representation en échange de structures qui piquent).
+Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocage dans la representation en échange de structures qui piquent).
 ***
 * La sensation et le muscle (Data Input)
 * naviguer par instinct (Conscience en mouvement)
