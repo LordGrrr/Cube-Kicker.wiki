@@ -22,3 +22,6 @@ Transversales éléctronique égale c'est _le bordel_ (blocage dans la represent
 L'opensource n'est pas une evidence, transversale vers cette evidence (sous entendu Nature).
 ***
 Vitesse => Acc => Acc de l'Acc = > towards stability
+***
+"La connaissance humaine du monde est limitée à la fois par **le système nerveux humain** et les langages que les humains ont **développés**, et donc personne ne peut avoir un accès direct à la réalité, étant donné que le plus que nous puissions savoir est ce qui est `filtré`à travers les réponses du cerveau à la réalité."
+[Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski?fbclid=IwAR0fi5FghhhPG3pIF0Y-fJKK0ODyIVmbKdWHwpu7hVziZ-OpEpCyyqvHGt0) before 1950
