@@ -70,7 +70,7 @@ Ce n'est pas la demande qui commande, c'est l'offre qui propose. Bordel de putai
 ***
 ### REMINDER: LA CONDITIONNELLE N'A DE VALEUR QU'UNIQUEMENT DANS UN CONTEXT!!!!!
 ***
-3 situations relationnelles en dehors de l'urgence:
+3 situations relationnelles en dehors de l'urgence `non-urgence`:
 * Origin: trigrammme: {bite, chatte, couille(s)}
 * Référenciel A: couple {papa, maman} (implicitement vers l'enfant)
 * Référenciel B: trigramme {prout, pipi, caca} (chercher l'intru)
