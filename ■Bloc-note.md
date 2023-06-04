@@ -64,3 +64,6 @@ Types d'intéractions/interjections  (oh boy)
 
 ***
 Warning: On dirait que le mouton veut commander le bergé. Y aurait t-il pas de la schnouf dans l'avoine?
+
+***
+Ce n'est pas la demande qui commande, c'est l'offre qui propose. Bordel de putain de stop le caca.
