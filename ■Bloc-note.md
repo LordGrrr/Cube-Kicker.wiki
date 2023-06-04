@@ -13,3 +13,5 @@
 
 ***
 Transversales éléctronique égale c'est _le bordel_
+***
+*Sensation/naviguer/lecture
