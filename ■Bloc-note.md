@@ -21,7 +21,7 @@ Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocag
 ***
 L'OpenSource n'est pas une evidence, il me faut donc trouver une transversale vers cette evidence (sous entendu Nature).
 ***
-Vitesse => Acc => Acc de l'Acc = > towards stability
+**A:{Présent + un mouvement dedans} => B:Vitesse => C:Acc => D:Acc de l'Acc => E:towards stability**
 ***
 "La connaissance humaine du monde est limitée à la fois par **le système nerveux humain** et les langages que les humains ont **développés**, et donc personne ne peut avoir un accès direct à la réalité, étant donné que le plus que nous puissions savoir est ce qui est `filtré`à travers les réponses du cerveau à la réalité."
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski?fbclid=IwAR0fi5FghhhPG3pIF0Y-fJKK0ODyIVmbKdWHwpu7hVziZ-OpEpCyyqvHGt0) before 1950
@@ -35,7 +35,7 @@ La réponse:
 Je suis le TEMPO.
 ***
 * (A): {(-)(-)} "moins-moins, tchouc-tchou le p'tit train."
-* (B): opérateur (process)
+* (B): opérateur (process) ici rot 90° each thing
 * (C):{(|)(|)}
-* (D): opérateur (process)
+* (D): opérateur (process) ici surperposition additive
 * (E): (++)
