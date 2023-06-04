@@ -40,4 +40,5 @@ Je suis le TEMPO.
 * (C):{(|)(|)}
 * (D): opérateur (process) ici surperposition additive
 * (E): (++)
-*** Plusieurs passes avant une itération et plusieurs itération formant une passe.
+***
+Plusieurs passes avant une itération et plusieurs itération formant une passe.
