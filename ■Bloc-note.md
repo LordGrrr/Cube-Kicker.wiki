@@ -12,6 +12,6 @@
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
 
 ***
-Transversales éléctronique égale c'est _le bordel_
+Transversales éléctronique égale c'est _le bordel_ (blocage dans la representation)
 ***
 * Sensation et muscle/naviguer par instinc/offre lecture
