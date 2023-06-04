@@ -53,5 +53,7 @@ Les intéractions:
 * De je ne sais pas d'où mais je sais où
 * What the fuck alias what it is?
 ***
-Types d'intéractions:
+Types d'intéractions/interjections
 * De A vers B et de B vers A
+* De A vers B ou B = A + delta
+* De A vers B ou A = B + delta
