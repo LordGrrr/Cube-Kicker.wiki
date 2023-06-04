@@ -14,4 +14,4 @@
 ***
 Transversales éléctronique égale c'est _le bordel_
 ***
-* Sensation/naviguer/lecture
+* Sensation et muscle/naviguer par instinc/offre lecture
