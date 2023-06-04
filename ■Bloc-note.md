@@ -1,5 +1,5 @@
 * La sensation et le muscle **(Data Input)**
-* naviguer par instinct (Conscience en mouvement)
+* naviguer par instinct (Conscience en mouvement {_douter_})
 * offre lecture (représentation)
 * permet A:d'observer (A:contempler, B:chercher, C:etc), B: de choisir (A:Stop, B:encore, C:gauche, D: droite, E:NADA)  **(Data output)**
 ***
