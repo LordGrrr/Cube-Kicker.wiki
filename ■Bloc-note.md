@@ -67,3 +67,10 @@ Warning: On dirait que le mouton veut commander le bergé. Y aurait t-il pas de 
 
 ***
 Ce n'est pas la demande qui commande, c'est l'offre qui propose. Bordel de putain de stop le caca.
+***
+### LA CONDITIONNELLE N'A DE VALEUR QU'UNIQUEMENT DANS UN CONTEXT!!!!!
+***
+3 situations relationnelles en dehors de l'urgence:
+* Origin: trigrammme: {bite, chatte, couille(s)}
+* Référenciel A: couple {papa, maman} (implicitement vers l'enfant)
+* Référenciel B: trigramme {prout, pipi, caca} (chercher l'intru)
