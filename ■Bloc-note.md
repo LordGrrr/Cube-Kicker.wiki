@@ -2,7 +2,7 @@
 * {Accoustique, éléctronique} `couple`, {linéaire, transversale} `couple`, {poly, multi, mono} `trinôme`, {connard} `monogramme`
 * Une cacaphonie cohérente
 
-* Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe.
+* Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe. Destination entropie.
 
 ***
 * A: Je t'en l'oreille
