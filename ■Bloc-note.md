@@ -8,7 +8,7 @@
 
 * A: Je t'en l'oreille
 * je tente de percevoir
-* je 'ai du mal à rendre cohérent (oops inv psyché/conscience)
+* je 'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
 
 ***
@@ -25,3 +25,17 @@ Vitesse => Acc => Acc de l'Acc = > towards stability
 ***
 "La connaissance humaine du monde est limitée à la fois par **le système nerveux humain** et les langages que les humains ont **développés**, et donc personne ne peut avoir un accès direct à la réalité, étant donné que le plus que nous puissions savoir est ce qui est `filtré`à travers les réponses du cerveau à la réalité."
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski?fbclid=IwAR0fi5FghhhPG3pIF0Y-fJKK0ODyIVmbKdWHwpu7hVziZ-OpEpCyyqvHGt0) before 1950
+
+***
+Les rêves sont porteurs de réél.
+***
+Enigme:
+Je suis très lent dans les aigus et très rapide dans les graves. Qui c'est ti ke je suis?
+La répons:
+Je suis le TEMPO.
+***
+[A]: -- "moins-moins, tchouc-tchou le p'tit train."
+[B]: opérateur (process)
+[C]:||
+[D]: opérateur (process)
+[E]: ++
