@@ -7,8 +7,8 @@
 ***
 
 * A: Je t'en l'oreille
-* je tente de percevoir
-* je 'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)
+* _je tente de percevoir_
+* _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
 * C: Déduction: Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là ou je suis heureux à 0°.
 
