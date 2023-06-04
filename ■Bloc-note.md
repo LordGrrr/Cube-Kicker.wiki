@@ -42,3 +42,16 @@ Je suis le TEMPO.
 * (E): (++)
 ***
 Plusieurs passes avant une itération et plusieurs itération formant une passe.
+***
+Les intéractions:
+* De dedans à dans mon cul
+* De dans mon cul à dehors (warning: c'est du caca)
+* De dedans à dehors.
+* De dehors à dehors c'est de l'observation attentive aux sens.
+* De dedans à dedans, c'est le domaine ou règne l'imagination.
+* De je sais d'où  je ne sais pas où
+* De je ne sais pas d'où mais je sais où
+* What the fuck alias what it is?
+***
+Types d'intéractions:
+* De A vers B et de B vers A
