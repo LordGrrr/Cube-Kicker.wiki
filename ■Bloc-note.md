@@ -34,8 +34,8 @@ Je suis très lent dans les aigus et très rapide dans les graves. Qui c'est ti 
 La répons:
 Je suis le TEMPO.
 ***
-* (A): -- "moins-moins, tchouc-tchou le p'tit train."
+* (A): {(-)(-)} "moins-moins, tchouc-tchou le p'tit train."
 * (B): opérateur (process)
-* (C):||
+* (C):{(|)(|)}
 * (D): opérateur (process)
-* (E): ++
+* (E): (++)
