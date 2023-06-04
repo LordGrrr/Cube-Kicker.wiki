@@ -5,7 +5,6 @@
 * Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe.
 
 ***
-
 * A: Je t'en l'oreille
 * _je tente de percevoir_
 * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
@@ -16,7 +15,7 @@
 Transversales éléctronique égale c'est _le bordel_ (blocage dans la representation en échange de structures qui piquent).
 ***
 * La sensation et le muscle (Data Input)
-* naviguer par instin (Conscience en mouvement)
+* naviguer par instinct (Conscience en mouvement)
 * offre lecture (representation)
 
 ***
