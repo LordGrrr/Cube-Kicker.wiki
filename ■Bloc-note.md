@@ -34,6 +34,7 @@ Je suis très lent dans les aigus et très rapide dans les graves. Qui c'est ti 
 La réponse:
 Je suis le TEMPO.
 ***
+* set: A:{}  B:() C:- D: `mode paire`
 * (A): {(-)(-)} "moins-moins, tchouc-tchou le p'tit train."
 * (B): opérateur (process) ici rot 90° each thing
 * (C):{(|)(|)}
