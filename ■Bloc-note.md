@@ -10,6 +10,7 @@
 * je tente de percevoir
 * je 'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
+* C: Déduction: Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là ou je suis heureux à 0°.
 
 ***
 Transversales éléctronique égale c'est _le bordel_ (blocage dans la representation)
