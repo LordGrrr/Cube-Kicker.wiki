@@ -7,13 +7,13 @@
 
 * Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe. Destination entropie.
 
-***
+Exemple:
 * A: Je t'en l'oreille
 * _je tente de percevoir_
 * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
 * C: Déduction: Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là ou je suis heureux à 0°.
-* D: Conséquence: Pouvoir de nuisance sur autre que toi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela".
+* D: Conséquence: Pouvoir de nuisance sur autre que soi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela".
 ***
 Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
 ***
