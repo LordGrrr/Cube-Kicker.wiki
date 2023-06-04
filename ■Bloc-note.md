@@ -61,3 +61,6 @@ Types d'intéractions/interjections  (oh boy)
 * _____A = A + delta et B = A + delta 
 * _____A = B + detla et B = B + delta
 * ...
+
+***
+Warning: On dirait que le mouton veut commander le bergé. Y aurait t-l pas de la schnouf dans l'avoine?
