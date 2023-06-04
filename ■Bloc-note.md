@@ -20,3 +20,5 @@ Transversales éléctronique égale c'est _le bordel_ (blocage dans la represent
 
 ***
 L'opensource n'est pas une evidence, transversale vers cette evidence (sous entendu Nature).
+***
+Vitesse => Acc => Acc de l'Acc = > towards stability
