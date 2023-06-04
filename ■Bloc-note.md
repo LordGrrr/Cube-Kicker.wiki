@@ -63,4 +63,4 @@ Types d'intéractions/interjections  (oh boy)
 * ...
 
 ***
-Warning: On dirait que le mouton veut commander le bergé. Y aurait t-l pas de la schnouf dans l'avoine?
+Warning: On dirait que le mouton veut commander le bergé. Y aurait t-il pas de la schnouf dans l'avoine?
