@@ -17,7 +17,7 @@ Transversales éléctronique égale c'est _le bordel_ (blocage dans la represent
 * La sensation et le muscle (Data Input)
 * naviguer par instinct (Conscience en mouvement)
 * offre lecture (representation)
-
+* permet A:d'observer (A:contempler), B: de choisir (A:Stop, B:encore, C:gauche, D: droite)
 ***
 L'OpenSource n'est pas une evidence, transversale vers cette evidence (sous entendu Nature).
 ***
@@ -31,7 +31,7 @@ Les rêves sont porteurs de réél.
 ***
 Enigme:
 Je suis très lent dans les aigus et très rapide dans les graves. Qui c'est ti ke je suis?
-La répons:
+La réponse:
 Je suis le TEMPO.
 ***
 * (A): {(-)(-)} "moins-moins, tchouc-tchou le p'tit train."
