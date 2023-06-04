@@ -21,5 +21,5 @@ Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocag
 L'une comme l'un et l'un comme l'autre
 
 ***
-### REDUCTION CONCEPTUEL ON ZE WAY YOU BLOODY BLEEDERS.
+### RÉDUCTION CONCEPTUEL ON ZE WAY YOU BLOODY BLEEDERS.
 bisous
