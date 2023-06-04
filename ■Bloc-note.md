@@ -19,7 +19,7 @@ Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocag
 * offre lecture (representation)
 * permet A:d'observer (A:contempler), B: de choisir (A:Stop, B:encore, C:gauche, D: droite)
 ***
-L'OpenSource n'est pas une evidence, transversale vers cette evidence (sous entendu Nature).
+L'OpenSource n'est pas une evidence, il me faut donc trouver une transversale vers cette evidence (sous entendu Nature).
 ***
 Vitesse => Acc => Acc de l'Acc = > towards stability
 ***
