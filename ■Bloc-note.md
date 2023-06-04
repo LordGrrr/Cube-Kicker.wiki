@@ -11,16 +11,16 @@
 * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
 * C: Déduction: Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là ou je suis heureux à 0°.
-
+* D: Conséquence: Pouvoir de nuisance sur autre que toi. Ton temps n'est pas le miens.
 ***
-Transversales éléctronique égale c'est _le bordel_ (blocage dans la representation)
+Transversales éléctronique égale c'est _le bordel_ (blocage dans la representation en échange de structures qui piquent).
 ***
 * La sensation et le muscle (Data Input)
 * naviguer par instin (Conscience en mouvement)
 * offre lecture (representation)
 
 ***
-L'opensource n'est pas une evidence, transversale vers cette evidence (sous entendu Nature).
+L'OpenSource n'est pas une evidence, transversale vers cette evidence (sous entendu Nature).
 ***
 Vitesse => Acc => Acc de l'Acc = > towards stability
 ***
