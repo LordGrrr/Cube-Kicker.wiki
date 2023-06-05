@@ -18,9 +18,9 @@ Exemple:
 ***
 Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
 ***
-
 L'une comme l'un et l'un comme l'autre
-
+***
+La négritude est du même tenant que les pauvres. Il s'agit d'une invention des riches.
 ***
 ### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS.
 bisous
