@@ -6,7 +6,7 @@
 **DISCLAMER/WARNING:**
 **Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
 # Welcome to the Cube-Kicker wiki!
-Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only treat natural numbers.
+Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only treat natural numbers. It comes in opposition of formal language like regex.
 
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
 * Ton tube: https://fb.watch/kQhSwhuo8S/
