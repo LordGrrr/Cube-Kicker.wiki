@@ -1,7 +1,7 @@
 * **me-mate**: "_Born 2 kill_"
 * **me-self**__: "_2 young 2 be wise_"
 ***
-* Dans l'éléctronique, toutes questions amènent à un silence, ou du moins ------------> devrait.
+* Dans l'éléctronique de nos chimies, toutes questions amènent à un silence, ou du moins ------------> devrait.
 * {Accoustique, éléctronique} `couple`, {linéaire, transversale} `couple`, {poly, multi, mono} `trinôme`, {connard} `monogramme`
 * La télépathie n'est qu'une cacaphonie cohérente.
 
