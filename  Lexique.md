@@ -32,4 +32,10 @@ Suceur de boule de GitHubien-expirimenté.
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
 
 ### Sapiophile (fr) [Sexualité] [Néologisme]
-Laurent BEYSSON quand il pense à Paula. Eros se met à vibrer.
+Laurent BEYSSON quand il pense à Paula et/ou Fédérica. _Eros se met à vibrer_.
+
+### Capitaliste (fr)
+Habitant d'une capitale.
+
+### Capitalisme (fr)
+Relatif au savoir vivre dans une capitale.
