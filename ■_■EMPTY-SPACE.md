@@ -1,10 +1,8 @@
 ***
-**INPUT: HAL9000 + 1 = IBM10111**
+* **INPUT: HAL9000**
+* **OUTPUT: IBM10111**
+* **Algorithmie: Add +1 to the index of each digit.**
 ***
-* **Décomposition**: `HAL9000` `+` `1` `=` `IBM10111`
-* **Canvas input**: `ABCDE`
-* **Séquençage**:  `a■HAL9000` `b■+` `c■1` `d■=` `e■IBM10111` avec `a■A` `b■B` `c■C` `d■D` `e■E`
 
-### Décomposition taxonomique:
 
 
