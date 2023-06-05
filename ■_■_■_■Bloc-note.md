@@ -60,4 +60,4 @@ Ce n'est pas la demande qui commande, c'est l'offre qui propose. Bordel de putai
 * Référenciel B: trigramme {prout, pipi, caca} (chercher l'intru)
 
 ***
-La locution _"Oui mais"_ nécessite de ne pas être sur un fil mono-linéaire.
+La locution _"Oui mais"_ nécessite de ne pas être sur une séquence mono-linéaire.
