@@ -8,7 +8,7 @@
 * Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe. Destination entropie.
 
 Exemple:
-* Context: Je veux comprendre!
+* [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux comprendre!
 * A: Je t'en l'oreille
 * _je tente de percevoir_
 * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
