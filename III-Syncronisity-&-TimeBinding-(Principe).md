@@ -23,5 +23,5 @@ Contexte:
 * If ([E] == null) (meaning without active-filter), the command `PAUSE` is thrown and [E] => CANVAS it self. The Limit is `stack_overflow`
 
 ***
-Post-Bind in case of bug detected (fitting-function).
-Warning: Post-Binder (implicitement conscient) donne l'illusion d'avoir raison.
+* Post-Bind in case of bug detected (fitting-function).
+* Warning: To post-Bind (implicitement conscient) donne l'illusion d'avoir raison si on ne le prend pas en compte.
