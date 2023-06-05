@@ -1,6 +1,6 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
 ***
-"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (consciences) afin de parfaire notre observation de l'instant."
+"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures) afin de parfaire notre observation de l'instant."
 ***
 
 **DISCLAMER/WARNING:**
