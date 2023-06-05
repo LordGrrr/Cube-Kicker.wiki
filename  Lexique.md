@@ -22,20 +22,20 @@ Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 ### Mimétique (fr)[Anti-Relou]
 S'accaparer un écho.
 
-### Non-GitHubien (fr)[SNOB]
+### Non-GitHubien (fr) [Snob]
 Sac de merde qui m'emerde et sur qui je chie de la merde.
 
-### Hyper-GitHubien (fr)[SNOB]
+### Hyper-GitHubien (fr) [Snob]
 Suceur de boule de GitHubien-expirimenté.
 
-### Non-Français(fr)[SNOB]
+### Non-Français(fr) [Snob]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
 
 ### Sapiophile (fr) [Sexualité] [Néologisme]
 Laurent BEYSSON quand il pense à Paula et/ou Fédérica. _Eros se met à vibrer_.
 
-### Capitaliste (fr)
+### Capitaliste (fr) [Piratage taxonomial]
 Habitant d'une capitale.
 
-### Capitalisme (fr)
+### Capitalisme (fr) [Piratage taxonomial]
 Relatif au savoir vivre dans une capitale.
