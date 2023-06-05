@@ -5,5 +5,5 @@
 ***
 
 * Main task: split `A_Z` from `0_9`
-* Treat each block depending of its nature (A:`A_Z` or B:`0_9`).
+* Treat each block depending of its nature (`A_Z` or `0_9`).
 
