@@ -8,7 +8,7 @@ Cause première active. Connaissance, recherche des principes (métaphysique, ph
 Meaning no reverse (that the way it is).
 
 ### Indécidabilité (fr) [LOGIQUE]
-Caractère d'une formule, d'une théorie qui ne peut pas être démontrée.
+Caractère d'une formule, d'une théorie qui ne peut pas être démontrée. exemple: Laurent BEYSSON: _"Laurent BEYSSON ne ment jamais."_
 
 ### Holographique (fr) [HOLISTIQUE]
 _To do_
