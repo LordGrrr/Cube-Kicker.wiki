@@ -7,6 +7,9 @@ Cause première active. Connaissance, recherche des principes (métaphysique, ph
 ### Causality (en) [PHYSICS]
 Meaning no reverse (that the way it is).
 
+### Indécidabilité [LOGIQUE]
+Caractère d'une formule, d'une théorie qui ne peut pas être démontrée.
+
 ### Holistique (fr)
 
 ### Holographique (fr)[HOLISTIQUE]
