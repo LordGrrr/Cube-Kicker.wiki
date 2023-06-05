@@ -61,3 +61,6 @@ Ce n'est pas la demande qui commande, c'est l'offre qui propose. Bordel de putai
 
 ***
 La locution _"Oui mais"_ nécessite de ne pas être sur une séquence mono-linéaire.
+
+***
+Owner: 90%, Context: 9%, ego-shit: 1%
