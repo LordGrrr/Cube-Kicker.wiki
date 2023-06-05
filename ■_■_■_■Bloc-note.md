@@ -58,3 +58,6 @@ Ce n'est pas la demande qui commande, c'est l'offre qui propose. Bordel de putai
 * Origin: trigrammme: {bite, chatte, couille(s)}
 * Référenciel A: couple {papa, maman} (implicitement vers l'enfant)
 * Référenciel B: trigramme {prout, pipi, caca} (chercher l'intru)
+
+***
+"Oui mais ..." nécessite de ne pas être sur un fil mono-linéaire.
