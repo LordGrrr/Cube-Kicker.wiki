@@ -10,8 +10,6 @@ Meaning no reverse (that the way it is).
 ### Indécidabilité (fr) [LOGIQUE]
 Caractère d'une formule, d'une théorie qui ne peut pas être démontrée.
 
-### Holistique (fr)
-
 ### Holographique (fr)[HOLISTIQUE]
 
 ### Holomorphique (fr)[HOLISTIQUE]
