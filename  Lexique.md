@@ -10,9 +10,11 @@ Meaning no reverse (that the way it is).
 ### Indécidabilité (fr) [LOGIQUE]
 Caractère d'une formule, d'une théorie qui ne peut pas être démontrée.
 
-### Holographique (fr)[HOLISTIQUE]
+### Holographique (fr) [HOLISTIQUE]
+_To do_
 
-### Holomorphique (fr)[HOLISTIQUE]
+### Holomorphique (fr) [HOLISTIQUE]
+_To do_
 
 ### Mécréant (fr)[Anti-Relou]
 Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
@@ -24,7 +26,7 @@ S'accaparer un écho.
 Sac de merde qui m'emerde et sur qui je chie de la merde.
 
 ### Hyper-GitHubien (fr)[SNOB]
-Suceur de boule de GitHubienne-expirimenté.
+Suceur de boule de GitHubien-expirimenté.
 
 ### Non-Français(fr)[SNOB]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
