@@ -10,7 +10,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
 * Ton tube: https://fb.watch/kQhSwhuo8S/
-* _(oops! dyslexia detected)_ https://youtu.be/J0objyJ6628
+* _(oops! dyslexia detected)_ [Bonus](https://youtu.be/J0objyJ6628)
 
 ### Concept Game
 * De temps du réel à temps réel.
