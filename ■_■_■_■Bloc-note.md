@@ -67,7 +67,7 @@ _Gilles L'HOSPITALIER_
 ***
 La locution _"Oui mais"_ nécessite de ne pas être sur une séquence mono-linéaire.
 ***
-La locution '_Il faut y a qu'à" renvoie à **l'apprentissage**.
+La locution '_Il faut y a qu'à_" renvoie à **l'apprentissage**.
 ***
 La locution "_Oui mais, il faut y a qu'à_" envoie vers tchou-tchou le petit train, un plus un égale un.
 ***
