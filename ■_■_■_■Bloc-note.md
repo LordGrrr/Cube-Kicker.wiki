@@ -65,4 +65,6 @@ La locution _"Oui mais"_ nécessite de ne pas être sur une séquence mono-liné
 ***
 Owner: 90%, Context: 9%, ego-shit: 1%
 ***
-## "Oui mais, il faut y a qu'à." Gilles L'HOSPITALIER 06 22 76 01 23
+## "Oui mais, il faut y a qu'à." _Gilles L'HOSPITALIER_
+***
+Les philosophe de la grèce Antique personifiaient les concepts. Ils evoquaient Conscience, Volonté, Nature ou même GaIa comme des [entités](http://www.synonymo.fr/synonyme/entit%C3%A9s)
