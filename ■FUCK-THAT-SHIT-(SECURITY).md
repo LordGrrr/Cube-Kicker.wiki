@@ -7,7 +7,7 @@ _Gaïa durant mon sommeil._
 _Gaïa during my sleep._
 ***
 * Dans l'éléctronique de nos chimies, toutes questions amènent à un silence, ou du moins ------------> devrait.
-* {Accoustique, éléctronique} `couple`, {linéaire, transversale} `couple`, {poly, multi, mono} `trinôme`, {connard} `monogramme`
+* {Accoustique, éléctronique} `couple`, {linéaire, transversale} `couple`, {poly, multi, mono} `trinôme`, {idiot} `monogramme`
 * La télépathie n'est qu'une cacaphonie cohérente.
 
 * Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe. Destination entropie.
