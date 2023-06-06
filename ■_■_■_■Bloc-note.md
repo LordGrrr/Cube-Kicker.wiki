@@ -60,12 +60,15 @@ Ce n'est pas la demande qui commande, c'est l'offre qui propose. Bordel de putai
 * Référenciel B: trigramme {prout, pipi, caca} (chercher l'intru)
 
 ***
-La locution _"Oui mais"_ nécessite de ne pas être sur une séquence mono-linéaire.
-
-***
 Owner: 90%, Context: 9%, ego-shit: 1%
 ***
-### "Oui mais, il faut y a qu'à."
+### "Oui mais, il faut y a qu'à"
 _Gilles L'HOSPITALIER_
+***
+La locution _"Oui mais"_ nécessite de ne pas être sur une séquence mono-linéaire.
+***
+La locution '_Il faut y a qu'à" renvoie à **l'apprentissage**.
+***
+La locution "_Oui mais, il faut y a qu'à_" envoie vers tchou-tchou le petit train, un plus un égale un.
 ***
 Les philosophe de la grèce Antique personifiaient les concepts. Ils evoquaient Conscience, Volonté, Nature ou même GaIa comme des [entités](http://www.synonymo.fr/synonyme/entit%C3%A9s)
