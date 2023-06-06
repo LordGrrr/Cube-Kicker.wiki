@@ -25,7 +25,7 @@ Je suis le TEMPO.
 * (D): opérateur (process) ici surperposition additive
 * (E): (++)
 ***
-Plusieurs passes avant une itération et plusieurs itération formant une passe.
+Plusieurs passes avant une itération et plusieurs itérations formant une passe.
 ***
 Les intéractions:
 * De dedans à dans mon cul
