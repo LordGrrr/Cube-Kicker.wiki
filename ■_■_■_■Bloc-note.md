@@ -5,7 +5,7 @@
 ***
 L'OpenSource n'est pas une évidence, il me faut donc trouver une transversale vers cette évidence (sous entendu Naturelle).
 ***
-**A:{Présent + un mouvement dedans} => B:Vitesse => C:Acc => D:Acc de l'Acc => E:towards stability**
+**A:{Présent + un mouvement dedans} => B:Vitesse => C:Acc => D:Acc de l'Acc => E:towards stability** => BOZON
 ***
 "La connaissance humaine du monde est limitée à la fois par **le système nerveux humain** et les langages que les humains ont **développés**, et donc personne ne peut avoir un accès direct à la réalité, étant donné que le plus que nous puissions savoir est ce qui est `filtré`à travers les réponses du cerveau à la réalité."
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski?fbclid=IwAR0fi5FghhhPG3pIF0Y-fJKK0ODyIVmbKdWHwpu7hVziZ-OpEpCyyqvHGt0) before **1950**
