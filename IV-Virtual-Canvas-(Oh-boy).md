@@ -1,5 +1,12 @@
 # Coder & Debugger
-temp:If bug detected (meaning without active-filter), the command `PAUSE` is thrown.
+
+***
+Tout doux
+_temp:If bug detected (meaning without active-filter), the command `PAUSE` is thrown._
+_Mot-clef/Champs: ..._
+
+***
+
 ### Player level 1 to 4 (Warning: Any player can be downgraded and reach the OOPS level (zero))
 ### Virtual Canvas is made of 5 Slots  only [ABCDE]
 ### For this present case, Data slots are [ACE] and function slots are [BD]:
