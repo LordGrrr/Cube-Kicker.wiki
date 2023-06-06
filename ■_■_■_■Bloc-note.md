@@ -52,7 +52,7 @@ Warning: On dirait que le mouton veut commander le bergé. Y aurait t-il pas de 
 ***
 Ce n'est pas la demande qui commande, c'est l'offre qui propose. Bordel de putain de stop le caca.
 ***
-### REMINDER: LA CONDITIONNELLE N'A DE VALEUR QU'UNIQUEMENT DANS UN CONTEXT!!!!!
+### REMINDER: LA CONDITIONNELLE N'A DE VALEUR QU'UNIQUEMENT DANS UN CONTEXTE DONNÉ!!!!!
 ***
 3 situations relationnelles en dehors de l'urgence `non-urgence`:
 * Origine: trigrammme: {bite, chatte, couille(s)}
