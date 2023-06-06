@@ -3,7 +3,7 @@
 * offre lecture (représentation)
 * permet d'observer (contempler, chercher, etc), de choisir (stop/pause, encore, gauche, droite, NADA/let it be)  **(Data output/résultante)**
 ***
-L'OpenSource n'est pas une évidence, il me faut donc trouver une transversale vers cette évidence (sous entendu Nature).
+L'OpenSource n'est pas une évidence, il me faut donc trouver une transversale vers cette évidence (sous entendu Naturelle).
 ***
 **A:{Présent + un mouvement dedans} => B:Vitesse => C:Acc => D:Acc de l'Acc => E:towards stability**
 ***
