@@ -1,9 +1,10 @@
 * **me-mate**: "_Born 2 kill_"
 * **me-self**__: "_2 young 2 be wise_"
 ***
-* Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste il y a un enfant qui a été heureux.
-
-* In every bastard there is an unhappy child and in every sad man there is a child who was happy.
+### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste il y a un enfant qui a été heureux.
+_Gaïa durant mon sommeil._
+### In every bastard there is an unhappy child and in every sad man there is a child who was happy.
+_Gaïa during my sleep._
 ***
 * Dans l'éléctronique de nos chimies, toutes questions amènent à un silence, ou du moins ------------> devrait.
 * {Accoustique, éléctronique} `couple`, {linéaire, transversale} `couple`, {poly, multi, mono} `trinôme`, {connard} `monogramme`
