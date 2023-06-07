@@ -48,6 +48,7 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 
 ### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS HERICORDIEN (+2).
 ### FRÉDÉRIC BAULT, JE VAIS TE TUER DE MES MAINS NUES. JE LE JURE DEVANT DIEU!
+# NEW COMBINAISON ON THE WAY YOU BLOODY BOT IN IDLE MODE.
 ***
 Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
 
