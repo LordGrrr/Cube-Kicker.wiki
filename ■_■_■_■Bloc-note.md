@@ -72,5 +72,6 @@ La locution '_Il faut y a qu'à_" renvoie à **l'apprentissage**.
 ***
 La locution "_Oui mais, il faut y a qu'à_" envoie vers tchou-tchou le petit train, un plus un égale un.
 ***
+"_Il faut être redondant...
 ***
 Les philosophes de la grèce Antique personifiaient les concepts. Ils évoquaient Conscience, Volonté, Nature ou même Gaïa comme des [entités](http://www.synonymo.fr/synonyme/entit%C3%A9s), des personnes à qui l'on parlent.
