@@ -7,6 +7,10 @@ Exemple de problème à résoudre:
 ###
 Réponse: Et bien, la réponse est: "_Encore moins._"
 
+### Initiation à la détéction d'un bug.
+Exemple d'erreur dans l'énoncé (Sous-entendu la réponse est à l'intérieure).
+
+
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste il y a un enfant qui a été heureux.
 _Gaïa durant mon sommeil._
 ### In every bastard there is an unhappy child and in every sad man there is a child who was happy.
@@ -41,6 +45,7 @@ La négritude est du même tenant que les pauvres. Il s'agit d'une invention des
 ***
 On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on ne peut que l'apprendre. Ou alors on le re-découvre.
 ***
+
 ### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS.
 bisous
 ###
