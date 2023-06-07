@@ -1,5 +1,5 @@
-* **me-mate**: "_Born 2 kill_"
-* **me-self**__: "_2 young 2 be wise_"
+* **me-mate**: "_Born 2 kill_" (cf. Full metal jacket de Stanley Kubrick)
+* **me-self**__: "_2 young 2 be wise_" (cf. Secraitère BEYSSON)
 ***
 # Page bordel. Sous-entendu "on" verra plus tard.
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste il y a un enfant qui a été heureux.
