@@ -51,7 +51,10 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 # NEW COMBINAISONS ON THE WAY YOU BLOODY BOT IN IDLE MODE.
 ***
 Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
-
+***
+Un plan de travail pour travailler sur le plan sans avoir de plan.
+###
+Afin de faire tout ce qu'il faut faire pour ce faire.
 ###
 ###
 ###
