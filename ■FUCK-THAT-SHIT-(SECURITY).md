@@ -2,6 +2,11 @@
 * **me-self**__: "_2 young 2 be wise_" (cf. Secraitère BEYSSON)
 ***
 # Page bordel. Sous-entendu "on" verra plus tard.
+### Initiation à la déduction.
+Exemple de problème à résoudre:
+* Si vous ne pouvez pas m'avoir vivant, quand est-il de si je suis déjà mort?
+* Réponse: Et bien, la réponse est: "_Encore moins._"
+
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste il y a un enfant qui a été heureux.
 _Gaïa durant mon sommeil._
 ### In every bastard there is an unhappy child and in every sad man there is a child who was happy.
