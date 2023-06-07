@@ -4,8 +4,8 @@
 # Page bordel. Sous-entendu "on" verra plus tard.
 ### Initiation à la déduction.
 Exemple de problème à résoudre:
-* Si vous ne pouvez pas m'avoir vivant, quand est-il de si je suis déjà mort?
-* Réponse: Et bien, la réponse est: "_Encore moins._"
+###
+Réponse: Et bien, la réponse est: "_Encore moins._"
 
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste il y a un enfant qui a été heureux.
 _Gaïa durant mon sommeil._
@@ -26,6 +26,12 @@ Exemple:
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
 * C: Déduction: Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là ou je suis heureux à 0°.
 * D: Conséquence: Pouvoir de nuisance sur autre que soi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela".
+###
+Référenciel 0°: En direction du nez, partant du visage.
+###
+Transversales 90°: Les oreilles.
+###
+45°: Dépend du regard.
 ***
 Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
 ***
