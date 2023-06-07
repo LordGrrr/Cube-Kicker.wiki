@@ -1,6 +1,7 @@
 * **me-mate**: "_Born 2 kill_"
 * **me-self**__: "_2 young 2 be wise_"
 ***
+# Page bordel. Sous-entendu "on" verra plus tard.
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste il y a un enfant qui a été heureux.
 _Gaïa durant mon sommeil._
 ### In every bastard there is an unhappy child and in every sad man there is a child who was happy.
