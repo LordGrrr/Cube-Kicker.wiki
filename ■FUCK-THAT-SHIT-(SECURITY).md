@@ -27,6 +27,8 @@ L'une comme l'un et l'un comme l'autre
 ***
 La négritude est du même tenant que les pauvres. Il s'agit d'une invention des riches.
 ***
+On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on ne peut que l'apprendre. Ou alors on le re-découvre.
+***
 ### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS.
 bisous
 ###
