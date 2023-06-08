@@ -48,7 +48,7 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 ***
 
 ### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS HERICORDIEN (+2).
-### Co-Directeur (alias sous-dirécteur) de **HavasEvent** en l'an de grâce 2922-2023, JE VAIS TE TUER DE MES MAINS NUES. JE LE JURE DE MON VIVANT!
+### Co-Directeur (alias sous-dirécteur) de **HavasEvent** en l'an de grâce 2022-2023, JE VAIS TE TUER DE MES MAINS NUES. JE LE JURE DE MON VIVANT!
 # NEW COMBINAISONS ON THE WAY YOU BLOODY BOT IN IDLE MODE.
 ***
 Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
