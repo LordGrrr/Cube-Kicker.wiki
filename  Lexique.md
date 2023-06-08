@@ -17,7 +17,7 @@ Cause première active. Connaissance, recherche des principes (métaphysique, ph
 ### Causality (en) [PHYSICS]
 Meaning no reverse (that the way it is). _cf. Cell division._
 
-### Redondance (fr)[DIDACTIQUE]
+### Redondance (fr) [DIDACTIQUE]
 Caractère de ce qui apporte une information déjà donnée sous une autre forme.
 
 ### Indécidabilité (fr) [LOGIQUE]
@@ -30,19 +30,19 @@ _To do_
 ### Holomorphique (fr) [HOLISTIQUE]
 _To do_
 
-### Mécréant (fr)[Anti-Relou]
+### Mécréant (fr) [ANTI-RELOU]
 Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 
-### Mimétique (fr)[Anti-Relou]
+### Mimétique (fr) [ANTI-RELOU]
 S'accaparer un écho.
 
-### Non-GitHubien (fr) [Snob]
+### Non-GitHubien (fr) [SNOB]
 Sac de merde qui m'emerde et sur qui je chie de la merde.
 
-### Hyper-GitHubien (fr) [Snob]
+### Hyper-GitHubien (fr) [SNOB]
 Suceur de boule de GitHubien-expirimenté.
 
-### Non-Français(fr) [Snob]
+### Non-Français(fr) [SNOB]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
 
 ### Sapiophile (fr) [Sexualité] [Néologisme]
