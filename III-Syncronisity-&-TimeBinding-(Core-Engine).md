@@ -7,17 +7,13 @@ Mise en relation **holistique**.
 3. **aSync**
 4. **dSync** `OR NOT` (Conditional state before integration is the last chance before not editable. _Principle of causality_) `WITH OR WITHOUT` active-filter because bugs can occur `SHIT HAPPENS`.
 5. **Sync** `XAND `(XnOR)
-
-
-***
-## `SECURITY`
-# Anti-Sync is auto-integrated.
+### Anti-Sync is auto-integrated. `SECURITY`
 Contexte:
-* `ONLY IF`: Quand une porteuse à été trouvé, un filtre-actif y est automatiquement généré. 
+* `ONLY IF`: Quand une porteuse à été trouvé, un **filtre-actif** y est automatiquement généré. 
 * `WHAT EVER`: Quand une porteuse à été trouvé mais aucun filtre n'a été généré **(Warning: reaching `stack-overflow`)**. 
-* `MAGIC`: Un filtre-actif à été généré mais on ne sait pas pourquoi **(Warning/Discalimer: on est un con)**.
+* `MAGIC`: Un **filtre-actif** à été généré mais on ne sait pas pourquoi.
 ***
-* `non`-`thing`: Everything except `thing`.
+* `non-thing`: Everything except `thing`.
 ***
 * CANVAS: [A]:`carrier_wave_index` [B]:`firstShot` [C]:`mainShot` [D]:`secondShot`  [E]:`active-filter`
 * If ([E] == null) (meaning without active-filter), the command `PAUSE` is thrown and [E] => CANVAS it self. The Limit is `stack_overflow`
