@@ -11,7 +11,8 @@ Réponse: Et bien, la réponse est: "_Encore moins._"
 
 ### Initiation à la détéction d'un bug.
 Exemple d'erreur dans l'énoncé (Sous-entendu la réponse est à l'intérieure).
-
+###
+To do
 
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (et/ou malheureux) il y a un enfant qui a été heureux.
 _Gaïa durant mon sommeil._
