@@ -22,8 +22,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 
 Spirit/inspiration:
 * [`Maksaens Denis`](https://www.maksaens-denis.com/)
-* `Paula GUASTELLA` 
-* `Federica Marrone`
+* [`Paula GUASTELLA et Federica Marrone`](https://blowfactory.com/)
 * `Laurent BEYSSON` 
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
 * `Alan TURING` 
