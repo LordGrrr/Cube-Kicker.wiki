@@ -16,6 +16,7 @@
 **Canvas logical gates: `And NOT`, `Or NOT`, `Xand`**
 ###
 **New logical gate: `Yand` `Yor` and `INV` (going to base n)**
+### [42 - 24]
 ###
 temp: Where Xand (`XnOR`) makes the bridge between classic and now, between CPU and GPU.
 ###
