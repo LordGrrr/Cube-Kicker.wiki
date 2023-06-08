@@ -1,4 +1,4 @@
-[DigiCraft Solutions](https://www.facebook.com/lbeysson)
+[Digicraft Solutions](https://www.facebook.com/lbeysson)
 ***
 * **INPUT: HAL9000**
 * **OUTPUT: IBM10111**
