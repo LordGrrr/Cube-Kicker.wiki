@@ -37,7 +37,7 @@ Référenciel 0°: En direction du nez, partant du visage.
 ###
 Transversales 90°: Les oreilles.
 ###
-45°: Dépend du regard.
+45°: Dépend du regard et/ou de l'orientation du cou.
 ***
 Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
 ***
