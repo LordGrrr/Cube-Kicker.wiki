@@ -52,7 +52,7 @@ Qui s'intéresse à son objet dans sa globalité.
 ### Holographique (fr) [HOLISTIQUE]
 Maman est un concept autant que maman est ma maman. Maman est:
 * Ma maman originelle (ouin-ouin).
-* Sa maman, ma grand-mère (et par extension mon arrière grand-mère et celle de mon père).
+* Sa maman, ma grand-mère (et par extension mon arrière grand-mère autant que celle de mon père).
 * La mère de mes enfants ou de la femme que j'aime.
 ###
 Maman est une notion entité scalaire.
