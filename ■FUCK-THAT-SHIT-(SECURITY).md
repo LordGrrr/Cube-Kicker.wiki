@@ -3,6 +3,9 @@ _Time-stamp: printemps/été 2023_
 * **me-self**__: "_2 young 2 be wise_" (cf. Secrètaire BEYSSON. Dîplomé du 74ème R.A. de Belfort)
 ***
 # Page bordel. Sous-entendu "on" verra plus tard.
+* Age calendaire => annuel
+* Age saisonnier => annuel * 4 saisons (printemps, été, automne et hiver)
+Exemple: Si j'ai 50 ans [grégorien](https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien), j'ai déjà vécu environ 200 saisons.
 ### Initiation à la déduction.
 Exemple de problème à résoudre:
 ###
