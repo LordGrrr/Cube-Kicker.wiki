@@ -1,4 +1,4 @@
-## Core Engine
+
 ### Fonction de syncronisation
 Mise en relation **holistique**.
 
