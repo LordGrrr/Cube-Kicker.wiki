@@ -28,7 +28,7 @@ Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en de
 Maman est un concept autant que maman est ma maman. Maman est:
 * Ma maman originelle (ouin-ouin).
 * Sa maman, ma grand-mère (et par extension mon arrière grand-mère et celle de mon père).
-* La mère de mes enfants
+* La mère de mes enfants ou de la femme que j'aime.
 Maman est une notion entité scalaire.
 
 ### Holomorphique (fr) [HOLISTIQUE]
