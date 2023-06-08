@@ -57,7 +57,7 @@ Un plan de travail pour travailler sur le plan sans avoir de plan.
 ###
 Afin de faire tout ce qu'il faut faire pour ce faire.
 ***
-### Psyché vous punis de ne pas savoir ce que vous faite là ou elle-même est face à l'inconnu.
+### Psyché vous punis de ne pas savoir ce que vous faites là ou elle-même est face à l'inconnu.
 ###
 ###
 ###
