@@ -67,10 +67,10 @@ Un plan de travail pour travailler sur le plan sans avoir de plan.
 ###
 Afin de faire tout ce qu'il faut faire pour ce faire.
 ***
-* **Fil noir = privé / intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
+* **Fil noir = le privé / l'intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
 * **Fil transparent = le réel** (alias [42](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy)).
 * **Fil blanc = l'officiel** (des spectacles dans mon cas).
-* **Fil rouge = Chacun le sien** (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman).
+* **Fil rouge = chacun le sien** (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman).
 
 ### Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu.
 ###
