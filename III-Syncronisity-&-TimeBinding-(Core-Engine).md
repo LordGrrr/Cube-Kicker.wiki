@@ -21,3 +21,12 @@ Contexte:
 ***
 * Post-Bind in case of bug detected (fitting-function).
 * **Warning:** To post-Bind (implicitement conscient) donne l'illusion d'avoir raison si on ne le prend pas en compte. Illusion par rapport à un regard externe et non-interne. Personnellement, l'amour et la bienveillance envers soi-même et autrui prend tout son sens ici...
+
+### Formula:
+n = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+###
+a = amplitude and q = frequency
+* y0 = 2^n/(xn)!
+* y1 = 2^n/(-xn)!
+* f(x) = sin(x.q)*a
+* y3 = y0 + y1 + f(x)
