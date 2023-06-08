@@ -31,6 +31,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * `Alan TURING` [Wikipedia](https://en.wikipedia.org/wiki/Alan_Turing)
 * `Claude Lévi-Strauss` [Wikipedia](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 * `Alfred Korzybski` [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Korzybski)
+* `A. E. van Vogt` [Wikipedia](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 ###
 _En France, des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
 ###
