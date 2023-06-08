@@ -33,13 +33,15 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * `Alfred Korzybski` [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 * `A. E. van Vogt` [Wikipedia](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 ###
-* _En France, des chercheurs on en trouve mais des trouveurs on en cherche._
-* _"Je vous ai compris!"_ (oops)
+> _En France, des chercheurs on en trouve mais des trouveurs on en cherche._
+###
+>  _"Je vous ai compris!"_ (oops)
 ###
 [Charles de Gaulle dit _le Général_](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
 ###
-* _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
-* _"Memory defines humanity and no one knows how to define what Memory is."_ (Warning: Google linear translation)
+> _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
+###
+> _"Memory defines humanity and no one knows how to define what Memory is."_ (Warning: Google linear translation)
 ###
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ###
@@ -48,4 +50,4 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * La deuxième c'est la biologie (Division cellulaire).
 * La troisième est la phisiologie (Médecine).
 * La quatrième marche est la [psyché](https://fr.wikipedia.org/wiki/Psych%C3%A9_(mythologie)).
-* **(Sanity warning)** A partir de là, on arrête l'escalier !!!
+* **([Sanity](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018) warning)** A partir de là, on arrête l'escalier !!!
