@@ -25,7 +25,7 @@ Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en de
 * Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
 
 ### Holographique (fr) [HOLISTIQUE]
-Maman est un concept autant que maman est ma mère. Maman est:
+Maman est un concept autant que maman est ma maman. Maman est:
 * Ma maman originelle (ouin-ouin).
 * Sa maman, ma grand-mère (et par extension mon arrière grand-mère).
 * La mère de mes enfants
