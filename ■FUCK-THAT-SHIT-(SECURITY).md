@@ -10,9 +10,8 @@ _Time-stamp: printemps/été 2023_
 ### Initiation à la déduction.
 Exemple de problème à résoudre:
 ###
-Si vous ne m'aurez pas vivant, quand est-il une fois mort?
-###
-Réponse: Et bien, la réponse est: "_Encore moins._"
+* Si vous ne m'aurez pas vivant, quand est-il une fois mort?
+* Réponse: Et bien, la réponse est: "_Encore moins._"
 
 ### Initiation à la détection d'un bug.
 Exemple d'erreur dans l'énoncé (Sous-entendu la réponse est à l'intérieure).
