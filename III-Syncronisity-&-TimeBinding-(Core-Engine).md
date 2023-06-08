@@ -23,7 +23,7 @@ Contexte:
 * **Warning:** To post-Bind (implicitement conscient) donne l'illusion d'avoir raison si on ne le prend pas en compte. Illusion par rapport à un regard externe et non-interne. Personnellement, je pense que l'amour et la bienveillance envers soi-même et autrui prennent tout leur sens ici...
 
 ### Formula:
-n = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+n = [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
 ###
 a = amplitude and q = frequency
 * y0 = 2^n/(xn)!
