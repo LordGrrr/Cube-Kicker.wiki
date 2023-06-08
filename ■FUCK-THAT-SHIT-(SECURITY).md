@@ -4,7 +4,7 @@ _Time-stamp: printemps/été 2023_
 ***
 # Page bordel. Sous-entendu "on" verra plus tard.
 * Age calendaire => annuel
-* Age saisonnier => annuel * 4 saisons (printemps, été, automne et hiver)
+* Age saisonnier => annuel * [four saisons](https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)) (printemps, été, automne et hiver)
 ###
 **Exemple:** _Si j'ai 50 ans [grégorien](https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien), j'ai déjà vécu environ 200 saisons._
 ### Initiation à la déduction.
