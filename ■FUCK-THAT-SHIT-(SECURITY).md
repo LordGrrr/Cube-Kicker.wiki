@@ -13,10 +13,9 @@ Réponse: Et bien, la réponse est: "_Encore moins._"
 Exemple d'erreur dans l'énoncé (Sous-entendu la réponse est à l'intérieure).
 
 
-### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste il y a un enfant qui a été heureux.
+### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (et/ou malheureux) il y a un enfant qui a été heureux.
 _Gaïa durant mon sommeil._
-### In every bastard there is an unhappy child and in every sad man there is a child who was happy.
-_Gaïa during my sleep._
+
 ***
 * Dans l'éléctronique de nos chimies, toutes questions amènent à un silence, ou du moins ------------> devrait.
 * {Accoustique, éléctronique} `couple`, {linéaire, transversale} `couple`, {poly, multi, mono} `trinôme`, {idiot} `monogramme`
@@ -560,3 +559,4 @@ oops
 ###
 ###
 ###
+[Célébre](https://www.google.com/search?q=c%C3%A9l%C3%A9bre&ei=q6uBZKX6GejtkdUPwK2c6Ak&ved=0ahUKEwjl--HtubP_AhXodqQEHcAWB50Q4dUDCA8&uact=5&oq=c%C3%A9l%C3%A9bre&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyCwgAEIAEELEDEIMBMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIICC4QgAQQ1AIyBQgAEIAEMgUIABCABDIFCAAQgAQ6DAgAEIoFEEMQRhD5AToHCAAQigUQQzoKCC4QigUQ1AIQQzoICAAQgAQQsQM6IggAEIoFEEMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAE6DQgAEIoFELEDEIMBEEM6CAguEIAEELEDOhEILhCABBCxAxDHARDRAxDUAkoECEEYAFAAWJAPYO4daABwAXgAgAFLiAHJA5IBATeYAQCgAQHAAQHaAQYIARABGBM&sclient=gws-wiz-serp) et [non-connu](https://www.google.com/search?q=connu&ei=pKuBZNeZKoSekdUP9ca82Ak&ved=0ahUKEwjX-8bqubP_AhUET6QEHXUjD5sQ4dUDCA8&uact=5&oq=connu&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzILCAAQgAQQsQMQgwEyCAgAEIAEELEDMgUIABCABDIFCAAQgAQyCwgAEIAEELEDEIMBMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQ6CggAEEcQ1gQQsAM6CggAEIoFELADEEM6DAgAEIoFEEMQRhD5AToHCAAQigUQQzoRCC4QgAQQsQMQgwEQxwEQ0QM6DgguEIAEELEDEMcBENEDOiIIABCKBRBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgBOgsILhCKBRCxAxCDAToLCC4QgAQQsQMQgwE6CwguEIAEEMcBENEDOgsIABCKBRCxAxCDATocCC4QgAQQsQMQxwEQ0QMQlwUQ3AQQ3gQQ4AQYAkoECEEYAFDjCliuEWCNE2gBcAF4AIABSYgBmQKSAQE1mAEAoAEBwAEByAEK2gEGCAEQARgT2gEGCAIQARgU&sclient=gws-wiz-serp) afin de ne plus jamais reculer...
