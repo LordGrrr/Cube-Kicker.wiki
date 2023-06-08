@@ -20,16 +20,16 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * Un apprentissage par le cœur (comprendre). Autrement dit apprendre en s'amusant seul et/ou à plusieurs (active-filters sharing).
 ### Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.
 
-Spirit/inspiration:
+## Spirit/inspiration:
 * [`Maksaens Denis`](https://www.maksaens-denis.com/)
 * [`Paula GUASTELLA et Federica Marrone`](https://blowfactory.com/)
 * `Laurent BEYSSON` 
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
-* `Alan TURING` 
+* `Alan TURING` [Wikipedia](https://en.wikipedia.org/wiki/Alan_Turing)
 
 _En France des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
 ## Un présent constant dans lequel il y a tous les mouvements
-* La première marche c'est la physique (Chimie). Référence: [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.)
+* La première marche c'est la physique (Chimie & thermodynamique). Référence: [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.)
 * La deuxième c'est la biologie (Division cellulaire).
 * La troisième est la phisiologie (Médecine).
 * La quatrième marche est la [psyché](https://fr.wikipedia.org/wiki/Psych%C3%A9_(mythologie)).
