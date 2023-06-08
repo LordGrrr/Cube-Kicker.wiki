@@ -33,7 +33,9 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * `Alfred Korzybski` [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 * `A. E. van Vogt` [Wikipedia](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 ###
-_En France, des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
+_En France, des chercheurs on en trouve mais des trouveurs on en cherche._
+###
+[Charles de Gaulle dit _le Général_](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
 ###
 * _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
 * _"Memory defines humanity and no one knows how to define what Memory is."_
@@ -41,7 +43,7 @@ _En France, des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ###
 ## Un présent constant dans lequel il y a tous les mouvements
-* La première marche c'est la physique (Chimie cf. [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.) & thermodynamique).
+* La première marche c'est la physique (Chimie cf. [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.) & thermodynamique [entropie](https://fr.wikipedia.org/wiki/Entropie)).
 * La deuxième c'est la biologie (Division cellulaire).
 * La troisième est la phisiologie (Médecine).
 * La quatrième marche est la [psyché](https://fr.wikipedia.org/wiki/Psych%C3%A9_(mythologie)).
