@@ -1,4 +1,4 @@
-# Coder & Debugger (De 1 vers 2 et de 2 vers 1) 
+## Coder & Debugger (De 1 vers 2 et de 2 vers 1) 
 ### To do
 * _temp:If bug detected (meaning without active-filter), the command `PAUSE` is thrown._
 * _Mot-clef/Champs: ..._
@@ -17,7 +17,7 @@
 ###
 **New logical gate: `Yand` `Yor` and `INV` (going to base n)**
 ###
-temp: Where Xand makes the bridge between classic and now, between CPU and GPU.
+temp: Where Xand (`XnOR`) makes the bridge between classic and now, between CPU and GPU.
 ###
 _"When coding, the use of `NOT` is very frequent. A developer manage easily its behavior but throw the hardware towards the user, this shift can't be difficult to perceive."_
 
