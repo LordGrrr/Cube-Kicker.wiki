@@ -6,10 +6,10 @@ Equivalent de l'abréviation latine "cf."
 Ensembles de structures et d'informations.
 
 ### Algorithmie (fr) [DIDACTIQUE]
-Domaine d'étude de la résolution de problèmes par la mise en œuvre de suites d'opérations élémentaires selon un processus défini aboutissant à une **solution**. Il ne faut pas la confondre avec la programmation informatique qui est sa mise en application. [Source](https://fr.wiktionary.org/wiki/algorithmie#:~:text=Nom%20commun&text=Domaine%20d'%C3%A9tude%20de%20la,est%20sa%20mise%20en%20application.)
+Domaine d'étude de la résolution de problèmes par la mise en œuvre de suites d'opérations élémentaires selon un processus défini aboutissant à une **solution**. Il ne faut pas la confondre avec la programmation informatique qui est sa mise en application. [Source wikipédia](https://fr.wiktionary.org/wiki/algorithmie#:~:text=Nom%20commun&text=Domaine%20d'%C3%A9tude%20de%20la,est%20sa%20mise%20en%20application.)
 
 ### Entropie (fr) [CONCEPT]
-Le terme entropie a été introduit en [1865](https://fr.wikipedia.org/wiki/1865) par [Rudolf Clausius](https://fr.wikipedia.org/wiki/Rudolf_Clausius) à partir d'un mot grec signifiant « transformation ». Il caractérise le niveau de désorganisation, ou d'imprédictibilité du contenu en information d'un système.
+Le terme entropie a été introduit en [1865](https://fr.wikipedia.org/wiki/1865) par [Rudolf Clausius](https://fr.wikipedia.org/wiki/Rudolf_Clausius) à partir d'un mot grec signifiant « transformation ». Il caractérise le niveau de désorganisation, ou d'imprédictibilité du contenu en information d'un système. [Source wikipédia](https://fr.wikipedia.org/wiki/Entropie)
 
 ### Principe (fr) [DIDACTIQUE]
 Cause première active. Connaissance, recherche des principes (métaphysique, philosophie).
