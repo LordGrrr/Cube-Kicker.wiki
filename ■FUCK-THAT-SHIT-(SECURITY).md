@@ -58,6 +58,9 @@ Un plan de travail pour travailler sur le plan sans avoir de plan.
 ###
 Afin de faire tout ce qu'il faut faire pour ce faire.
 ***
+* Fil noir = privé/intime.
+* Fil transparent = le réel (42).
+* Fil blanc = l'officiel (des spectacles dans mon cas).
 ### Psyché vous punis de ne pas savoir ce que vous faites là ou elle-même est face à l'inconnu.
 ###
 ###
