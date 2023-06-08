@@ -50,6 +50,6 @@ To do:
 * A:[What_ever] B:[*] C:[(-1)] D:[=] E:[mon_cul]. Sous entendu C = A:[(] B:[-] C:[] D:[)] | Oops, pas de résultante [E]! C contient donc un sous-canvas.
 ### Natural divsion
 * **[A]:** 1 => **I** thing = 1
-* **[B]:** 0.5 + 0.5 => **II** things = 1
+* **[B]:** 0.5 * 2 => **II** things = 1
 * **[C]:** 0.25 * 4 => **IV** things = 1
 * **[D]:** 0.125 * 8 = > **VIII** things = 1
