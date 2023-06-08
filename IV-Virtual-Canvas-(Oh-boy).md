@@ -14,7 +14,7 @@
 * Function slots maximum value  is  factorial of player level.
 # IMPORTANT: [E] is always the resultant.
 
-# New logical gates:  `OR NOT` 'n' `INV` going to base n
+*** New logical gates:  `OR NOT` 'n' `INV` going to base n ***
 
 ### Function slots are:
 * Associative for integration to the Core-engine state.
