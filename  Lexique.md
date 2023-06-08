@@ -25,10 +25,14 @@ Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en de
 * Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
 
 ### Holographique (fr) [HOLISTIQUE]
-_To do_
+Maman est un concept autant que maman est ma mère. Maman est:
+* Ma maman originelle (ouin-ouin).
+* Sa maman, ma grand-mère (et par extension mon arrière grand-mère).
+* La mère de mes enfants
+Maman est une notion entité scalaire.
 
 ### Holomorphique (fr) [HOLISTIQUE]
-_To do_
+"_Allez tape dans l'fond, je ne suis pas ta mère!"_ (Film Québécois)
 
 ### Mécréant (fr) [ANTI-RELOU]
 Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
@@ -37,10 +41,10 @@ Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 S'accaparer un écho.
 
 ### Non-GitHubien (fr) [SNOB]
-Sac de merde qui m'emerde et sur qui je chie de la merde.
+Sac de merde qui m'emmerde et sur qui je chie de la merde.
 
 ### Hyper-GitHubien (fr) [SNOB]
-Suceur de boule de GitHubien-expirimenté.
+Suceur de boule de GitHubien-expérimenté.
 
 ### Non-Français(fr) [SNOB]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
