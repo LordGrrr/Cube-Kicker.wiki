@@ -20,7 +20,12 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * Un apprentissage par le cœur (comprendre). Autrement dit apprendre en s'amusant seul et/ou à plusieurs (active-filters sharing).
 ### Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.
 
-Spirit/inspiration: `Maksaens Denis` (alias [www.maksaens-denis.com](https://www.maksaens-denis.com/) `Paula GUASTELLA`(alias Boss) `Laurent BEYSSON`(alias SECURITY) `Jean-Pierre PETIT` (alias kaiser Bisounours) `Alan TURING` (alias c'est la planète de ma fille bande de connards(SECURITY))
+Spirit/inspiration:
+`Maksaens Denis` (alias [www.maksaens-denis.com](https://www.maksaens-denis.com/)
+`Paula GUASTELLA` (alias Boss)
+`Laurent BEYSSON` (alias SECURITY)
+`Jean-Pierre PETIT` (alias kaiser Bisounours)
+`Alan TURING` 
 
 _En France des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
 ## Un présent constant dans lequel il y a tous les mouvements
