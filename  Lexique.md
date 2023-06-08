@@ -15,7 +15,7 @@ Le terme entropie a été introduit en [1865](https://fr.wikipedia.org/wiki/1865
 Cause première active. Connaissance, recherche des principes (métaphysique, philosophie).
 
 ### Causality (en) [PHYSICS]
-Meaning no reverse (that the way it is). c.f.: division cellulaire
+Meaning no reverse (that the way it is). _cf. Cell division._
 
 ### Redondance (fr)[DIDACTIQUE]
 Caractère de ce qui apporte une information déjà donnée sous une autre forme.
