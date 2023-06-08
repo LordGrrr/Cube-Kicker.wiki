@@ -55,4 +55,4 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * La deuxième c'est la biologie (Division cellulaire).
 * La troisième est la phisiologie (Médecine).
 * La quatrième marche est la [psyché](https://fr.wikipedia.org/wiki/Psych%C3%A9_(mythologie)).
-* **([Sanity](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018) warning)** A partir de là, on arrête l'escalier !!!
+* **([Sanity warning](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018))** A partir de là, on arrête l'escalier !!!
