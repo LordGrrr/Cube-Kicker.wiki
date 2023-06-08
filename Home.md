@@ -25,7 +25,7 @@ Spirit/inspiration:
 * `Paula GUASTELLA` 
 * `Federica Marrone`
 * `Laurent BEYSSON` 
-* `Jean-Pierre PETIT` (alias kaiser Bisounours)
+* [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
 * `Alan TURING` 
 
 _En France des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
