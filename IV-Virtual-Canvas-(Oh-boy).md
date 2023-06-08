@@ -14,7 +14,9 @@
 * Function slots maximum value  is  factorial of player level.
 # IMPORTANT: [E] is always the resultant.
 
-** New logical gates:  `OR NOT` 'n' `INV` going to base n **
+**New logical gates: `AND NOT` `OR NOT` and `INV` going to base n**
+###
+_"When coding, the use of NOT is very frequent. A developer manage easily its behavior but throw the hardware towards the user, this shift can't be difficult to perceive."_
 
 ### Function slots are:
 * Associative for integration to the Core-engine state.
