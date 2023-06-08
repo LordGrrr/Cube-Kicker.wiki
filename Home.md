@@ -33,7 +33,8 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * `Alfred Korzybski` [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 * `A. E. van Vogt` [Wikipedia](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 ###
-_En France, des chercheurs on en trouve mais des trouveurs on en cherche._
+* _En France, des chercheurs on en trouve mais des trouveurs on en cherche._
+* _"Je vous ai compris!"_ (Oops)
 ###
 [Charles de Gaulle dit _le Général_](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
 ###
