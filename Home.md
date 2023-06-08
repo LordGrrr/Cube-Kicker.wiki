@@ -1,6 +1,7 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
 ***
 **Les rêves sont porteur de réel.**
+###
 "Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures) afin de parfaire notre observation de l'instant."
 ***
 
