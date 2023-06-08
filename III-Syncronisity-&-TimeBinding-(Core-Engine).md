@@ -30,3 +30,4 @@ a = amplitude and q = frequency
 * y1 = 2^n/(-xn)!
 * f(x) = sin(x.q)*a
 * y3 = y0 + y1 + f(x)
+[DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
