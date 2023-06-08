@@ -1,62 +1,102 @@
 ### cf. (latin) [ABREVIATION]
 Du latin confer, signifiant « reportez-vous à », renvoie à un ouvrage, un passage, ou invite à une comparaison. Equivalent d'un hyper-lien (cf. hyper-lien).
+
+***
+
 ### Hyper-lien (fr) [INTERNET]
 Equivalent de l'abréviation latine **_cf._**
 ### Système (fr) [DIDACTIQUE]
 Ensemble de structures et d'informations.
 
+***
+
 ### Algorithmie (fr) [DIDACTIQUE]
 Domaine d'étude de la résolution de problèmes par la mise en œuvre de suites d'opérations élémentaires selon un processus défini aboutissant à une **solution**. Il ne faut pas la confondre avec la programmation informatique qui est sa mise en application. [Source wikipédia](https://fr.wiktionary.org/wiki/algorithmie#:~:text=Nom%20commun&text=Domaine%20d'%C3%A9tude%20de%20la,est%20sa%20mise%20en%20application.)
+
+***
 
 ### Entropie (fr) [CONCEPT]
 Le terme entropie a été introduit en 1865 par [Rudolf Clausius](https://fr.wikipedia.org/wiki/Rudolf_Clausius) à partir d'un mot grec signifiant « transformation ». Il caractérise le niveau de désorganisation, ou d'imprédictibilité du contenu en information d'un système. [Source wikipédia](https://fr.wikipedia.org/wiki/Entropie)
 
+***
+
 ### Principe (fr) [DIDACTIQUE]
 Cause première active. Connaissance, recherche des principes (métaphysique, philosophie).
+
+***
 
 ### Causality (en) [PHYSICS]
 Meaning no reverse (that the way it is). _cf. Cell division._
 
+***
+
 ### Redondance (fr) [DIDACTIQUE]
 Caractère de ce qui apporte une information déjà donnée sous une autre forme.
+
+***
 
 ### Indécidabilité (fr) [LOGIQUE]
 Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en dehors d'un contexte et/ou d'une temporalité.
 * Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
+
+***
 
 ### Holographique (fr) [HOLISTIQUE]
 Maman est un concept autant que maman est ma maman. Maman est:
 * Ma maman originelle (ouin-ouin).
 * Sa maman, ma grand-mère (et par extension mon arrière grand-mère et celle de mon père).
 * La mère de mes enfants ou de la femme que j'aime.
+###
 Maman est une notion entité scalaire.
+
+***
 
 ### Holomorphique (fr) [HOLISTIQUE]
 "_Allez tape dans l'fond, je ne suis pas ta mère!"_ (Film Québécois)
 
+***
+
 ### Mécréant (fr) [ANTI-RELOU]
 Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
+
+***
 
 ### Mimétique (fr) [ANTI-RELOU]
 S'accaparer un écho.
 
+***
+
 ### Non-GitHubien (fr) [SNOB]
 Sac de merde qui m'emmerde et sur qui je chie de la merde.
+
+***
 
 ### Hyper-GitHubien (fr) [SNOB]
 Suceur de boule de GitHubien-expérimenté.
 
+***
+
 ### Non-Français(fr) [SNOB]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
 
+***
+
 ### Sapiophile (fr) [Sexualité] [Néologisme]
-Laurent BEYSSON quand il pense à Paula et/ou Fédérica. _Eros se met à vibrer_.
+Laurent BEYSSON quand il pense à Paula et/ou Federica. _Eros se met à vibrer_.
+
+***
 
 ### Capitaliste (fr) [Piratage taxonomial]
 Habitant d'une capitale.
 
+***
+
 ### Capitalisme (fr) [Piratage taxonomial]
 Relatif au savoir vivre dans une capitale.
 
+***
+
 ### Communisme (fr) [HISTOIRE]
 Source historique. cf. Karl Marx [Source wikipedia](https://en.wikipedia.org/wiki/Karl_Marx)
+
+***
