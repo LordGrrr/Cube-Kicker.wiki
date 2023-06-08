@@ -1,5 +1,5 @@
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
-* **me-self**__: "_2 young 2 be wise_" (cf. Secrètaire BEYSSON)
+* **me-self**__: "_2 young 2 be wise_" (cf. Secrètaire BEYSSON. Dîplomé du 74ème R.A. de Belfort)
 ***
 # Page bordel. Sous-entendu "on" verra plus tard.
 ### Initiation à la déduction.
