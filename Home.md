@@ -27,7 +27,9 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
 * `Alan TURING` [Wikipedia](https://en.wikipedia.org/wiki/Alan_Turing)
 * `Claude Lévi-Strauss` [Wikipedia](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
+###
 _En France des chercheurs on en trouve mais des trouveurs on en cherche (CDG)._
+
 ## Un présent constant dans lequel il y a tous les mouvements
 * La première marche c'est la physique (Chimie cf. [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.) & thermodynamique).
 * La deuxième c'est la biologie (Division cellulaire).
