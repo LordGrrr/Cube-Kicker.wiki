@@ -3,7 +3,7 @@ Du latin confer, signifiant « reportez-vous à », renvoie à un ouvrage, un pa
 ### Hyper-lien (fr) [INTERNET]
 Equivalent de l'abréviation latine **_cf._**
 ### Système (fr) [DIDACTIQUE]
-Ensembles de structures et d'informations.
+Ensemble de structures et d'informations.
 
 ### Algorithmie (fr) [DIDACTIQUE]
 Domaine d'étude de la résolution de problèmes par la mise en œuvre de suites d'opérations élémentaires selon un processus défini aboutissant à une **solution**. Il ne faut pas la confondre avec la programmation informatique qui est sa mise en application. [Source wikipédia](https://fr.wiktionary.org/wiki/algorithmie#:~:text=Nom%20commun&text=Domaine%20d'%C3%A9tude%20de%20la,est%20sa%20mise%20en%20application.)
