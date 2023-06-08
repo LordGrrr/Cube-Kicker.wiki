@@ -61,7 +61,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Fil noir = privé/intime.
 * Fil transparent = le réel (alias [42](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy)).
 * Fil blanc = l'officiel (des spectacles dans mon cas).
-### Psyché vous punis de ne pas savoir ce que vous faites là ou elle-même est face à l'inconnu.
+### Psyché vous punis de ne pas savoir ce que vous faites là ou elle-même/aime est face à l'inconnu.
 ###
 ###
 ###
