@@ -44,6 +44,11 @@ Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en de
 
 ***
 
+### Holistique (fr) [Adjectif]
+Qui s'intéresse à son objet dans sa globalité.
+
+***
+
 ### Holographique (fr) [HOLISTIQUE]
 Maman est un concept autant que maman est ma maman. Maman est:
 * Ma maman originelle (ouin-ouin).
