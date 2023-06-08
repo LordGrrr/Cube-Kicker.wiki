@@ -29,6 +29,6 @@ a = amplitude and q = frequency
 * y0 = 2^n/(xn)!
 * y1 = 2^n/(-xn)!
 * f(x) = sin(x.q)*a
-* y3 = y0 + y1 + f(x)
+* Resultant = y0 + y1 + f(x)
 ###
 Live demo [DESMOS](https://www.desmos.com/calculator/pr6mms0snd)
