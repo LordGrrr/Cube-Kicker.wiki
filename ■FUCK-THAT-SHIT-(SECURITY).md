@@ -14,7 +14,7 @@ Exemple de problème à résoudre:
 * **Réponse:** Et bien, la réponse est: "_Encore moins._"
 
 ### Initiation à la détection d'un bug.
-Exemple d'erreur dans l'énoncé (Sous-entendu la réponse est à l'intérieure).
+Exemple d'erreur dans l'énoncé (sous-entendu la réponse est à l'intérieure).
 ###
 To do
 
