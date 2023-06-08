@@ -2,7 +2,7 @@
 ***
 **Les rêves sont porteur de réel.**
 ###
-"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures) afin de parfaire notre observation de l'instant."
+"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures conscientes) afin de parfaire notre observation de l'instant (Résultante)."
 ***
 
 **DISCLAMER/WARNING:**
