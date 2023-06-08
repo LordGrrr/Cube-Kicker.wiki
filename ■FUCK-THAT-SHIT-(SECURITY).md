@@ -38,22 +38,22 @@ Référenciel 0°: En direction du nez, partant du visage.
 Transversales 90°: Les oreilles.
 ###
 45°: Dépend du regard et/ou de l'orientation du cou.
+
+### Modules et Bots
+Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre que soi-même.
+* Module => interne
+* Bot => externe
+### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS HERICORDIEN (+2).
+### Co-Directeur (alias sous-directeur) de [Havas Event](https://havasparis.com/une-nouvelle-copresidence-pour-havas-events/) en l'an de grâce (min.)2022-2023(max.), JE VAIS TE TUER DE MES MAINS NUES. JE LE JURE DE MON VIVANT!
+# NEW COMBINAISONS ON THE WAY YOU BLOODY BOTS IN [IDLE](https://en.wikipedia.org/wiki/Idleness) MODE.
 ***
-Transversales éléctronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
+Transversales électronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
 ***
 L'une comme l'un et l'un comme l'autre
 ***
 La négritude est du même tenant que les pauvres. Il s'agit d'une invention des riches.
 ***
 On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on ne peut que l'apprendre. [Ou](https://www.francaisfacile.com/exercices/exercice-francais-2/exercice-francais-3008.php) alors on le re-découvre.
-***
-### Modules et Bots
-Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre que soi-même.
-* Module => interne
-* Bot => externe
-### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS HERICORDIEN (+2).
-### Co-Directeur (alias sous-dirécteur) de **HavasEvent** en l'an de grâce 2022-2023, JE VAIS TE TUER DE MES MAINS NUES. JE LE JURE DE MON VIVANT!
-# NEW COMBINAISONS ON THE WAY YOU BLOODY BOT IN [IDLE](https://en.wikipedia.org/wiki/Idleness) MODE.
 ***
 Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
 ***
