@@ -5,6 +5,8 @@
 ### Initiation à la déduction.
 Exemple de problème à résoudre:
 ###
+Si vous ne m'aurez pas vivant, quand est-il une fois mort?
+###
 Réponse: Et bien, la réponse est: "_Encore moins._"
 
 ### Initiation à la détéction d'un bug.
