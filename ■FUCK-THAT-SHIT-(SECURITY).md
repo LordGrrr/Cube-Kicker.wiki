@@ -25,8 +25,8 @@ _Gaïa durant mon sommeil._
 * Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe. Destination entropie.
 
 Exemple:
-* [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux comprendre!
-* A: Je t'en l'oreille
+* [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux comprendre! (sous-entendu par soi-même, en opposition à apprendre sous-entendu à plusieurs).
+* A: Je t'en l'oreille, j'écoute.
 * _je tente de percevoir_
 * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
@@ -47,7 +47,8 @@ La négritude est du même tenant que les pauvres. Il s'agit d'une invention des
 ***
 On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on ne peut que l'apprendre. [Ou](https://www.francaisfacile.com/exercices/exercice-francais-2/exercice-francais-3008.php) alors on le re-découvre.
 ***
-
+* Module => interne
+* Bot => externe
 ### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS HERICORDIEN (+2).
 ### Co-Directeur (alias sous-dirécteur) de **HavasEvent** en l'an de grâce 2022-2023, JE VAIS TE TUER DE MES MAINS NUES. JE LE JURE DE MON VIVANT!
 # NEW COMBINAISONS ON THE WAY YOU BLOODY BOT IN [IDLE](https://en.wikipedia.org/wiki/Idleness) MODE.
