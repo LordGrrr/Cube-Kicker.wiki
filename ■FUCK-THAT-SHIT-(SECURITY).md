@@ -29,7 +29,7 @@ Exemple:
 * _je tente de percevoir_
 * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
 * B: je resserre, je pousse volonté vers oreille. 90° du regard.
-* C: Déduction: [Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là ou je suis heureux à 0°.](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY)#psych%C3%A9-vous-punis-de-ne-pas-savoir-ce-que-vous-faites-l%C3%A0-ou-elle-m%C3%AAme-est-face-%C3%A0-linconnu)
+* C: Déduction: [Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là où je suis heureux à 0°.](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY)#psych%C3%A9-vous-punis-de-ne-pas-savoir-ce-que-vous-faites-l%C3%A0-ou-elle-m%C3%AAme-est-face-%C3%A0-linconnu)
 * D: Conséquence: Pouvoir de nuisance sur autre que soi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela".
 ###
 Référenciel 0°: En direction du nez, partant du visage.
