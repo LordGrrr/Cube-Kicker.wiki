@@ -5,6 +5,9 @@ Du latin confer, signifiant « reportez-vous à », renvoie à un ouvrage, un pa
 
 ### Hyper-lien (fr) [INTERNET]
 Equivalent de l'abréviation latine **_cf._**
+
+***
+
 ### Système (fr) [DIDACTIQUE]
 Ensemble de structures et d'informations.
 
