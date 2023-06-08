@@ -35,7 +35,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * `A. E. van Vogt` [Wikipedia](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 ###
 
-> [PlayGround • Organic Remix](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
+* [PlayGround • Organic Remix](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
 
 ###
 > _En France, des chercheurs on en trouve mais des trouveurs on en cherche._
