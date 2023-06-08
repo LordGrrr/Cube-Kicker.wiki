@@ -13,7 +13,7 @@ Contexte:
 * `WHAT EVER`: Quand une porteuse à été trouvé mais aucun filtre n'a été généré **(Warning: reaching `stack-overflow`)**. 
 * `MAGIC`: Un **filtre-actif** à été généré mais on ne sait pas pourquoi.
 ***
-* `non-thing`: Everything except `thing`. mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
+* `non-thing`: Everything except `thing`. (Mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski))
 ***
 * CANVAS: [A]:`carrier_wave_index` [B]:`firstShot` [C]:`mainShot` [D]:`secondShot`  [E]:`active-filter`
 * If ([E] == null) (meaning without active-filter), the command `PAUSE` is thrown and [E] => CANVAS it self. The Limit is `stack_overflow`
