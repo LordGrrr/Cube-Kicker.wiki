@@ -23,6 +23,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ***
 **Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.**
 ***
+
 ## Spirit / inspiration:
 * [`Maksaens Denis`](https://www.maksaens-denis.com/)
 * [`Paula GUASTELLA et Federica Marrone`](https://blowfactory.com/) [Tokoy Hit 2017](https://www.youtube.com/watch?v=CaNmC6NtFWM&ab_channel=loran00001)
@@ -32,6 +33,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * `Claude Lévi-Strauss` [Wikipedia](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 * `Alfred Korzybski` [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 * `A. E. van Vogt` [Wikipedia](https://en.wikipedia.org/wiki/A._E._van_Vogt)
+* [PlayGround](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
 ###
 > _En France, des chercheurs on en trouve mais des trouveurs on en cherche._
 ###
