@@ -1,4 +1,4 @@
-### cf.
+### cf. (latin) [ABREVIATION]
 Du latin confer, signifiant « reportez-vous à », renvoie à un ouvrage, un passage, ou invite à une comparaison. Equivalent d'un hyper-lien (cf. hyper-lien).
 ### Hyper-lien (fr) [INTERNET]
 Equivalent de l'abréviation latine **_cf._**
