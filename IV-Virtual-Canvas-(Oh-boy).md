@@ -10,9 +10,11 @@
 ### For this present case, Data slots are [ACE] and function slots are [BD]:
 * Data slots maximum value is 1 thing for level 1, 2 things for level 2, 3 things for level 3 and 4 things for level 4 _should be simple..._
 * Function slots maximum value  is  factorial of player level.
-# IMPORTANT: [E] is always the resultant.
+### IMPORTANT: [E] is always the resultant.
 
-**Canvas logical gates: `And NOT`, `Or NOT`, `INV` (going to base n), `Yand` `Yor` `Xand`**
+**Canvas logical gates: `And NOT`, `Or NOT`, `INV` (going to base n), `Xand`**
+###
+**New logical gate: `Yand` `Yor`**
 
 ###
 _"When coding, the use of `NOT` is very frequent. A developer manage easily its behavior but throw the hardware towards the user, this shift can't be difficult to perceive."_
