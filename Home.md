@@ -23,7 +23,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ***
 **Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.**
 ***
-## Spirit/inspiration:
+## Spirit / inspiration:
 * [`Maksaens Denis`](https://www.maksaens-denis.com/)
 * [`Paula GUASTELLA et Federica Marrone`](https://blowfactory.com/) [Tokoy Hit 2017](https://www.youtube.com/watch?v=CaNmC6NtFWM&ab_channel=loran00001)
 * `Laurent BEYSSON` 
