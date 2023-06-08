@@ -1,6 +1,6 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
 ***
-**Les rêves sont porteur de réel.**
+**Les rêves sont porteur de réel.** (cf. [Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard))
 ###
 "Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures conscientes) afin de parfaire notre observation de l'instant (Résultante)."
 ***
