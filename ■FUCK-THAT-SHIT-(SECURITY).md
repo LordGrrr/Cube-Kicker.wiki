@@ -6,7 +6,7 @@ _Time-stamp: printemps/été 2023_
 * Age calendaire => annuel
 * Age saisonnier => annuel * 4 saisons (printemps, été, automne et hiver)
 ###
-Exemple: Si j'ai 50 ans [grégorien](https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien), j'ai déjà vécu environ 200 saisons.
+**Exemple:** _Si j'ai 50 ans [grégorien](https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien), j'ai déjà vécu environ 200 saisons._
 ### Initiation à la déduction.
 Exemple de problème à résoudre:
 ###
