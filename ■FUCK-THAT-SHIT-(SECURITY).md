@@ -47,6 +47,8 @@ La négritude est du même tenant que les pauvres. Il s'agit d'une invention des
 ***
 On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on ne peut que l'apprendre. [Ou](https://www.francaisfacile.com/exercices/exercice-francais-2/exercice-francais-3008.php) alors on le re-découvre.
 ***
+### Modules et Bots
+Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre que soi-même.
 * Module => interne
 * Bot => externe
 ### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS HERICORDIEN (+2).
