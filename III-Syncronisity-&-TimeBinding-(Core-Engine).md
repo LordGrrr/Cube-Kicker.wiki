@@ -20,4 +20,4 @@ Contexte:
 
 ***
 * Post-Bind in case of bug detected (fitting-function).
-* Warning: To post-Bind (implicitement conscient) donne l'illusion d'avoir raison si on ne le prend pas en compte. Illusion par rapport à un regard externe et non-interne.
+* Warning: To post-Bind (implicitement conscient) donne l'illusion d'avoir raison si on ne le prend pas en compte. Illusion par rapport à un regard externe et non-interne. Personnellement, l'amour et la bienveillance envers soi-même et autrui prend tout son sens ici...
