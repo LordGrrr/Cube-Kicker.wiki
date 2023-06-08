@@ -16,7 +16,7 @@
 **Canvas logical gates: `And NOT`, `Or NOT`, `Xand`**
 ###
 **New logical gate: `Yand` `Yor` and `INV` (going to base n)**
-### [42 - 24]
+
 ###
 temp: Where Xand (`XnOR`) makes the bridge between classic and now, between CPU and GPU.
 ###
@@ -48,6 +48,7 @@ Dissociative Mode: 4 possible combinations (relative to [ABCD]) for all levels:
 * `(2  + 2)! => 24 things`
 
 To do: 
+### [42 - 24]
 * 2 + 2 = 4 `manuel`
 * 2 * 2 = 4 `semi-automatique`
 * 2²    = 4 `automatique`
