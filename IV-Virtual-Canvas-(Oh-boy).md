@@ -1,5 +1,4 @@
-# Coder & Debugger (De 1 vers 2 et de 2 vers 1) Y
-
+# Coder & Debugger (De 1 vers 2 et de 2 vers 1) 
 ### To do
 * _temp:If bug detected (meaning without active-filter), the command `PAUSE` is thrown._
 * _Mot-clef/Champs: ..._
@@ -13,7 +12,8 @@
 * Function slots maximum value  is  factorial of player level.
 # IMPORTANT: [E] is always the resultant.
 
-**New logical gates: `AND NOT` `OR NOT` and `INV` going to base n**
+**Canvas logical gates: `And NOT`, `Or NOT`, `INV` (going to base n), `Yand` `Yor` `Xand`**
+
 ###
 _"When coding, the use of `NOT` is very frequent. A developer manage easily its behavior but throw the hardware towards the user, this shift can't be difficult to perceive."_
 
