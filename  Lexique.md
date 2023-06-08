@@ -53,3 +53,6 @@ Habitant d'une capitale.
 
 ### Capitalisme (fr) [Piratage taxonomial]
 Relatif au savoir vivre dans une capitale.
+
+### Communisme (fr) [HISTOIRE]
+Source historique. cf. Karl Marx [Source wikipedia](https://en.wikipedia.org/wiki/Karl_Marx)
