@@ -75,7 +75,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 
 ### Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu.
 ###
-# Auto-détection de l'auto-justification du tchou-tchou le train un plus un égale un.
+# Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un.
 ###
 ###
 ###
