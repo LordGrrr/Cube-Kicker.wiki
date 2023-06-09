@@ -1,6 +1,6 @@
-**DISCLAMER/WARNING:**
-**To do**
+Passerelle vers le projet [Escape Game](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki)
 
+ 
 Référence: [Claude Lévi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 
 ### Un plan de travail pour travailler sur le plan sans avoir de plan...
