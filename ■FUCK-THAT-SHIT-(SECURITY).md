@@ -81,7 +81,8 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * B: "_Certes, mais je pense que malgrès l'odeur, vous vous auto-justifié._"
 * A: "_En effet je suis vraiment trop fort._"
 * B: "_Cher ami votre auto-validation est de la plus belle des éloquences._"
-* A:"_Tu m'casses les couilles avec *tes* auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
+* A: "_Tu m'casses les couilles avec *tes* auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
+* B: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous._"
 ###
 ###
 ###
