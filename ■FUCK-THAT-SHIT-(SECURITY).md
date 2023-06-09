@@ -80,7 +80,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * A: "_J'ai fait caca dans ma culotte mais c'est parce que j'avais envie depuis longtemps."
 * B: "_Certes, mais je pense que malgrès l'odeur, vous vous auto-justifié._"
 * A: "_En effet je suis vraiment trop fort._"
-* B: "_Cher ami votre auto-justification est de la plus belle des éloquences._"
+* B: "_Cher ami votre auto-validation est de la plus belle des éloquences._"
 * A:"_Tu m'casses les couilles avec *tes* auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
 ###
 ###
