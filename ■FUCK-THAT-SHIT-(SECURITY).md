@@ -67,6 +67,7 @@ Un plan de travail pour travailler sur le plan sans avoir de plan.
 ###
 Afin de faire tout ce qu'il faut faire pour ce faire.
 ***
+### Trame temporelle
 * **Fil noir = le privé / l'intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
 * **Fil transparent = le réel** (alias [42](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy)).
 * **Fil blanc = l'officiel** (des spectacles dans mon cas).
