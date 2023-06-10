@@ -4,7 +4,7 @@
 ###
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 
-# _Headline_ (temp)
+# temp
 * Un programme qui **nourri** un programme (programme dans le programme) .
 * Un programme qui **pousse** en jouant avec (itérations/passes).
 * Un programme qui **se complexifie** naturellement (algorithmique).
