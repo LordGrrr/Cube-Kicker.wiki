@@ -43,7 +43,7 @@ Exemple:
 * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
 * B: je resserre, je pousse Volonté vers oreille (_90° du regard_).
 * C: Déduction: [Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là où je suis heureux à 0°.](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY))
-* D: Conséquence: Pouvoir de nuisance sur autre que soi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela". cf. [Gérald Darmanin](https://en.wikipedia.org/wiki/Karl_Marx)
+* D: Conséquence: Pouvoir de nuisance sur autre que soi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela". cf. [Gérald Darmanin](https://en.wikipedia.org/wiki/Karl_Marx) et [l'entendement](https://fr.wikipedia.org/wiki/Emmanuel_Macron)
 ###
 Référenciel 0°: En direction du nez, partant du visage.
 ###
