@@ -16,7 +16,12 @@ Contexte:
 ***
 * `non-thing`: Everything except `thing`. (Mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski))
 ***
-* CANVAS: [A]:`carrier_wave_index` [B]:`firstShot` [C]:`mainShot` [D]:`secondShot`  [E]:`active-filter`
+**CANVAS:**
+* [A]:`carrier_wave_index`
+* [B]:`firstShot`
+* [C]:`mainShot`
+* [D]:`secondShot`
+* [E]:`active-filter`
 * If ([E] == null) (meaning without active-filter), the command `PAUSE` is thrown and [E] => CANVAS it self. The Limit is `stack_overflow`
 
 ***
