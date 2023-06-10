@@ -26,10 +26,9 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 
 ## Spirit / inspiration:
 * [`Maksaens Denis`](https://www.maksaens-denis.com/)
-* [`Federica Marrone`](https://blowfactory.com/) [Universitaire](https://www.google.com/search?q=universitaire&biw=958&bih=967&sxsrf=APwXEdeEcrRQ3Sk7WULsvs5_LjZS8Uhzpw%3A1686292307039&ei=U8eCZLzsAfCakdUPmYKSwAQ&ved=0ahUKEwj84cqvyLX_AhVwTaQEHRmBBEgQ4dUDCBA&uact=5&oq=universitaire&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIKCAAQgAQQRhD_ATIFCAAQgAQyBQgAEIAEMgUIABCABDIHCC4QgAQQCjIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOgwIIxCKBRATEIAEECc6BAgjECc6DgguEIAEELEDEIMBENQCOgsIABCABBCxAxCDAToLCC4QgAQQxwEQrwE6DgguEIAEELEDEMcBENEDOgsILhCKBRCxAxCDAToLCC4QgAQQsQMQgwE6CAgAEIAEELEDOgsILhCDARCxAxCABDoLCAAQigUQsQMQgwE6EQguEIAEELEDEIMBEMcBENEDOggILhCABBDUAjoFCC4QgAQ6BwgAEIAEEApKBAhBGABQAFiOFmC1GmgAcAF4AIABU4gBoAeSAQIxM5gBAKABAcABAQ&sclient=gws-wiz-serp) et [polyglotte](https://www.google.com/search?q=polyglotte&biw=958&bih=967&sxsrf=APwXEdcvpR_FlrfgQp7nKVoQwAPBDtpPMQ%3A1686292372111&ei=lMeCZJifBq-ZkdUPhO-omA8&ved=0ahUKEwiYuc7OyLX_AhWvTKQEHYQ3CvMQ4dUDCBA&uact=5&oq=polyglotte&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIHCCMQigUQJzIICAAQgAQQsQMyBQgAEIAEMgUILhCABDILCC4QgAQQxwEQrwEyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDoMCCMQigUQExCABBAnOgQIIxAnOgsIABCABBCxAxCDAToOCC4QgAQQsQMQgwEQ1AI6BwguEIoFEEM6BwgAEIoFEEM6EAguEIoFEMcBEK8BENQCEEM6DQgAEIoFELEDEIMBEEM6CgguEIoFENQCEEM6DQguEIoFEMcBEK8BEEM6CwguEIAEELEDEIMBOg0ILhCKBRCxAxCDARBDOhMILhCKBRCxAxCDARDHARCvARBDOgsILhCABBCxAxDUAkoECEEYAFAAWIkQYPYRaABwAXgAgAFViAHdBZIBAjEwmAEAoAEBwAEB&sclient=gws-wiz-serp).
-* [`Laurent BEYSSON`](https://www.facebook.com/lbeysson) 
+* [`Federica Marrone` `Laurent BEYSSON`](https://www.facebook.com/lbeysson) 
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
-* [`Cédric Villani`](https://www.cedricvillani.org/) ([Medal Fields] (https://en.wikipedia.org/wiki/Fields_Medal))
+* [`Cédric Villani`](https://www.cedricvillani.org/) ([Medal Fields](https://en.wikipedia.org/wiki/Fields_Medal))
 * `Alan TURING` [Wikipedia](https://en.wikipedia.org/wiki/Alan_Turing)
 * `Claude Lévi-Strauss` [Wikipedia](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 * `Alfred Korzybski` [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Korzybski)
