@@ -1,3 +1,6 @@
+
+![150px-Insigne_régimentaire_du_74e_régiment_d'artillerie](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/c03e3a74-5283-41d5-8f90-14e7362b1889)
+
 _Time-stamp: printemps/été 2023_
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
 * **me-self**__: "_2 young 2 be wise_" (cf. [Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
