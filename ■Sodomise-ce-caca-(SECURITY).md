@@ -50,7 +50,7 @@ Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre
 * Module => interne
 * Bot => externe
 ### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS HERICORDIEN (+2).
-### Co-Directeur (alias sous-directeur) de [Havas Event](https://havasparis.com/une-nouvelle-copresidence-pour-havas-events/) en l'an de grâce (min.)2022-2023(max.), JE VAIS TE TUER DE MES MAINS NUES. JE LE JURE DE MON VIVANT!
+### Frédéric BAULT (alias sous-directeur) de [Havas Event](https://havasparis.com/une-nouvelle-copresidence-pour-havas-events/) en l'an de grâce (min.)2022-2023(max.), JE VAIS TE TUER DE MES MAINS NUES. JE LE JURE DE MON VIVANT!
 # NEW COMBINAISONS ON THE WAY YOU BLOODY BOTS IN [IDLE](https://en.wikipedia.org/wiki/Idleness) MODE.
 ***
 Transversales électronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
