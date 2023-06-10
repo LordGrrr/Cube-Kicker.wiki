@@ -85,7 +85,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous._"
 ###
 ### Réponse au _bug detection_
-[Et bien, la réponse est: "_Encore moins._"](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0Sodomise-ce-caca-%28SECURITY%29/_edit#initiation-%C3%A0-la-d%C3%A9tection-dun-bug-sous-entendu-%C3%A0-la-d%C3%A9duction)
+[Et bien, la réponse est: "_Encore moins._"](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0Sodomise-ce-caca-(SECURITY)#initiation-%C3%A0-la-d%C3%A9tection-dun-bug-sous-entendu-%C3%A0-la-d%C3%A9duction)
 ###
 ###
 ###
