@@ -51,6 +51,8 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ###
 ## La conscience est interface à l'Univers car elle est issue de l'Univers.
+Psyché S'occupe de la mise en relation.
+
 ## Un présent constant dans lequel il y a tous les mouvements
 * La première marche c'est la physique (chimie cf. [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
 * La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
