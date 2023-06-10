@@ -84,6 +84,8 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Cosine jr de AC3: "_Tu m'casses les couilles avec *tes* auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous._"
 ###
+### Réponse:
+Et bien, la réponse est: "_Encore moins._"
 ###
 ###
 ###
