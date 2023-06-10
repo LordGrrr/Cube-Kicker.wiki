@@ -57,7 +57,9 @@ Exemple:
   
 **Transversales 90°: Les oreilles.**
   
-**45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale.**
+**45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale et que dire _avec les pieds_.**
+
+***
 
 ### Modules et Bots
 Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre que soi-même.
