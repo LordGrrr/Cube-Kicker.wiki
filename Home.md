@@ -29,10 +29,10 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * [`Federica Marrone & Laurent BEYSSON`](https://www.facebook.com/lbeysson) 
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
 * [`Cédric Villani`](https://www.cedricvillani.org/) ([medal Fields](https://en.wikipedia.org/wiki/Fields_Medal))
-* `Alan TURING` [Wikipedia](https://en.wikipedia.org/wiki/Alan_Turing)
-* `Claude Lévi-Strauss` [Wikipedia](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
-* `Alfred Korzybski` [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Korzybski)
-* `A. E. van Vogt` [Wikipedia](https://en.wikipedia.org/wiki/A._E._van_Vogt)
+* [`Alan TURING`](https://en.wikipedia.org/wiki/Alan_Turing)  (alias "_Qu'est-ce tu veux à ma maman?"_)
+* [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
+* [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
+* [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 ###
 
 * [PlayGround • Organic Remix](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
