@@ -16,7 +16,7 @@ _Indice: la réponse est à l'intérieure._
 Problème à résoudre:
   
 * Si vous ne m'aurez pas vivant, quand est-il une fois mort?
-* [**Réponse:**](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0Sodomise-ce-caca-(SECURITY)#r%C3%A9ponse-au-bug-detection)
+* [**Réponse**](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0Sodomise-ce-caca-(SECURITY)#r%C3%A9ponse-au-bug-detection)
 
 
 
