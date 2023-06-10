@@ -22,7 +22,8 @@ Contexte:
 * C: `mainShot`
 * D: `secondShot`
 * E: `active-filter`
-* If ([E] == null) (meaning without active-filter), the command `PAUSE` is thrown and [E] => CANVAS it self. The Limit is `stack_overflow`
+* If (E is null) _meaning without active-filter_
+* * a command is thrown and E become the canva it self. The Limit occurs when stack overflow is reached.
 
 ***
 * Post-Bind in case of bug detected (fitting-function).
