@@ -16,7 +16,7 @@ _Indice: la réponse est à l'intérieure._
 Problème à résoudre:
   
 * Si vous ne m'aurez pas vivant, quand est-il une fois mort?
-* **Réponse:** Et bien, la réponse est: "_Encore moins._"
+* [**Réponse:**](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0Sodomise-ce-caca-%28SECURITY%29/_edit#r%C3%A9ponse)
 
 
 
@@ -84,8 +84,8 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Cosine jr de AC3: "_Tu m'casses les couilles avec *tes* auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous._"
 ###
-### Réponse:
-Et bien, la réponse est: "_Encore moins._"
+### Réponse au _bug detection_
+[Et bien, la réponse est: "_Encore moins._"](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0Sodomise-ce-caca-%28SECURITY%29/_edit#initiation-%C3%A0-la-d%C3%A9tection-dun-bug-sous-entendu-%C3%A0-la-d%C3%A9duction)
 ###
 ###
 ###
