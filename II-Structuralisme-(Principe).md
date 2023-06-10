@@ -14,4 +14,5 @@ Pédagogie: To Do
 ### Les mots
 * Les mots sont avant tout du son, de l'acoustique. Nous les percevons grâce et par les zozores dès le plus jeune âge.
 * Les mots sont aussi du muscle. Muscles des poumons, muscles du larynx et muscles de la bouche. Nous les **apprenons** au fil des interactions.
+* Les mots portent du sens, du concept, de la représentation. Ils ont une **fonction** transversale dans l'interaction inter-humaine.
 
