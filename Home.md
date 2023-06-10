@@ -28,7 +28,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 
 * [`Federica Marrone & Laurent BEYSSON`](https://www.facebook.com/lbeysson) (alias 4 ever and ever and ever ...)
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
-* [`Cédric Villani`](https://www.cedricvillani.org/)
+* [`Cédric Villani`](https://www.cedricvillani.org/) (alias "_Il faut sauver le soldat Ryan_")
 * [`Alan TURING`](https://en.wikipedia.org/wiki/Alan_Turing)  (alias "_Qu'est-ce tu veux à ma maman?"_)
 * [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 * [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
