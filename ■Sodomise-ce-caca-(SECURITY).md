@@ -21,6 +21,8 @@ Problème à résoudre:
 
 
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (et/ou malheureux) il y a un enfant qui a été heureux.
+_(Sans oublier les orphelins.)_
+  
 _Gaïa durant mon sommeil._
 
 ***
