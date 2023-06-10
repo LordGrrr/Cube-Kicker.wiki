@@ -16,7 +16,7 @@ Problème à résoudre:
 * Si vous ne m'aurez pas vivant, quand est-il une fois mort?
 * Et bien, la réponse est: "_Encore moins._"
 
-### Initiation à la détection d'un bug (sous-entendu à la déduction).
+### Initiation à la détection d'un bug.
 _Indice: la réponse est à l'intérieure._
 * Monsieur, vous êtes un connard. Mais rassurez-vous, cela arrive à des gens bien. (oops)
 
