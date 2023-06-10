@@ -33,7 +33,7 @@ _(Qu'en est-il des orphelins?)_
 _Gaïa durant mon sommeil._
 
 ***
-* Dans l'éléctronique de nos chimies, toutes questions amènent à un silence, ou du moins ------------> devrait.
+* Dans l'éléctronique de nos chimies, toutes questions amènent à un silence, ou du moins - - - - - devrait.
 * {Accoustique, éléctronique} `couple`, {linéaire, transversale} `couple`, {poly, multi, mono} `trinôme`, {idiot} `monogramme`
 * La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?
 
