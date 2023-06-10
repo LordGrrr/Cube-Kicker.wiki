@@ -57,7 +57,7 @@ Référenciel 0°: En direction du nez, partant du visage.
 ###
 Transversales 90°: Les oreilles.
 ###
-45°: Dépend du regard et/ou de l'orientation du cou.
+45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale.
 
 ### Modules et Bots
 Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre que soi-même.
