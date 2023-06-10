@@ -26,7 +26,7 @@ _Indice: la réponse est à l'intérieure._
 ### Pour en finir avec les trou noirs hyper massifs et l'anti-gravité:
 * Question: "_Qu'est-ce la gravité_?"
 * Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
-* Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique_."
+* Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (et/ou malheureux) il y a un enfant qui a été heureux.
 _(Qu'en est-il des orphelins?)_
   
