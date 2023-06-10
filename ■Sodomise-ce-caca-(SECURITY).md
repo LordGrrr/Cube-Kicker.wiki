@@ -1,6 +1,6 @@
 _Time-stamp: printemps/été 2023_
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
-* **me-self**__: "_2 young 2 be wise_" (cf. Secrètaire BEYSSON. Dîplomé du 74ème R.A. de Belfort)
+* **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 ***
  I love [DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
 # Page bordel. Sous-entendu "on" verra plus tard.
@@ -9,16 +9,16 @@ _Time-stamp: printemps/été 2023_
 * Age saisonnier => annuel * [four saisons](https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)) (printemps, été, automne et hiver)
 ###
 **Exemple:** _Si j'ai 50 ans [grégorien](https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien), j'ai déjà vécu environ 200 saisons (+ ou - 2 saisons)._
-### Initiation à la déduction.
-Exemple de problème à résoudre:
-###
+
+### Initiation à la détection d'un bug (sous-entendu à la déduction).
+_Indice: la réponse est à l'intérieure._
+  
+Problème à résoudre:
+  
 * Si vous ne m'aurez pas vivant, quand est-il une fois mort?
 * **Réponse:** Et bien, la réponse est: "_Encore moins._"
 
-### Initiation à la détection d'un bug.
-Exemple d'erreur dans l'énoncé (sous-entendu la réponse est à l'intérieure).
-###
-To do
+
 
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (et/ou malheureux) il y a un enfant qui a été heureux.
 _Gaïa durant mon sommeil._
