@@ -75,3 +75,5 @@ La locution "_Oui mais, il faut y a qu'à_" envoie vers tchou-tchou le petit tra
 "_Il faut être redondant...
 ***
 Les philosophes de la grèce Antique personifiaient les concepts. Ils évoquaient Conscience, Volonté, Nature ou même Gaïa comme des [entités](http://www.synonymo.fr/synonyme/entit%C3%A9s), des personnes à qui l'on parlent.
+###
+* [PlayGround • Organic Remix](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
