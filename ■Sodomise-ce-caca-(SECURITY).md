@@ -10,14 +10,15 @@ _Time-stamp: printemps/été 2023_
 ###
 **Exemple:** _Si j'ai 50 ans [grégorien](https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien), j'ai déjà vécu environ 200 saisons (+ ou - 2 saisons)._
 
-### Initiation à la détection d'un bug (sous-entendu à la déduction).
-_Indice: la réponse est à l'intérieure._
+### Initiation à la déduction.
   
 Problème à résoudre:
-  
 * Si vous ne m'aurez pas vivant, quand est-il une fois mort?
-* [**Réponse**](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0Sodomise-ce-caca-(SECURITY)#r%C3%A9ponse-au-bug-detection)
+* Et bien, la réponse est: "_Encore moins._"
 
+### Initiation à la détection d'un bug (sous-entendu à la déduction).
+_Indice: la réponse est à l'intérieure._
+* Monsieur, vous êtes un connard. Mais rassurez-vous, cela arrive à des gens bien. (oops)
 
 
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (et/ou malheureux) il y a un enfant qui a été heureux.
@@ -87,8 +88,6 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Cosine jr de AC3: "_Tu m'casses les couilles avec *tes* auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous._"
 ###
-### Réponse au _bug detection_
-[Et bien, la réponse est: "_Encore moins._"](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0Sodomise-ce-caca-(SECURITY)#initiation-%C3%A0-la-d%C3%A9tection-dun-bug-sous-entendu-%C3%A0-la-d%C3%A9duction)
 ###
 ###
 ###
