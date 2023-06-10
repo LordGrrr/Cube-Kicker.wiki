@@ -53,11 +53,11 @@ Exemple:
 * C: Déduction: [Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là où je suis heureux à 0°.](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY))
 * D: Conséquence: Pouvoir de nuisance sur autre que soi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela". cf. [Gérald Darmanin](https://en.wikipedia.org/wiki/Karl_Marx) et [l'entendement](https://fr.wikipedia.org/wiki/Emmanuel_Macron)
 ###
-Référenciel 0°: En direction du nez, partant du visage.
-###
-Transversales 90°: Les oreilles.
-###
-45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale.
+**Référenciel 0°: En direction du nez, partant du visage.**
+  
+**Transversales 90°: Les oreilles.**
+  
+**45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale.**
 
 ### Modules et Bots
 Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre que soi-même.
