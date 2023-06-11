@@ -17,12 +17,14 @@ _Time-stamp: printemps/été 2023_
   
 Problème à résoudre:
 * Si vous ne m'aurez pas vivant, quand est-il une fois mort?
-* Et bien, la réponse est: "_Encore moins._"
+* Et bien, la réponse est: **Encore moins**.
 
-### Initiation à la détection d'un bug.
+### Initiation à la détection d'un bug:
 _Indice: la réponse est à l'intérieure._
 * Monsieur, vous êtes un connard. Mais rassurez-vous, cela arrive à des gens bien. (oops)
 
+### Initiation à la détection d'évidence:
+* Si ma tante en avaient, on l'appellerait mon oncle.
 ***
 
 ### Pour en finir avec les trou noirs hyper massifs et l'anti-gravité:
