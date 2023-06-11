@@ -105,9 +105,11 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
 
 ## Séquences labiales endogène hyper-agaçantes
-* Oui mais
+* Oui mais ceci-cela
 * Pourquoi ceci-cela
-* J'aimerais comprendre
+* J'aimerais comprendre ceci-cela
+* Et moi j'te dit que ceci-cela
+* moi-je ceci cela
 ###
 ###
 ###
