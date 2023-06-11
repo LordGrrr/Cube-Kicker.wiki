@@ -117,9 +117,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Et moi j'te dit que ceci-cela? _Contre-mesure: "Et moi je te dis que: 'je te dis que je te dis.'"_
 * moi-je ceci cela? _Contre-mesure: Hélas, pas grand chose à faire, juste "grandi(e) un peu" (sous-entendu, fais un effort)._
 > Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question?
-Prendre en compte:
-* * Vessie & lanterne <=> méli-mélo.
-* * Contexte de l'émetteur et interprétation du récepteur.
+
 
 
 ###
