@@ -100,6 +100,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 
 # Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu.
 ###
+# Problématique perçu chez les FR:
 ## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
 ### Exemple:
 * Cosine jr de AC3: "_J'ai fait caca dans ma culotte mais c'est parce que je me retenais depuis longtemps._"
