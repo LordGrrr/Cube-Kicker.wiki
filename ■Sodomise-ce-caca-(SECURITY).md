@@ -93,9 +93,9 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * **Fil blanc = l'officiel** (des spectacles dans mon cas).
 * **Fil rouge = chacun le sien.** Apprentissage unipersonnel (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).
 
-### Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu.
+# Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu.
 ###
-# Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
+## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
 ### Exemple:
 * Cosine jr de AC3: "_J'ai fait caca dans ma culotte mais c'est parce que je me retenais depuis longtemps._"
 * Beysson: "_Certes, mais je pense que malgrès l'odeur, vous vous **auto-justifié**._"
@@ -103,6 +103,11 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Beysson: "_Cher ami votre **auto-validation** est de la plus belle des éloquences._"
 * Cosine jr de AC3: "_Tu m'casses les couilles avec **tes** auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
+
+## Séquences labiales endogène hyper-agaçantes
+* Oui mais
+* Pourquoi ceci-cela
+* J'aimerais comprendre
 ###
 ###
 ###
