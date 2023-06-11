@@ -119,8 +119,13 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * moi-je ceci cela? _Contre-mesure: Hélas, pas grand chose à faire, juste "grandi(e) un peu" (sous-entendu, fais un effort)._
 > Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question?
 
-
-
+### Etre poli ou sincère, il faut choisir
+  
+**Etre poli ou non peu être non-sincère. Cela dépend du contexte. Du faite, dans l'expression, le contexte peut-être posé avant ou après la politesse.**
+  
+Exemples:
+* Je suis désolé [politesse] de ne pas être désolé [contexte].
+* Il se fait tard [contexte], merci de bien vouloir partir [politesse].
 ###
 ###
 ###
