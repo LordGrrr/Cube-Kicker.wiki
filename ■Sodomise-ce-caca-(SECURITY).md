@@ -7,6 +7,11 @@ _Time-stamp: printemps/été 2023_
 ***
  I love [DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
 # Page bordel. Sous-entendu "on" verra plus tard.
+* Endogène: Ce qui vient de l'intérieur.
+* Exogène: Ce qui vient de l'extérieur.
+
+
+***
 
 * Age calendaire => annuel
 * Age saisonnier => annuel * [four saisons](https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)) (printemps, été, automne et hiver)
