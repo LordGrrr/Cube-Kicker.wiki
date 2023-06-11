@@ -1,5 +1,7 @@
 ## La conscience est une interface à l'Univers car elle est issue de l'Univers.
-Psyché s'occupe au minimum de la mise en relation.
+Psyché s'occupe au minimum de la mise en relation. Forme et Tempo appartiennent à la Nature, à l'Univers.
+> Sans hasard, pas de vie.
+
 ### Fonction de syncronisation
 Mise en relation **holistique**.
 
