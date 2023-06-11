@@ -115,6 +115,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Pourquoi ceci-cela? _Contre-mesure: "Parce que."_
 * J'aimerais comprendre ceci-cela. _Contre-mesure: "Ok."_
 * Et moi j'te dit que ceci-cela? _Contre-mesure: "Et moi je te dis que: 'je te dis que je te dis.'"_
+* Comment ça ceci cela? _Contre-mesure: "Comment ça comment ça ceci-cela?"_
 * moi-je ceci cela? _Contre-mesure: Hélas, pas grand chose à faire, juste "grandi(e) un peu" (sous-entendu, fais un effort)._
 > Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question?
 
