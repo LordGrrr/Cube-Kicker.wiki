@@ -110,14 +110,14 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
 
 ## Séquences labiales endogène hyper-agaçantes
-* Oui mais ceci-cela
-* Pourquoi ceci-cela
-* J'aimerais comprendre ceci-cela
-* Et moi j'te dit que ceci-cela
-* moi-je ceci cela
+* Oui mais ceci-cela. _Contre-mesure: "Non mais oui."_
+* Pourquoi ceci-cela? _Contre-mesure: "Parce que."_
+* J'aimerais comprendre ceci-cela. _Contre-mesure: "Ok."_
+* Et moi j'te dit que ceci-cela? _Contre-mesure: "Et moi je te dis que: 'je te dis que je te dis.'"_
+* moi-je ceci cela? _Contre-mesure: Hélas, pas grand chose à faire, juste "grandi(e) un peu" (sous-entendu, fais un effort)._
 > Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question?
-* Vessie & lanterne => méli-mélo.
-* Contexte de l' émetteur et interprétation du récepteur.
+* * Vessie & lanterne => méli-mélo.
+* * Contexte de l'émetteur et interprétation du récepteur.
 
 
 ###
