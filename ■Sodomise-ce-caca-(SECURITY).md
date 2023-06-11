@@ -7,8 +7,8 @@ _Time-stamp: printemps/été 2023_
 ***
  I love [DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
 # Page bordel. Sous-entendu "on" verra plus tard.
-* Endogène: Ce qui vient de l'intérieur.
-* Exogène: Ce qui vient de l'extérieur.
+* **Endogène:** Ce qui vient de l'intérieur.
+* **Exogène:** Ce qui vient de l'extérieur.
 
 
 ***
@@ -115,6 +115,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * J'aimerais comprendre ceci-cela
 * Et moi j'te dit que ceci-cela
 * moi-je ceci cela
+Plus généralement, tout ce qui est fait pour agacer.
 ###
 ###
 ###
