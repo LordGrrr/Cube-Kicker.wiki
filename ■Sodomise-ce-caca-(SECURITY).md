@@ -116,8 +116,8 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Et moi j'te dit que ceci-cela
 * moi-je ceci cela
 > Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question?
-* Vessie & lanterne (meli-melo)
-* Contexte (émetteur) et interprétation(récepteur)
+* Vessie & lanterne => méli-mélo.
+* Contexte de l' émetteur et interprétation du récepteur.
 
 
 ###
