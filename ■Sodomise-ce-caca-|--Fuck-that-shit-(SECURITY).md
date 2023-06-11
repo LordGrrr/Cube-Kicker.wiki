@@ -110,6 +110,10 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * Cosine jr de AC3: "_Tu m'casses les couilles avec **tes** auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
 
+## Usurpation d'identité, locution "Je suis":
+* A: "Je suis monsieur Bidule."
+* B: "Je suis du verbe être ou bien du verbe suivre?"
+
 ## Séquences labiales endogène hyper-agaçantes
 * Oui mais ceci-cela. _Contre-mesure: "Non mais oui."_
 * Pourquoi ceci-cela? _Contre-mesure: "Parce que."_
@@ -119,8 +123,7 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 * moi-je ceci cela? _Contre-mesure: Hélas, pas grand chose à faire, juste "grandi(e) un peu" (sous-entendu, fais un effort)._
 > Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question?
 
-### Etre poli ou sincère, il faut choisir
-  
+### Etre poli ou sincère, il faut choisir 
 **Etre poli ou non peu être non-sincère. Cela dépend du contexte. Du faite, dans l'expression, le contexte peut-être posé avant ou après la politesse.**
   
 Exemples:
