@@ -50,7 +50,9 @@ _Gaïa durant mon sommeil._
 ***
 ## Je veux et j'exige
 ### [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
-  
+>* 1.Endogène (en moi-même) => Par moi-même ou par mimétisme technologique.
+>* 2.Exogène (par moi-même) => Avec mon temps propre.
+**Ici, cas de figure 1.**
 * A: Je t'en l'oreille, j'écoute.
 * * _je tente de percevoir dedans avec un reflex pour dehors_ 
 * * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
