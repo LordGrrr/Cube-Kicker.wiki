@@ -50,7 +50,7 @@ _Indice: la réponse est à l'intérieure._
 > * N'ayant plus d'observation pertinente à me mettre sous la dent, je prends la décision de me retourner afin de profiter du spectacle [galactico-univers-uni](https://fr.wikipedia.org/wiki/Michel_Jonasz).
 * * La vision qui m'apparait alors me glace le sang! Je vois les étoiles s'éteindre les unes après les autres. **L'Univers s'éteint littéralement sous mes yeux!**
   
-[N.B.:](https://fr.wikipedia.org/wiki/Nota_bene) _Ou [ce monsieur](https://fr.wikipedia.org/wiki/Thibault_Damour) à vue deux couilles noires hyper-massives se rentrer l'une dans l'autre pour émettre le son d'un chant d'oiseau?!!!
+[N.B.:](https://fr.wikipedia.org/wiki/Nota_bene) _Ou [ce monsieur](https://fr.wikipedia.org/wiki/Thibault_Damour) à vue deux couilles noires hyper-massives se rentrer l'une dans l'autre pour émettre le son d'un chant d'oiseau?!!!_
 * Réponse: Je n'en sais rien mais cela doit être parce que je suis au [r.s.a.](https://fr.wikipedia.org/wiki/Revenu_de_solidarit%C3%A9_active) et pas lui.
 
 Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référenciel est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
