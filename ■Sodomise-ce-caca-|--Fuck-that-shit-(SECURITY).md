@@ -86,11 +86,12 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 ***
 On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on ne peut que l'apprendre. [Ou](https://www.francaisfacile.com/exercices/exercice-francais-2/exercice-francais-3008.php) alors on le re-découvre.
 ***
+***
 > Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
 ***
-Un plan de travail pour travailler sur le plan sans avoir de plan.
+**Un plan de travail pour travailler sur le plan sans avoir de plan.**
 ###
-Afin de faire tout ce qu'il faut faire pour ce faire.
+**Afin de faire tout ce qu'il faut faire pour ce faire.**
 ***
 ### Trame temporelle
 * **Fil noir = le privé / l'intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
