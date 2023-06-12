@@ -151,6 +151,8 @@ Exemples:
 * Il se fait tard [contexte], merci de bien vouloir partir [politesse]. Sous-entendu avant que je te démonte [façon puzzle](https://fr.wikipedia.org/wiki/Les_Tontons_flingueurs).
 
 ***
+***
+***
 
 # (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
 ## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
