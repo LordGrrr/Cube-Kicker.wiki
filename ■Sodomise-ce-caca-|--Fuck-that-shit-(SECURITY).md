@@ -151,6 +151,7 @@ To do:
 
 * Fibonacci. (alias la Nature, alias **Merci Fédé**)
 ###
+Reminder: I love my triangle #3
 ###
 ###
 ###
