@@ -55,6 +55,7 @@ _Indice: la réponse est à l'intérieure._
 
 Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référenciel est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
 
+### Contexte: Au sujet de l'anti-gravité
 * Question: "_Qu'est-ce la gravité_?"
 * Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
 * Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
@@ -101,7 +102,7 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 **Afin de faire tout ce qu'il faut faire pour ce faire.**
 ***
 ***
-### Trame temporelle
+### Trame temporelle générationnelle
 * **Fil noir = le privé / l'intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
 * **Fil transparent = le réel** (alias [42](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy)).
 * **Fil blanc = l'officiel** (des spectacles dans mon cas).
