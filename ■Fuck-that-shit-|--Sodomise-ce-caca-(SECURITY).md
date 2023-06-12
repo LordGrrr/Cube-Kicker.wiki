@@ -6,7 +6,7 @@ _Time-stamp: printemps/été 2023_
 * **me-self**__: "_2 young 2 be wise_" (cf. [Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 ***
 * I love [DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
-* I love [3BLUE1BROWN](https://youtu.be/r6sGWTCMz2k)
+* I love [3BLUE1BROWN](https://youtu.be/-qgreAUpPwM)
 ***
 # Truc en Vrac
 ### RÉDUCTION CONCEPTUELLE en progression.
