@@ -93,13 +93,14 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 ###
 **Afin de faire tout ce qu'il faut faire pour ce faire.**
 ***
+***
 ### Trame temporelle
 * **Fil noir = le privé / l'intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
 * **Fil transparent = le réel** (alias [42](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy)).
 * **Fil blanc = l'officiel** (des spectacles dans mon cas).
 * **Fil rouge = chacun le sien.** Apprentissage unipersonnel (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).
 
-# Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu.
+# Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu (cf. [amphétamine](https://www.google.com/search?q=amph%C3%A9tamine&oq=amphetamine&aqs=chrome.1.69i57j0i512l7j46i512j46i199i465i512.4914j0j4&sourceid=chrome&ie=UTF-8))
 ###
 # Problématique perçu chez les FR:
 ## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
@@ -114,6 +115,7 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 ## Usurpation d'identité, locution "Je suis":
 * A: "Je suis monsieur Bidule."
 * B: "Je suis du verbe être ou bien du verbe suivre?"
+Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
 
 ## Séquences labiales endogène hyper-agaçantes
 * Oui mais ceci-cela. _Contre-mesure: "Non mais oui."_
