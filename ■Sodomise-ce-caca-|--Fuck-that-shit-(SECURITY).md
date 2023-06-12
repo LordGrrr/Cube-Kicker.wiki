@@ -151,7 +151,7 @@ To do:
 
 * Fibonacci. (alias la Nature, alias **Merci Fédé**)
 ###
-Reminder: I love my triangle #3
+Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
 ###
 ###
 ###
