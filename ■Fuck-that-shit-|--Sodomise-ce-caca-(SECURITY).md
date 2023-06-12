@@ -48,12 +48,9 @@ _(Qu'en est-il des orphelins?)_
 _Gaïa durant mon sommeil._
 
 ***
-# Je veux **comprendre**!
-Exemple:
-* [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
+## Je veux et j'exige
+### [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
   
-(sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp). **[Merci Patronne](https://blowfactory.com).**)
-
 * A: Je t'en l'oreille, j'écoute.
 * * _je tente de percevoir dedans avec un reflex pour dehors_ 
 * * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
@@ -67,6 +64,8 @@ Exemple:
   
 **45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale et que dire _avec les pieds_.**
 > * La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?
+
+(**Comprendre**, sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp). **[Merci Patronne](https://blowfactory.com).**)
 ***
 
 ### Modules et Bots
