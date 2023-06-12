@@ -114,6 +114,7 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
   
 (SECURITY) [AC3 de Vincent COUTELIN](http://www.ac3-studio.com/) (SECURITY)
+
 ## Usurpation d'identité, locution "Je suis":
 * A: "Je **suis** monsieur Bidule."
 * B: "Je **suis** du verbe **être** ou bien du verbe **suivre**?"
@@ -135,7 +136,9 @@ Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
 Exemples:
 * Je suis désolé [politesse] de ne pas être désolé [contexte]. Auto-sincérité préservée.
 * Il se fait tard [contexte], merci de bien vouloir partir [politesse]. Sous-entendu avant que je te démonte [façon puzzle](https://fr.wikipedia.org/wiki/Les_Tontons_flingueurs).
-###
+
+***
+
 # (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
 ## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
 ### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction d'opération
