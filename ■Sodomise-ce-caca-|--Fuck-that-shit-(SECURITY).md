@@ -41,7 +41,7 @@ Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschi
 
 ***
 
-### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (et/ou malheureux) il y a un enfant qui a été heureux.
+### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (ou malheureux) il y a un enfant qui a été heureux.
 _(Qu'en est-il des orphelins?)_
   
 _Gaïa durant mon sommeil._
