@@ -96,8 +96,10 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 * **Fil transparent = le réel** (alias [42](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy)).
 * **Fil blanc = l'officiel** (des spectacles dans mon cas).
 * **Fil rouge = chacun le sien.** Apprentissage unipersonnel (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).
-
+  
+![Pentothal_vintage_package_-_truth_serum](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/98834f6a-eeba-4a2c-bf04-bd2eadc757c5)
 ## _Psyché vous punis de ne pas savoir ce que vous faites là ou **elle-même/elle m'aime** est face à l'inconnu (cf. [amphétamine](https://fr.wikipedia.org/wiki/S%C3%A9rum_de_v%C3%A9rit%C3%A9))_
+
 ###
 # Problématique perçu chez les FR:
 ## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
@@ -117,6 +119,7 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 * B: "Je **suis** du verbe **être** ou bien du verbe **suivre**?" (cf. [_"Je pense donc je suis."_](https://fr.wikipedia.org/wiki/Rick_et_Morty)
   
 Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
+  
 ![260px-Frans_Hals_-_Portret_van_René_Descartes](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/d84ad4b9-3ebe-499a-8834-4542f27dbe01)
 
 ## Séquences labiales endogène hyper-agaçantes
