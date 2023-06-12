@@ -142,11 +142,11 @@ Exemples:
 # (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
 ## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
 ### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction d'opération
-temp:
+To do:
 * Récursion scalaire de [Blockchain](https://en.wikipedia.org/wiki/Blockchain): l'encatapulsion
 ![Blockchain_svg](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b81a1316-fd74-4469-9a67-8d011f76f1a0)
 
-* Fibonacci
+* Fibonacci. (alias la Nature, alias **Merci Fédé**)
 ###
 ###
 ###
