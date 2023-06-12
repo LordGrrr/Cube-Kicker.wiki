@@ -40,7 +40,7 @@ _Indice: la réponse est à l'intérieure._
 * Si ma tante en avaient, on l'appellerait mon oncle. **(oh boy)**
 ***
 
-## Pour en finir avec les trou noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
+## Pour en finir avec les trous noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
 
 ### [Contexte:](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.)
 > * Je suis super génial, donc je peux me jeter dans un trou noir hyper-massif. Avant cela, je suis prudent et je jette [_une pierre_](https://de.wikipedia.org/wiki/Albert_Einstein) à laquelle j'attache une montre à cadran et/ou atomique.
