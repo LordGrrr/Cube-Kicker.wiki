@@ -111,7 +111,8 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 ![Pentothal_vintage_package_-_truth_serum](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/98834f6a-eeba-4a2c-bf04-bd2eadc757c5)
 ## _Psyché vous punis de ne pas savoir ce que vous faites là ou **elle-même/elle m'aime** est face à l'inconnu (cf. [amphétamine](https://fr.wikipedia.org/wiki/S%C3%A9rum_de_v%C3%A9rit%C3%A9))_
 
-###
+***
+
 # Problématique perçu chez les FR:
 ## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
 (SECURITY) [AC3 de Vincent COUTELIN](http://www.ac3-studio.com/) (SECURITY)
@@ -153,8 +154,8 @@ Exemples:
 
 # (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
 ## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
-### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction d'opération
-To do:
+### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction opératoire
+
 * Récursion scalaire de [Blockchain](https://en.wikipedia.org/wiki/Blockchain): l'encatapulsion
 ![Blockchain_svg](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b81a1316-fd74-4469-9a67-8d011f76f1a0)
 _Blockchain_
