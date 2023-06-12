@@ -82,15 +82,7 @@ Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre
 * Module => interne
 * Bot => externe
 ***
-
-Transversales électronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
-***
-L'une comme l'un et l'un comme l'autre
-***
 La négritude est du même tenant que les pauvres. [Il s'agit d'une invention des riches](https://fr.wikipedia.org/wiki/Classe_sociale).
-***
-On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on ne peut que l'apprendre. [Ou](https://www.francaisfacile.com/exercices/exercice-francais-2/exercice-francais-3008.php) alors on le re-découvre.
-***
 ***
 > Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
 ***
