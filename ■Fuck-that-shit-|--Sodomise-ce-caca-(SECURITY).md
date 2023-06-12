@@ -48,12 +48,7 @@ _(Qu'en est-il des orphelins?)_
 _Gaïa durant mon sommeil._
 
 ***
-* Dans l'éléctronique de nos chimies, toutes questions amènent à un silence, ou du moins - - - - - devrait.
-* {Accoustique, éléctronique} `couple`, {linéaire, transversale} `couple`, {poly, multi, mono} `trinôme`, {idiot} `monogramme`
-* La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?
-
-* Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe. Destination entropie.
-
+#Je veux **comprendre**!
 Exemple:
 * [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
   
@@ -71,7 +66,7 @@ Exemple:
 **Transversales 90°: Les oreilles.**
   
 **45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale et que dire _avec les pieds_.**
-
+> * La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?
 ***
 
 ### Modules et Bots
