@@ -32,9 +32,7 @@ _Indice: la réponse est à l'intérieure._
 ### Initiation à la détection d'évidence:
 * Si ma tante en avaient, on l'appellerait mon oncle.
 ***
-### Système-libéral
-**Ensemble de structures et d'informations au sein d'un ensemble où _débrouille toi toi-même et trouve la place là où elle est_ (sous-entendu un espace libre disponible).**
-***
+
 ### Pour en finir avec les trou noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité:
 * Question: "_Qu'est-ce la gravité_?"
 * Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
@@ -146,7 +144,9 @@ Exemples:
 To do:
 * Récursion scalaire de [Blockchain](https://en.wikipedia.org/wiki/Blockchain): l'encatapulsion
 ![Blockchain_svg](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b81a1316-fd74-4469-9a67-8d011f76f1a0)
-
+_Blockchain_
+* [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.)
+* base n
 * Fibonacci. (alias la Nature, alias **Merci Fédé**)
 ###
 Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
