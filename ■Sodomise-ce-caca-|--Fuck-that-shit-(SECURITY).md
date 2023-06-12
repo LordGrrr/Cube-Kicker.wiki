@@ -86,7 +86,7 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 ***
 On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on ne peut que l'apprendre. [Ou](https://www.francaisfacile.com/exercices/exercice-francais-2/exercice-francais-3008.php) alors on le re-découvre.
 ***
-Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
+> Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
 ***
 Un plan de travail pour travailler sur le plan sans avoir de plan.
 ###
@@ -132,7 +132,7 @@ Exemples:
 ###
 # (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
 ## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
-### (SECURITY) La condition d'arrêt (sous-entendu `What-ever`) avant la fonction d'opération (SECURITY)
+### (SECURITY) La condition d'arrêt (sous-entendu `What-ever`) avant la fonction d'opération
 
 ###
 ###
