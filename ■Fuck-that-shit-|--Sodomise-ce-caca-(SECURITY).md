@@ -33,7 +33,7 @@ _Indice: la réponse est à l'intérieure._
 * Si ma tante en avaient, on l'appellerait mon oncle.
 ***
 ### Système-libéral
-** Ensemble de structures et d'informations au sein d'un ensemble où _débrouille toi toi-même et trouve la place là où elle est (sous-entendu un espace libre disponible)._**
+**Ensemble de structures et d'informations au sein d'un ensemble où _débrouille toi toi-même et trouve la place là où elle est_ (sous-entendu un espace libre disponible).**
 ***
 ### Pour en finir avec les trou noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité:
 * Question: "_Qu'est-ce la gravité_?"
