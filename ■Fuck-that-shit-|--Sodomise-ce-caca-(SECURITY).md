@@ -56,7 +56,7 @@ _(Qu'en est-il des orphelins?)_
 ***
 ## Je veux et j'exige
 ### [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
->* 1- Endogène (en moi-même) => Par moi-même ou par mimétisme technologique.
+>* 1- Endogène (en moi-même) => Par moi-même ou par mimétisme technologique?
 >* 2- Exogène (par moi-même) => Avec mon temps propre.
   
 **Ici, cas de figure 1:**
