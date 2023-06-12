@@ -132,7 +132,7 @@ Exemples:
 ###
 # (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
 ## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
-### (SECURITY) La condition d'arrêt (SECURITY)
+### (SECURITY) La condition d'arrêt (sous-entendu `What-ever`) avant la fonction d'opération (SECURITY)
 
 ###
 ###
