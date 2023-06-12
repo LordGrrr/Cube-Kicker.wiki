@@ -116,7 +116,7 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 
 ## Usurpation d'identité, locution "Je suis":
 * A: "Je **suis** monsieur Bidule."
-* B: "Je **suis** du verbe **être** ou bien du verbe **suivre**?" (cf. [_"Je pense donc je suis."_](https://fr.wikipedia.org/wiki/Rick_et_Morty))
+* B: "Je **suis** du verbe **être** ou bien du verbe **suivre**?" (cf. [_"Je pense donc je suis."_](https://en.wikipedia.org/wiki/Rick_and_Morty))
   
 Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
   
