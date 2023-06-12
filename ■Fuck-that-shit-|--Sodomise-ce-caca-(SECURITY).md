@@ -158,8 +158,8 @@ _Blockchain_
 Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
 ***
 ### Dans la rubrique "_Il ne faut pas confondre_":
->* _Bouillabaisse_ **avec** _vert caca d'oie_.
->* _Constante de Planck_ **avec** _le nombre PI_
+>* _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).
+>* _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).
 ***
 ###
 ###
