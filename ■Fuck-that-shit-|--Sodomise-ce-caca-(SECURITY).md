@@ -32,7 +32,8 @@ _Indice: la réponse est à l'intérieure._
 ### Initiation à la détection d'évidence:
 * Si ma tante en avaient, on l'appellerait mon oncle.
 ***
-
+#Système-libéral => Ensemble de structures et d'informations au sein d'un ensemble où _débrouille toi toi-même et trouve la place là où elle est._
+***
 ### Pour en finir avec les trou noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité:
 * Question: "_Qu'est-ce la gravité_?"
 * Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
