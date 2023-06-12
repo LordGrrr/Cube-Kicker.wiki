@@ -5,20 +5,27 @@ _Time-stamp: printemps/été 2023_
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
 * **me-self**__: "_2 young 2 be wise_" (cf. [Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 ***
- I love [DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
+* I love [DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
+* I love [3BLUE1BROWN](https://youtu.be/r6sGWTCMz2k)
 ***
-# Page bordel. Sous-entendu "on" verra plus tard.
+# Truc en Vrac
+### RÉDUCTION CONCEPTUELLE en progression.
+**NEW COMBINAISONS ON THE WAY. Quantitative easing is NOT for events.**
+> * Quantitative easing => Domaine de gestion financière.
+> * Events => Domaine d'un petit chaos (c.a.d. imprédictible) qui nous fait du bien.
+***
+
 * **Endogène:** Ce qui vient de l'intérieur.
 * **Exogène:** Ce qui vient de l'extérieur.
 
 
 ***
-
+### Référenciel temporel commun
 * Age calendaire => annuel
 * Age saisonnier => annuel * [four saisons](https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)) (printemps, été, automne et hiver)
 ###
 **Exemple:** _Si j'ai 50 ans [grégorien](https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien), j'ai déjà vécu environ 200 saisons (+ ou - 2 saisons)._
-
+***
 ### Initiation à la déduction.
   
 Problème à résoudre:
@@ -27,10 +34,10 @@ Problème à résoudre:
 
 ### Initiation à la détection d'un bug:
 _Indice: la réponse est à l'intérieure._
-* Monsieur, vous êtes un connard. Mais rassurez-vous, cela arrive à des gens bien. (oops)
+* Monsieur, vous êtes un connard. Mais rassurez-vous, cela arrive à des gens bien. **(oops)**
 
 ### Initiation à la détection d'évidence:
-* Si ma tante en avaient, on l'appellerait mon oncle.
+* Si ma tante en avaient, on l'appellerait mon oncle. **(oh boy)**
 ***
 
 ### Pour en finir avec les trou noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité:
@@ -41,12 +48,9 @@ _Indice: la réponse est à l'intérieure._
 Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référenciel est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
 
 ***
-
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (ou malheureux) il y a un enfant qui a été heureux.
 _(Qu'en est-il des orphelins?)_
   
-_Gaïa durant mon sommeil._
-
 ***
 ## Je veux et j'exige
 ### [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
@@ -76,9 +80,7 @@ Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre
 * Module => interne
 * Bot => externe
 ***
-### RÉDUCTION CONCEPTUELLE ON ZE WAY.
-## NEW COMBINAISONS ON THE WAY. Quantitative easing is NOT for events.
-***
+
 Transversales électronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
 ***
 L'une comme l'un et l'un comme l'autre
