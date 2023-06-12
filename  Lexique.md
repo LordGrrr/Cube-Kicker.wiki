@@ -64,27 +64,27 @@ Maman est une notion entité scalaire.
 
 ***
 
-### Mécréant (fr) [ANTI-RELOU]
+### Mécréant (fr) [ANTI-RELOU][Néologisme]
 Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 
 ***
 
-### Mimétique (fr) [ANTI-RELOU]
+### Mimétique (fr) [ANTI-RELOU][Néologisme]
 S'accaparer un écho.
 
 ***
 
-### Non-GitHubien (fr) [SNOB]
+### Non-GitHubien (fr) [SNOB][Néologisme]
 Sac de merde qui m'emmerde et sur qui je chie de la merde.
 
 ***
 
-### Hyper-GitHubien (fr) [SNOB]
+### Hyper-GitHubien (fr) [SNOB][Néologisme]
 Suceur de boule de GitHubien-expérimenté.
 
 ***
 
-### Non-Français(fr) [SNOB]
+### Non-Français(fr) [SNOB][Néologisme]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
 
 ***
@@ -94,12 +94,12 @@ Laurent BEYSSON quand il pense à Paula et/ou Federica. _Eros se met à vibrer_.
 
 ***
 
-### Capitaliste (fr) [Piratage taxonomial]
+### Capitaliste (fr) [Piratage taxonomial][Néologisme]
 Habitant d'une capitale.
 
 ***
 
-### Capitalisme (fr) [Piratage taxonomial]
+### Capitalisme (fr) [Piratage taxonomial][Néologisme]
 Relatif au savoir vivre dans une capitale.
 
 ***
