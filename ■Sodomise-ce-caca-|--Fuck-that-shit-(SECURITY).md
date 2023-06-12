@@ -100,7 +100,7 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 * **Fil blanc = l'officiel** (des spectacles dans mon cas).
 * **Fil rouge = chacun le sien.** Apprentissage unipersonnel (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).
 
-# Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu (cf. [amphétamine](https://www.google.com/search?q=amph%C3%A9tamine&oq=amphetamine&aqs=chrome.1.69i57j0i512l7j46i512j46i199i465i512.4914j0j4&sourceid=chrome&ie=UTF-8))
+# Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu (cf. [amphétamine](https://fr.wikipedia.org/wiki/S%C3%A9rum_de_v%C3%A9rit%C3%A9)_
 ###
 # Problématique perçu chez les FR:
 ## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
@@ -113,8 +113,9 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
 
 ## Usurpation d'identité, locution "Je suis":
-* A: "Je suis monsieur Bidule."
-* B: "Je suis du verbe être ou bien du verbe suivre?"
+* A: "Je **suis** monsieur Bidule."
+* B: "Je **suis** du verbe **être** ou bien du verbe **suivre**?"
+  
 Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
 
 ## Séquences labiales endogène hyper-agaçantes
