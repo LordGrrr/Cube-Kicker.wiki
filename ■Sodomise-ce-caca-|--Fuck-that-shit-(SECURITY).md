@@ -100,7 +100,7 @@ On **ne** peut **pas** comprendre quelque chose qui à déjà été compris, on 
 * **Fil blanc = l'officiel** (des spectacles dans mon cas).
 * **Fil rouge = chacun le sien.** Apprentissage unipersonnel (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).
 
-# Psyché vous punis de ne pas savoir ce que vous faites là ou _elle-même/elle m'aime_ est face à l'inconnu (cf. [amphétamine](https://fr.wikipedia.org/wiki/S%C3%A9rum_de_v%C3%A9rit%C3%A9))_
+## _Psyché vous punis de ne pas savoir ce que vous faites là ou **elle-même/elle m'aime** est face à l'inconnu (cf. [amphétamine](https://fr.wikipedia.org/wiki/S%C3%A9rum_de_v%C3%A9rit%C3%A9))_
 ###
 # Problématique perçu chez les FR:
 ## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
