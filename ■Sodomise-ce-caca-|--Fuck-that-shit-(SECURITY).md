@@ -127,9 +127,13 @@ Afin de faire tout ce qu'il faut faire pour ce faire.
 **Etre poli ou non peu être non-sincère. Cela dépend du contexte. Du faite, dans l'expression, le contexte peut-être posé avant ou après la politesse.**
   
 Exemples:
-* Je suis désolé [politesse] de ne pas être désolé [contexte].
-* Il se fait tard [contexte], merci de bien vouloir partir [politesse].
+* Je suis désolé [politesse] de ne pas être désolé [contexte]. Auto-sincérité préservée.
+* Il se fait tard [contexte], merci de bien vouloir partir [politesse]. Sous-entendu avant que je te démonte [façon puzzle](https://fr.wikipedia.org/wiki/Les_Tontons_flingueurs).
 ###
+# (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
+## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
+### (SECURITY) La condition d'arrêt (SECURITY)
+
 ###
 ###
 ###
