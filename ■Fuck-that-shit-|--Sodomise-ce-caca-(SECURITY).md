@@ -155,8 +155,8 @@ To do:
 Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
 ***
 ### Dans la rubrique "_Il ne faut pas confondre_":
->* _bouillabaisse_ **avec** _Vert caca d'oie_.
->*
+>* _Bouillabaisse_ **avec** _vert caca d'oie_.
+>* _Constante de Planck_ **avec** _le nombre PI_
 ***
 ###
 ###
