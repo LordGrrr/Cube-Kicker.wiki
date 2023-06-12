@@ -107,6 +107,8 @@ Relatif au savoir vivre dans une capitale.
 ### Communisme (fr) [HISTOIRE]
 Source historique. cf. Karl Marx [Source wikipedia](https://en.wikipedia.org/wiki/Karl_Marx)
 
+***
+
 ### Système-libéral [Néologisme]
 Ensemble de structures et d'informations au sein d'un ensemble où _débrouille toi toi-même et trouve la place là où elle est_ (sous-entendu un espace libre disponible).
 ***
