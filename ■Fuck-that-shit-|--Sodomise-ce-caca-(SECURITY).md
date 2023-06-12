@@ -50,9 +50,10 @@ _Gaïa durant mon sommeil._
 ***
 ## Je veux et j'exige
 ### [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
->* 1.Endogène (en moi-même) => Par moi-même ou par mimétisme technologique.
->* 2.Exogène (par moi-même) => Avec mon temps propre.
-**Ici, cas de figure 1.**
+>* 1- Endogène (en moi-même) => Par moi-même ou par mimétisme technologique.
+>* 2- Exogène (par moi-même) => Avec mon temps propre.
+  
+**Ici, cas de figure 1:**
 * A: Je t'en l'oreille, j'écoute.
 * * _je tente de percevoir dedans avec un reflex pour dehors_ 
 * * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
@@ -75,8 +76,8 @@ Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre
 * Module => interne
 * Bot => externe
 ***
-### RÉDUCTION CONCEPTUELLE ON ZE WAY YOU BLOODY BLEEDERS.
-# NEW COMBINAISONS ON THE WAY YOU BLOODY BOTS IN IDLE MODE. Quantitative easing is NOT for events.
+### RÉDUCTION CONCEPTUELLE ON ZE WAY.
+## NEW COMBINAISONS ON THE WAY. Quantitative easing is NOT for events.
 ***
 Transversales électronique dans tout les sens égale c'est _le bordel_ (blocage dans la représentation en échange de **structures**, qui piquent).
 ***
