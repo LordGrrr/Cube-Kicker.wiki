@@ -54,7 +54,10 @@ _Gaïa durant mon sommeil._
 * Volonté qui apparait pour rendre conscience cohérente alors que c'est psyché qui s'en occupe. Destination entropie.
 
 Exemple:
-* [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**! (sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp)).
+* [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
+  
+(sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp))
+
 * A: Je t'en l'oreille, j'écoute.
 * _je tente de percevoir_
 * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
