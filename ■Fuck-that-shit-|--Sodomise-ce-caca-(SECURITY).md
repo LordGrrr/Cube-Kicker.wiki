@@ -41,6 +41,8 @@ _Indice: la réponse est à l'intérieure._
 ***
 
 ### Pour en finir avec les trou noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
+* To do: black-hole
+  
 * Question: "_Qu'est-ce la gravité_?"
 * Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
 * Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
