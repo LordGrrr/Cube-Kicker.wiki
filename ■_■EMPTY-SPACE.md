@@ -11,5 +11,5 @@
 ***
 
 * Main task: split `A_Z` from `0_9`
-* To do: Treat each block depending of its nature (`A_Z` or `0_9`).
+* To do: Treat by add +1 to each block depending of its nature (`A_Z`=>index or `0_9`=>value).
 
