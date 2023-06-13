@@ -112,5 +112,8 @@ Source historique. cf. Karl Marx [Source wikipedia](https://en.wikipedia.org/wik
 ### Système-libéral [Néologisme]
 Ensemble de structures et d'informations au sein d'un ensemble où _débrouille toi toi-même et trouve la place là où elle est_ (sous-entendu un espace libre disponible).
 ***
+### Libéralisme [Néologisme]
+_"Trouve un manque et comble se manque"_ [Robots (Pixar)](https://en.wikipedia.org/wiki/Robots_(2005_film))
+***
 ### Non-aristotélicianisme [To C Later]
 Qui est tout sauf de nature Aristotélicienne
