@@ -29,8 +29,7 @@ Contexte:
 
 ***
 * Post-Bind in case of bug detected (fitting-function).
-* **Warning:** To post-Bind (implicitement conscient) donne l'illusion d'avoir raison si on ne le prend pas en compte. Illusion par rapport à un regard externe et non-interne. Personnellement, je pense que l'amour et la bienveillance envers soi-même et autrui prennent tout leur sens ici...
-
+* **Warning:** To post-Bind (implicitement conscient) donne l'illusion d'être en avance si on ne le prend pas en compte. Illusion par rapport à un regard interne. 
 ### Formula:
 n = [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
 ###
