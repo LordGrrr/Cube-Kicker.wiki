@@ -176,7 +176,7 @@ _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 ## _The final explanation of 42_
 **(WARNING: SPOILER ALERT)** The explanation is Laurent Be**Y**sson
 ## THE  BIG TOP OF THE TOP TOP TOP REVELATION OF THE GIGA MEGA ULTRA WALLALALALAVALAMAPALATAHAJAQAMALALALALAH SECRET OF THE, AND NOT OFF, UNIVERS-(+1)
-Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh Magic! Elles se ferment grâce
+Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh Magic! Elles se ferment grâce au cheminement conscient ou tout simple par une "prise de conscience".
 >Parenthèse de l'Univers je vous aiiiiiiiiiiiiiime. (Ligne d'inspiration BEYSSONNIENNE)
 >Parenthèse mega synthèse te ramène dans ton cul. (Ligne Junior qui fait chié de AC3 [Warning: AC3 est dans l'obligation de dire à Junior: _"Arrête tes conneries Max du Con et va sucer ton père monsieur Connard"._)
 
