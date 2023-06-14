@@ -12,7 +12,7 @@ _Time-stamp: printemps/été 2023_
 ### RÉDUCTION CONCEPTUELLE en progression.
 **NEW COMBINAISONS ON THE WAY. Quantitative easing is NOT for events.**
 > * Quantitative easing => Domaine de gestion financière.
-> * Events => Domaine d'un petit chaos (c.a.d. imprédictible) qui nous fait du bien.
+> * Events => Domaine d'un petit chaos (c.a.d. imprédictible) qui nous fait du bien, qui nous émerveille.
 ***
 
 * **Endogène:** Ce qui vient de l'intérieur.
