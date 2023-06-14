@@ -171,7 +171,23 @@ Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-w
 >* _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).
 >* _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).
 ***
-# Warning: THE  BIG TOP OF THETOP TOPT OP REVELATION OF THE GIGA ME ULTRA WALLAAAAH
+# Warning: H2H2 Volume II
+## THE  BIG TOP OF THE TOP TOP TOP REVELATION OF THE GIGA MEGA ULTRA WALLALALALAVALAMAPALATAHAJAQAMALALALALAH SECRET OF THE, AND NOT OFF, UNIVERS-(+1)
+Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh Magic! Elles se ferment grâce
+>Parenthèse de l'Univers je vous aiiiiiiiiiiiiiime. (Ligne d'inspiration BEYSSONNIENNE)
+>Parenthèse mega synthèse te ramène dans ton cul. (Ligne Junior qui fait chié de AC3 [Warning: AC3 est dans l'obligation de dire à Junior: _"Arrête tes conneries Max du Con et va sucer ton père monsieur Connard"._)
+
+## Disclamer: My tailor is rich.
+# Here is the secret of _"How does the imagination fuck?"_
+
+> Burn after Reading.
+* If U wanna know how high must U go, to know how the imagination works.
+* Well it is very very very very very very very very very very very simple.
+* First step: Check-it-out, dig it.
+* Second step:  Ask your self: _"Did you shit this morrrrrning"_
+* * At this level, U must (meaning NO OTHER CHOICE) get by yourself (Otherwise: GAMEOVER)
+* Third: **Kill the verb 2Kill**
+
 
 ###
 ###
