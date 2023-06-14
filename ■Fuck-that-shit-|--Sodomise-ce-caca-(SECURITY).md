@@ -209,3 +209,4 @@ oops
 > * Second step: Lui adjoindre obligatoirement Laurent BEYSSON de DigiCraft ([Sine qua non](https://www.google.com/search?q=Sine+qua+non&sxsrf=APwXEde549vATdfYEaK6kc4HVJn8ikxwKw%3A1686732615179&ei=R3-JZNXHCtuikdUP3Oue8Ao&ved=0ahUKEwiVh-_SsML_AhVbUaQEHdy1B64Q4dUDCA8&uact=5&oq=Sine+qua+non&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzILCAAQgAQQsQMQgwEyBQgAEIAEMgUIABCABDIFCAAQgAQyCwguEK8BEMcBEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDILCC4QgAQQxwEQrwFKBAhBGABQAFgAYJAFaABwAXgAgAFWiAFWkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp).
 Therefor
 > * Wait and SEE.
+## WARNING: BEFORE First step, Laurent BEYSSON must have already be in front of Paula GUASTALLA and SPACIALY speaking SYNC to her.
