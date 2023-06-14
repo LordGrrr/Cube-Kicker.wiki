@@ -171,7 +171,8 @@ Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-w
 >* _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).
 >* _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).
 ***
-# Warning: [H2G2](https://www.primevideo.com/detail/H2G2-Le-Guide-du-voyageur-galactique/0T64258NUYM9KMY549SUWRJK2C?_encoding=UTF8&language=fr_FR) (timestamp: 10:12am (UTC+2) le 14/06/2023) Volume II
+# Warning: [H2G2](https://www.primevideo.com/detail/H2G2-Le-Guide-du-voyageur-galactique/0T64258NUYM9KMY549SUWRJK2C?_encoding=UTF8&language=fr_FR) Volume II
+_(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 ## _The final explanation of 42_
 **(WARNING: SPOILER ALERT)** The explanation is Laurent Be**Y**sson
 ## THE  BIG TOP OF THE TOP TOP TOP REVELATION OF THE GIGA MEGA ULTRA WALLALALALAVALAMAPALATAHAJAQAMALALALALAH SECRET OF THE, AND NOT OFF, UNIVERS-(+1)
