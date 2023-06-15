@@ -137,7 +137,7 @@ Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
 * Et moi j'te dit que ceci-cela? _Contre-mesure: "Et moi je te dis que: 'je te dis que je te dis.'"_
 * Comment ça ceci cela? _Contre-mesure: "Comment ça comment ça ceci-cela?"_
 * moi-je ceci cela? _Contre-mesure: Hélas, pas grand chose à faire, juste "grandi(e) un peu" (sous-entendu, fais un effort)._
-> Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question, imposer son commentaire de merde à autre que soi, PT plus haut que son cul dans son cul croyant que c'est le cul d'un autre alors que non.
+> Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question, appeler par le prénom, imposer son commentaire de merde à autre que soi, PT plus haut que son cul dans son cul croyant que c'est le cul d'un autre alors que non.
 
 ### Etre poli ou sincère, il faut choisir 
 **Etre poli ou non peu être non-sincère. Cela dépend du contexte. Du faite, dans l'expression, le contexte peut-être posé avant ou après la politesse.**
