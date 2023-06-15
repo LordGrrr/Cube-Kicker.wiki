@@ -21,7 +21,7 @@ _Time-stamp: printemps/été 2023_
 _Blockchain_
 * [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.)
 * base n
-* Fibonacci (alias la Nature, alias **Merci Fédé**).
+* [Fibonacci](https://it.wikipedia.org/wiki/Leonardo_Fibonacci) (alias la Nature).
 ###
 Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
 ***
