@@ -9,8 +9,9 @@ _Time-stamp: printemps/été 2023_
 * I love [DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
 * I love [3BLUE1BROWN](https://youtu.be/-qgreAUpPwM)
 ***
-**DigiCraft 4 Rainbow-Generator**
 ***
+**DigiCraft 4 Rainbow-Generator**
+  
 # (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
 ## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
 ### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction opératoire
@@ -24,11 +25,30 @@ _Blockchain_
 ###
 Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
 ***
+## Pour en finir avec les trous noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
+
+### [Contexte:](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.)
+> * Je suis super génial, donc je peux me jeter dans un trou noir hyper-massif. Avant cela, je suis prudent et je jette [_une pierre_](https://de.wikipedia.org/wiki/Albert_Einstein) à laquelle j'attache une montre à cadran et/ou atomique.
+* * Observation du corps en chute libre: _Je constate, que les aiguilles du cadran et/ou l'affichage digital de mon horloge atomique semble irrémédiablement ralentir jusqu'à atteindre un point (distance temporelle et spatiale) où la pierre et son instrument de mesure ne bouge plus._
+> * Fort de cette première expérience scientifico-imaginaro-bizarro, je décide de remplacer la pierre par moi-même! Je prends soin de ne pas oublié ma montre bracelet. On ne sait jamais, cela pourrait me servir.
+* * Observation de ma trajectoire en chute libre: _Me rapprochant du dit trou-noir, il fait de plus en plus noir. Je regarde la montre à mon poignet et je constate qu'elle fonctionne de manière on ne plus usuelle. [Jusque là, tout va bien](https://fr.wikipedia.org/wiki/La_Haine). Un [accéléromètre](https://fr.wikipedia.org/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre) placer dans mon cadran m'indique néanmoins la présence d'une accélération. Une question vient à mon esprit; "Est-ce que l'accélération est constante ou bien est-elle en augmentation?" A ce moment, je regrette de ne pas avoir bien écouté mes professeurs de physique à l'école."_
+> * N'ayant plus d'observation pertinente à me mettre sous la dent, je prends la décision de me retourner afin de profiter du spectacle [galactico-univers-uni](https://fr.wikipedia.org/wiki/Michel_Jonasz).
+* * La vision qui m'apparait alors me glace le sang! Je vois les étoiles s'éteindre les unes après les autres. **L'Univers s'éteint littéralement sous mes yeux!**
+  
+[N.B.:](https://fr.wikipedia.org/wiki/Nota_bene) _Ou [ce monsieur](https://fr.wikipedia.org/wiki/Thibault_Damour) à vue deux couilles noires hyper-massives se rentrer l'une dans l'autre pour émettre le son d'un chant d'oiseau?!!!_
+* Réponse: Je n'en sais rien mais cela doit être parce que je suis au [r.s.a.](https://fr.wikipedia.org/wiki/Revenu_de_solidarit%C3%A9_active) et pas lui.
+
+Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référenciel est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
+
+### Contexte: Au sujet de l'anti-gravité
+* Question: "_Qu'est-ce la gravité_?"
+* Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
+* Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
+***
+***
 ### Dans la rubrique "_Il ne faut pas confondre_":
 >* _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).
 >* _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).
-***
-***
 ***
 ***
 ***
@@ -64,25 +84,6 @@ _Indice: la réponse est à l'intérieure._
 * Si ma tante en avaient, on l'appellerait mon oncle. **(oh boy)**
 ***
 
-## Pour en finir avec les trous noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
-
-### [Contexte:](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.)
-> * Je suis super génial, donc je peux me jeter dans un trou noir hyper-massif. Avant cela, je suis prudent et je jette [_une pierre_](https://de.wikipedia.org/wiki/Albert_Einstein) à laquelle j'attache une montre à cadran et/ou atomique.
-* * Observation du corps en chute libre: _Je constate, que les aiguilles du cadran et/ou l'affichage digital de mon horloge atomique semble irrémédiablement ralentir jusqu'à atteindre un point (distance temporelle et spatiale) où la pierre et son instrument de mesure ne bouge plus._
-> * Fort de cette première expérience scientifico-imaginaro-bizarro, je décide de remplacer la pierre par moi-même! Je prends soin de ne pas oublié ma montre bracelet. On ne sait jamais, cela pourrait me servir.
-* * Observation de ma trajectoire en chute libre: _Me rapprochant du dit trou-noir, il fait de plus en plus noir. Je regarde la montre à mon poignet et je constate qu'elle fonctionne de manière on ne plus usuelle. [Jusque là, tout va bien](https://fr.wikipedia.org/wiki/La_Haine). Un [accéléromètre](https://fr.wikipedia.org/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre) placer dans mon cadran m'indique néanmoins la présence d'une accélération. Une question vient à mon esprit; "Est-ce que l'accélération est constante ou bien est-elle en augmentation?" A ce moment, je regrette de ne pas avoir bien écouté mes professeurs de physique à l'école."_
-> * N'ayant plus d'observation pertinente à me mettre sous la dent, je prends la décision de me retourner afin de profiter du spectacle [galactico-univers-uni](https://fr.wikipedia.org/wiki/Michel_Jonasz).
-* * La vision qui m'apparait alors me glace le sang! Je vois les étoiles s'éteindre les unes après les autres. **L'Univers s'éteint littéralement sous mes yeux!**
-  
-[N.B.:](https://fr.wikipedia.org/wiki/Nota_bene) _Ou [ce monsieur](https://fr.wikipedia.org/wiki/Thibault_Damour) à vue deux couilles noires hyper-massives se rentrer l'une dans l'autre pour émettre le son d'un chant d'oiseau?!!!_
-* Réponse: Je n'en sais rien mais cela doit être parce que je suis au [r.s.a.](https://fr.wikipedia.org/wiki/Revenu_de_solidarit%C3%A9_active) et pas lui.
-
-Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référenciel est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
-
-### Contexte: Au sujet de l'anti-gravité
-* Question: "_Qu'est-ce la gravité_?"
-* Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
-* Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
 
 ***
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (ou malheureux) il y a un enfant qui a été heureux.
