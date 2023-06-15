@@ -85,7 +85,8 @@ _(Qu'en est-il des orphelins?)_
 * * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
 * B: je resserre, je pousse Volonté vers oreille (_90° du regard_).
 * C: Déduction: [Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là où je suis heureux à 0°.](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY))
-* D: Conséquence: Pouvoir de nuisance sur autre que soi. "Ton temps n'est pas le mien monsieur le sac de ceci-cela". cf. [Gérald Darmanin](https://en.wikipedia.org/wiki/Karl_Marx) et [l'entendement](https://fr.wikipedia.org/wiki/Emmanuel_Macron)
+* D: Conséquence, pouvoir de nuisance sur autre que soi à l'émission (sous-entendu consciemment intentionnel).
+> * _"Ton temps n'est pas le mien monsieur le sac de ceci-cela". cf. [Gérald Darmanin](https://en.wikipedia.org/wiki/Karl_Marx) et [l'entendement](https://fr.wikipedia.org/wiki/Emmanuel_Macron)._
 ###
 **Référenciel 0°: En direction du nez, partant du visage.**
   
@@ -95,8 +96,9 @@ _(Qu'en est-il des orphelins?)_
 > * La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?
 
 (**Comprendre**, sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp). **[Merci Patronne](https://blowfactory.com).**)
+  
+### Conclusion: **La Confiance**, c'est comme plier un parachute. Ce n'est pas celui qui le pli qui s'en sert.
 ***
-
 ### Modules et Bots
 Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre que soi-même.
 * Module => interne
