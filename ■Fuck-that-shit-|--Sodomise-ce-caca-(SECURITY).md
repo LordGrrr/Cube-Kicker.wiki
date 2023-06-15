@@ -1,4 +1,4 @@
-
+[Page is Closed}
 ![150px-Insigne_régimentaire_du_74e_régiment_d'artillerie](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/c03e3a74-5283-41d5-8f90-14e7362b1889)
 
 _Time-stamp: printemps/été 2023_
