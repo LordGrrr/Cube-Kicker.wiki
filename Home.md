@@ -39,7 +39,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * [Maksaens Denis](https://www.maksaens-denis.com/)
 * [www.inter-zone.org](https://www.inter-zone.org/)
 ###
-> _En France, des chercheurs on en trouve mais des trouveurs on en cherche._
+> _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
   
 >  _"Je vous ai compris!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
   
