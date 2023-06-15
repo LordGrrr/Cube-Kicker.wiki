@@ -179,7 +179,7 @@ _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh Magic! Elles se ferment d'elles même grâce au cheminement conscient ou tout simple par une "prise de conscience".
 >Parenthèse de l'Univers je vous aiiiiiiiiiiiiiime. (Ligne d'inspiration BEYSSONNIENNE)
   
->Parenthèse mega synthèse te ramène dans ton cul. (Ligne Junior qui fait chié de AC3 [Warning: _"Arrête tes conneries Max du Con et va sucer la bite de monsieur Vincent Coutelin (avec doigt dans le cul si possible"._)
+>**Parenthèse mega-synthèse te ramène dans ton cul.**
 
 ## Disclamer: My tailor is rich.
 # Here is the secret of _"How does the imagination fuck?"_
