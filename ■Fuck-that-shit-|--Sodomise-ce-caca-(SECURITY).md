@@ -9,6 +9,31 @@ _Time-stamp: printemps/été 2023_
 * I love [DESMOS](https://www.desmos.com/calculator/g9hoeps2ai)
 * I love [3BLUE1BROWN](https://youtu.be/-qgreAUpPwM)
 ***
+***
+***
+***
+***
+# (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
+## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
+### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction opératoire
+
+* Récursion scalaire de [Blockchain](https://en.wikipedia.org/wiki/Blockchain): l'encatapulsion
+![Blockchain_svg](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b81a1316-fd74-4469-9a67-8d011f76f1a0)
+_Blockchain_
+* [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.)
+* base n
+* Fibonacci (alias la Nature, alias **Merci Fédé**).
+###
+Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
+***
+### Dans la rubrique "_Il ne faut pas confondre_":
+>* _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).
+>* _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).
+***
+***
+***
+***
+***
 # Truc en Vrac
 ### RÉDUCTION CONCEPTUELLE en progression.
 **NEW COMBINAISONS ON THE WAY. Quantitative easing is NOT for events.**
@@ -148,29 +173,6 @@ Exemples:
 * Je suis désolé [politesse] de ne pas être désolé [contexte]. Auto-sincérité préservée.
 * Il se fait tard [contexte], merci de bien vouloir partir [politesse]. Sous-entendu avant que je te démonte [façon puzzle](https://fr.wikipedia.org/wiki/Les_Tontons_flingueurs).
 
-***
-***
-***
-
-# (Warning: NOT FOR KIDS!) La chaîne de Bit-Å-Q
-## La fonction récursive (alias la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
-### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction opératoire
-
-* Récursion scalaire de [Blockchain](https://en.wikipedia.org/wiki/Blockchain): l'encatapulsion
-![Blockchain_svg](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b81a1316-fd74-4469-9a67-8d011f76f1a0)
-_Blockchain_
-* [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.)
-* base n
-* Fibonacci (alias la Nature, alias **Merci Fédé**).
-###
-Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
-***
-### Dans la rubrique "_Il ne faut pas confondre_":
->* _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).
->* _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).
-***
-***
-***
 ***
 ***
 # Warning: [H2G2](https://www.primevideo.com/detail/H2G2-Le-Guide-du-voyageur-galactique/0T64258NUYM9KMY549SUWRJK2C?_encoding=UTF8&language=fr_FR) Volume II
