@@ -192,7 +192,7 @@ Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh M
 * * At this level, U must (meaning NO OTHER CHOICE) get by yourself (Otherwise: GAMEOVER)
 * Third: **Kill the verb 2Kill**
 
-### How do you do to find how the imagination work:
+### How do you do to find how the imagination works:
 **Well, use your imagination to find out.**
   
 Thank you for reading bleeders.
