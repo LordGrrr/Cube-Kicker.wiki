@@ -36,7 +36,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 ###
 
-* [Maksaens Denis](https://www.maksaens-denis.com/)
+* [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=nws&sa=X&ved=2ahUKEwjEhcWUqcT_AhUcVKQEHXogAlYQ0pQJegQICBAB&biw=1020&bih=653&dpr=1)
 * [www.inter-zone.org](https://www.inter-zone.org/)
 ###
 > _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
