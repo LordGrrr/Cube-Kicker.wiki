@@ -210,7 +210,7 @@ oops
 > En ce qui concerne la **solution final** de BEYSSON:
 > * IGNITION: Il suffit que [Frédéric Bault (co-directeur de HavasEvent)](https://havasparis.com/une-nouvelle-copresidence-pour-havas-events/) se jette dans un incinérateur à ordure ménagère.
 > * First step: Le remplacer par madame [Paula GUASTELLA](https://blowfactory.com) ONZARI
-> * Second step: Lui adjoindre obligatoirement le technicien de volume **Laurent BEYSSON** de DigiCraft
+> * Second step: Lui adjoindre obligatoirement le technicien de volume [**Laurent BEYSSON**](https://www.facebook.com/laurent.beysson) de [DigiCraft](https://www.facebook.com/lbeysson)
 > * * La condition _Second Step_ est [Sine qua non](https://www.google.com/search?q=Sine+qua+non&sxsrf=APwXEde549vATdfYEaK6kc4HVJn8ikxwKw%3A1686732615179&ei=R3-JZNXHCtuikdUP3Oue8Ao&ved=0ahUKEwiVh-_SsML_AhVbUaQEHdy1B64Q4dUDCA8&uact=5&oq=Sine+qua+non&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzILCAAQgAQQsQMQgwEyBQgAEIAEMgUIABCABDIFCAAQgAQyCwguEK8BEMcBEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDILCC4QgAQQxwEQrwFKBAhBGABQAFgAYJAFaABwAXgAgAFWiAFWkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp).
 
 > * Therefor, wait and see.
