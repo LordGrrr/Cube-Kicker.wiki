@@ -207,3 +207,4 @@ oops
 
 > * Therefor, wait and see.
 ### (WARNING: #BEFORE First step, monsieur Laurent BEYSSON #MUST_HAVE already be in front of madame Paula GUASTALLA and SPACIALY speaking SYNC to her.)
+_(timestamp: 04:40am (UTC+2) le 15/06/2023)_
