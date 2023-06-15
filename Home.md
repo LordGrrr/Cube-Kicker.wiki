@@ -4,7 +4,7 @@
 ###
 "Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures conscientes) afin de parfaire notre observation de l'instant (Résultante)."
 ***
-Co-owner: `_Paula Guastella Onzari_` 
+Co-owner: `Paula Guastella Onzari` 
 ***
 **DISCLAMER/WARNING:**
 **Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
