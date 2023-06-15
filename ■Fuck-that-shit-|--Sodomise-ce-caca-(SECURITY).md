@@ -115,11 +115,11 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 # Problématique perçu chez les FR:
 ## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
 ### Exemple:
-* Coisne jr: "_J'ai fait caca dans ma culotte mais c'est parce que je me retenais depuis longtemps._"
+* Mr Connard jr: "_J'ai fait caca dans ma culotte mais c'est parce que je me retenais depuis longtemps._"
 * Beysson: "_Certes, mais je pense que malgré l'odeur, vous vous **auto-justifiez**._"
-* Coisne jr: "_En effet je suis vraiment trop fort!_"
+* Mr Connard jr: "_En effet je suis vraiment trop fort!_"
 * Beysson: "_Cher ami votre **auto-validation** est de la plus belle des éloquences._"
-* Coisne  jr: "_Tu m'casses les couilles avec **tes** auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
+* Mr Connard jr: "_Tu m'casses les couilles avec **tes** auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
  
 ## Usurpation d'identité, locution "Je suis":
