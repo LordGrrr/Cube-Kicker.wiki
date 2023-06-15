@@ -41,7 +41,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ###
 > _En France, des chercheurs on en trouve mais des trouveurs on en cherche._
   
->  _"Je vous ai compris!"_ (oops)
+>  _"Je vous ai compris!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
   
 [Charles de Gaulle dit _le Général_](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
 ###
