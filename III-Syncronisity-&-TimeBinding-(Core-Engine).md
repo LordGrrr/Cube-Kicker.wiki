@@ -31,6 +31,7 @@ Contexte:
 # Easing functions
 [![The-set-of-Penners-easing-functions](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/17ee7ef0-d196-476e-8ef0-e41c26886677)](https://easings.net/)
 ***
+# Carrier Wave (22)
 * Post-Bind in case of bug detected (fitting-function).
 * **Warning:** To post-Bind (implicitement conscient) donne l'illusion d'être en avance si on ne le prend pas en compte. Illusion par rapport à un regard interne. 
 ### Formula:
@@ -41,8 +42,9 @@ a = amplitude and q = frequency
 * y1 = 2^n/(-xn)!
 * f(x) = sin(x.q)*a
 * Resultant = y0 + y1 + f(x)
+###
+Live demo [DESMOS](https://www.desmos.com/calculator/pr6mms0snd)
 ***
-
 ## **Contexte topologique séquentiel:**
 * (AB) ligne droite, contexte linéaire.
 * ]AB[ segment **ouvert** in/out, début/fin
@@ -58,5 +60,3 @@ Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure 
 Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement. 
 
 ***
-###
-Live demo [DESMOS](https://www.desmos.com/calculator/pr6mms0snd)
