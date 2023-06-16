@@ -57,7 +57,7 @@ Ce n'est pas la demande qui commande, c'est l'offre qui propose et la demande qu
 3 situations relationnelles en dehors de l'urgence `non-urgence`:
 * Origine: trigrammme: {bite, chatte, couille(s)}
 * Référenciel A: couple {papa, maman} (implicitement vers l'enfant)
-* Référenciel B: trigramme {prout, pipi, caca} (chercher l'intru)
+* Référenciel B: bigramme {pipi, caca}
 
 ***
 Owner: 90%, Context: 9%, ego-shit: 1%
