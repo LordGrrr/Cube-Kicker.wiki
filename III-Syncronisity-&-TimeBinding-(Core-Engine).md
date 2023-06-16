@@ -42,21 +42,21 @@ a = amplitude and q = frequency
 * y1 = 2^n/(-xn)!
 * y2 = 1/(xn)!
 * y3 = 1/(-xn)!
-* Signal: **f(x) = sin(x.q)*a**
+* **_Signal: f(x) = sin(x.q)*a_**
 * r1 = y0 + y1 + f(x)
 * r2 = y2 + y3 + f(x)
 * * Resultant is  r = r1 - r2
 ###
 
-[![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/uh8u5eawkc)
+[![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/ty1gevjnpn)
 
 ***
 ## **Contexte topologique séquentiel:**
-* **(**AB**)** ligne droite, contexte linéaire.
-* **]**AB**[** segment **ouvert** in/out, début/fin
-* **[**AB**[** segment **ouvert** out, fin.
-* **]**AB**]** segment **ouvert** in, début.
-* **[**AB**]** segment **fermé** in/out, début/fin.
+* **(** AB **)** ligne droite, contexte linéaire.
+* **]** AB **[** segment **ouvert** in/out, début/fin
+* **[** AB **[** segment **ouvert** out, fin.
+* **]** AB **]** segment **ouvert** in, début.
+* **[** AB **]** segment **fermé** in/out, début/fin.
 
 ### [AB] "_Mettre la charrue avant les bœufs_"
 _**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
