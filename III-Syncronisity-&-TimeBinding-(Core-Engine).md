@@ -26,7 +26,7 @@ Contexte:
 * D: `secondShot`
 * E: `active-filter`
 * If (E is null) _meaning without active-filter_
-* * a command is thrown and E become the canva it self. The Limit occurs when stack overflow is reached.
+* * a command is thrown and E become the canvas it self. The Limit occurs when stack overflow is reached.
 ***
 ***
 # Easing functions
