@@ -117,3 +117,6 @@ _"Trouve un manque et comble se manque."_ [Robots (Pixar)](https://en.wikipedia.
 ***
 ### Non-aristotélicianisme [To C Later]
 Qui est tout sauf de nature Aristotélicienne
+***
+### Schnouffé [Néologisme]
+Cervelle Fondue masculine ayant trop abusé des amphétamines combinées au MDMA.
