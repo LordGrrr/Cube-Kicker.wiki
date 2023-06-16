@@ -35,8 +35,8 @@ Contexte:
 * Post-Bind in case of bug detected (fitting-function).
 * **Warning:** To post-Bind (implicitement conscient) donne l'illusion d'être en avance si on ne le prend pas en compte. Illusion par rapport à un regard interne. 
 ### Formula:
-n = [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
-###
+n = [-8, ..., 8] in Natural
+  
 a = amplitude and q = frequency
 * y0 = 2^n/(xn)!
 * y1 = 2^n/(-xn)!
@@ -45,18 +45,18 @@ a = amplitude and q = frequency
 * Signal: **f(x) = sin(x.q)*a**
 * r1 = y0 + y1 + f(x)
 * r2 = y2 + y3 + f(x)
-* * Resultant is  r = r2 - r1
+* * Resultant is  r = r1 - r2
 ###
 
 [![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/uh8u5eawkc)
 
 ***
 ## **Contexte topologique séquentiel:**
-* (AB) ligne droite, contexte linéaire.
-* ]AB[ segment **ouvert** in/out, début/fin
-* [AB[ segment **ouvert** out, fin.
-* ]AB] segment **ouvert** in, début.
-* [AB] segment **fermé** in/out, début/fin.
+* **(**AB**)** ligne droite, contexte linéaire.
+* **]**AB**[** segment **ouvert** in/out, début/fin
+* **[**AB**[** segment **ouvert** out, fin.
+* **]**AB**]** segment **ouvert** in, début.
+* **[**AB**]** segment **fermé** in/out, début/fin.
 
 ### [AB] "_Mettre la charrue avant les bœufs_"
 _**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
