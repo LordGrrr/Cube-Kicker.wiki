@@ -1,7 +1,8 @@
 ## La conscience est une interface à l'Univers car elle est issue de l'Univers.
 Psyché s'occupe au minimum de la mise en relation. Forme et Tempo appartiennent à la Nature, à l'Univers.
 > Sans hasard, pas de vie.
-
+  
+Dans le cadre de la **Densité Technologique**, l'humanité à une possibilité de suivre _Inertiellement_ son évolution. C.a.d de préméditer la Forme qu'elle souhaite lui donner. Le Tempo restant un mystère...
 ### Fonction de syncronisation
 Mise en relation **holistique**.
 
