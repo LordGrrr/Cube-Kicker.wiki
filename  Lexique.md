@@ -122,4 +122,4 @@ Qui est tout sauf de nature Aristotélicienne
 Cervelle Fondue masculine ayant trop abusé des amphétamines combinées au MDMA et étant soumit à son environnement de sédentaire.
 ***
 ### Freaks [Néologisme]
-Individu en ayant pris plein la tronche chimiquement, culturellement et affectivement, qui fini pas trouvé son équilibre unicitaire dans sa chair.
+Individu en ayant pris plein la tronche chimiquement, culturellement et affectivement, qui fini par trouvé son équilibre unicitaire dans sa chair.
