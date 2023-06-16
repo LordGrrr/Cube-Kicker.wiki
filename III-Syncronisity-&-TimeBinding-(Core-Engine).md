@@ -40,10 +40,16 @@ n = [-1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
 a = amplitude and q = frequency
 * y0 = 2^n/(xn)!
 * y1 = 2^n/(-xn)!
-* f(x) = sin(x.q)*a
-* Resultant = y0 + y1 + f(x)
+* y2 = 1/(xn)!
+* y3 = 1/(-xn)!
+* Signal: **f(x) = sin(x.q)*a**
+* r1 = y0 + y1 + f(x)
+* r2 = y2 + y3 + f(x)
+* * Resultant is 
 ###
-Live demo [DESMOS](https://www.desmos.com/calculator/pr6mms0snd)
+
+[![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/uh8u5eawkc)
+
 ***
 ## **Contexte topologique séquentiel:**
 * (AB) ligne droite, contexte linéaire.
