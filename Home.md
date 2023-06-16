@@ -51,15 +51,6 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
   
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ###
-
-## Un présent constant dans lequel il y a tous les mouvements
-* La première marche c'est la physique (chimie cf. [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
-* La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
-* La troisième est la physiologie (Médecine).
-* La quatrième marche est la [psyché](https://github.com/LordGrrr/Cube-Kicker/wiki/III-Syncronisity-&-TimeBinding-(Core-Engine)#la-conscience-est-une-interface-%C3%A0-lunivers-car-elle-est-issue-de-lunivers).
-* **[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
-
-> 
 ***
 # Easing functions
 [![The-set-of-Penners-easing-functions](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/17ee7ef0-d196-476e-8ef0-e41c26886677)](https://easings.net/)
@@ -77,3 +68,11 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * vérifier
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre.
+
+***
+## Un présent constant dans lequel il y a tous les mouvements
+* La première marche c'est la physique (chimie cf. [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
+* La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
+* La troisième est la physiologie (Médecine).
+* La quatrième marche est la [psyché](https://github.com/LordGrrr/Cube-Kicker/wiki/III-Syncronisity-&-TimeBinding-(Core-Engine)#la-conscience-est-une-interface-%C3%A0-lunivers-car-elle-est-issue-de-lunivers).
+* **[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
