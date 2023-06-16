@@ -51,23 +51,6 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
   
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ###
-***
-# Easing functions
-[![The-set-of-Penners-easing-functions](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/17ee7ef0-d196-476e-8ef0-e41c26886677)](https://easings.net/)
-***
-# Question Ouverte
-## Où est donc passé le Principe-de-Réalité?
-[#Source](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#principes-%C3%A0-toujours-acqu%C3%A9rir-et-r%C3%A9-acqu%C3%A9rir-continuellement-et-a-ne-jamais-oublier)
-### Principes à TOUJOURS acquérir et ré-acquérir continuellement et a ne JAMAIS oublier:
-* dialoguer
-* discuter
-* échanger naturellement
-* feedback
-* corroborer
-* débriefer
-* vérifier
-* ...
-* Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre.
 
 ***
 ## Un présent constant dans lequel il y a tous les mouvements
