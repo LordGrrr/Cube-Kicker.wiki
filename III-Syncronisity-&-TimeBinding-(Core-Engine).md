@@ -45,7 +45,7 @@ a = amplitude and q = frequency
 * Signal: **f(x) = sin(x.q)*a**
 * r1 = y0 + y1 + f(x)
 * r2 = y2 + y3 + f(x)
-* * Resultant is 
+* * Resultant is  r = r2 - r1
 ###
 
 [![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/uh8u5eawkc)
