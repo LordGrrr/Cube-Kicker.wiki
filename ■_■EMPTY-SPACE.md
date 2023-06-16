@@ -8,6 +8,7 @@
 * **INPUT: HAL9000**
 * **OUTPUT: IBM10111**
 * **Algorithmie: Add +1 to the ASCII index of each alphanumeric digit between A and Z. And Add +1 to any numerical value readable in it.**
+* * Observation: Delta charCount(INPUT) - charCount(OUTPUT) = +1 _emergence of one new digit.__
 ***
 
 * Main task: split `A_Z` from `0_9`
