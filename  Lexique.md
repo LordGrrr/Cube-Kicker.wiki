@@ -119,4 +119,7 @@ _"Trouve un manque et comble se manque."_ [Robots (Pixar)](https://en.wikipedia.
 Qui est tout sauf de nature Aristotélicienne
 ***
 ### Schnouffé [Néologisme]
-Cervelle Fondue masculine ayant trop abusé des amphétamines combinées au MDMA.
+Cervelle Fondue masculine ayant trop abusé des amphétamines combinées au MDMA et étant soumit à son environnement de sédentaire.
+***
+### Freaks [Néologisme]
+Individu en ayant pris plein la tronche chimiquement, culturellement et affectivement, qui fini pas trouvé son équilibre unicitaire dans sa chair.
