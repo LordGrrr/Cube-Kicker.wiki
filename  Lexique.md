@@ -70,7 +70,7 @@ Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 ***
 
 ### Mimétique (fr) [ANTI-RELOU][Néologisme]
-S'accaparer un écho.
+S'accaparer un écho, une pensée, un comportement et s'en croit la source.
 
 ***
 
