@@ -187,7 +187,7 @@ Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh M
 ## Disclamer: My tailor is rich.
 # Here is the secret of _"How does the imagination fuck?"_
 
-> Burn after Reading.
+> [Burn after Reading](https://en.wikipedia.org/wiki/Burn_After_Reading)
 # NEURONAL SECURITY IMPLEMENTATION:
 * If U wanna know how high must U go, to know how the imagination works.
 * Well it is very very very very very very very very very very very simple.
