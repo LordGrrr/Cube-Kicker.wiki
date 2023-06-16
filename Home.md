@@ -64,7 +64,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * échanger naturellement
 * feedback
 * corroborer
-* débriefé
+* débriefer
 * vérifier
 * ...
 * Bref, à **ne jamais quitter l'échelle HUMAINE.** C.a.d. à toujours garder le dialogue d'une personne à une autre.
