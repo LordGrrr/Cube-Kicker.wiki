@@ -55,7 +55,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ## Un présent constant dans lequel il y a tous les mouvements
 * La première marche c'est la physique (chimie cf. [Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
 * La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
-* La troisième est la phisiologie (Médecine).
+* La troisième est la physiologie (Médecine).
 * La quatrième marche est la [psyché](https://github.com/LordGrrr/Cube-Kicker/wiki/III-Syncronisity-&-TimeBinding-(Core-Engine)#la-conscience-est-une-interface-%C3%A0-lunivers-car-elle-est-issue-de-lunivers).
 * **[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
 
