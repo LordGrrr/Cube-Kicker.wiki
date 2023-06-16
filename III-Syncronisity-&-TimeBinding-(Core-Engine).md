@@ -38,5 +38,11 @@ a = amplitude and q = frequency
 * y1 = 2^n/(-xn)!
 * f(x) = sin(x.q)*a
 * Resultant = y0 + y1 + f(x)
+*** 
+***
+
+# Easing functions
+[![The-set-of-Penners-easing-functions](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/17ee7ef0-d196-476e-8ef0-e41c26886677)](https://easings.net/)
+***
 ###
 Live demo [DESMOS](https://www.desmos.com/calculator/pr6mms0snd)
