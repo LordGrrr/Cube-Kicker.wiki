@@ -8,6 +8,8 @@
 # Non-Aristotélicianisme
 * Un programme qui **pousse** en jouant avec (itérations/passes).
 * Un programme qui **se complexifie** naturellement (algorithmique).
-# The intention (To do)
+# RealTime process
+## Core Engine (22)-(33)
+## (22)
 
 
