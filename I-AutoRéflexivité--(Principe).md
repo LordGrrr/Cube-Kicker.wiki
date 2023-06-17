@@ -3,13 +3,22 @@
 **(en) "Human knowledge of the world is limited both by the human nervous system and the languages humans have developed, and thus no one can have direct access to reality, given that the most we can know is that which is filtered through the brain's responses to reality."**
 ###
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
+
 # Auto-Réflexivité
-* Un programme qui **nourri** un programme (programme dans le programme) .
-# Non-Aristotélicianisme
-* Un programme qui **pousse** en jouant avec (itérations/passes).
-* Un programme qui **se complexifie** naturellement (algorithmique).
+Un programme qui **nourri** un programme (programme dans le programme).
+## Non-Elément
+Un non-element est **tout** sauf l'élément lui-même. 
+* (Linking-Binding)->(Build)
+* (Iteraction-Passe)->(Linking-Binding)
+  
 # RealTime process
-## Core Engine (22)-(33)
-## (22)
+## Core Engine (11)-(22)-(33)-(44)
+### (11)
+  * (Passe:(Iteration))
+### (22)
+  
+### (33)
 
+### (44)
 
+### (44)-(11) = (1)
