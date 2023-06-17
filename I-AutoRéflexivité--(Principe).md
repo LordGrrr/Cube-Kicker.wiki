@@ -12,13 +12,13 @@ Un non-element est **tout** sauf l'élément lui-même.
 * (Iteraction-Passe)->(Linking-Binding)
   
 # RealTime process
-## Core Engine (11)-(22)-(33)-(44)
+## Core Engine (11)-(21)-(32)-(42)
 ### (11)
-  * (Passe:(Iteration))
-### (22)
-  
-### (33)
+  * (Passe:(Iteration)) => [Build]
+### (21)
+  * [Build:(Passe:(Iteration)=>[Build])]
+### (32)
 
-### (44)
+### (42)
 
-### (44)-(11) = (1)
+
