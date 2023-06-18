@@ -15,7 +15,7 @@ Référence: [Claude Lévi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9
 
 ## La Notion de Système
 ### Un ensemble de Structures et d'Informations
-Les **Structures** sont de **Nature-redondantes** et l'**Information** est de **Nature-Versatile**.
+La **Structure** est de **Nature-Redondante** et l'**Information** est de **Nature-Versatile**.
 ## Invariants
 
 
