@@ -16,6 +16,7 @@ Référence: [Claude Lévi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9
 ## La Notion de Système
 ### Un ensemble de Structures et d'Informations
 La **Structure** est de **Nature-Redondante** et l'**Information** est de **Nature-Versatile**.
-## Invariants
-
+## La Structure
+### Invariants
+Les **Invariants** sont des propriétés que l'on retrouve dans l'**Organisation Naturelle**, dans l'organisation de la Nature. De l'échelle Structure à Information, de Redondant à Versatile.
 
