@@ -25,6 +25,7 @@ Les Invariant sont de **Nature-Causale** et _traversent_ les échelles.
 > * **De** _Pérenne_ **à** _Ephémère_. _(Esthétique)_
 > * * **De** _Ephémère_ **à** _Pérenne_. _(Biais-Esthétique)_
 > * I. **De** _Configuration_ **à** _Combinaison-Unique_. _(Technique)_
+> * * **De** _Combinaison-Unique_ **à** _Configuration_. _(Technique)_
 > * II. **De** _Redondant_ **à** _Versatile_. _(Core-Engine)_
 
 
