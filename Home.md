@@ -15,7 +15,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * _(oops! dyslexia detected)_ [Bonus](https://youtu.be/J0objyJ6628)
 
 ### Concept Game
-* De temps-Réel à temps du Réel. Par le cœur, agrégateur de saveur.
+* De temps du Réel à temps-Réel. Par le cœur, agrégateur de saveur.
 * No tutorial, no predetermination purpose. Like Mother-Nature, Cube-Kicker is an **OpenSource** project where you take what you want in it and do your own shit/seed else where.
 * Un apprentissage par le cœur (comprendre). Autrement dit apprendre en s'amusant seul et/ou à plusieurs (active-filters sharing).
 
