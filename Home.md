@@ -1,16 +1,22 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
-***
-**Les rêves sont porteur de réel.** (cf. [Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard))
-***
-> Cube-Kicker is an **OpenSource** project where you take what you want in it and do your own seed else where.
+
+Cube-Kicker is an **OpenSource** project where you take what you want in it and do your own seed else where.
 ***
 _"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures conscientes) afin de parfaire notre observation de l'instant (Résultante)."_
+
+  
+_**Les rêves sont porteur de réel.** ([cf. Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard))_
 ***
 **DISCLAMER/WARNING:**
 **Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
 # Welcome to the Cube-Kicker wiki!
-Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal Natural numbers with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
-
+Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
+  
+> * _**"What is a Natural Number?"**_
+> * A Natural Number is a `thing`.
+  
+> * _**"What is nothing?"**_
+> * No-_thing_ is everything except a specific-`thing`.
 ### Unity interface type preview:
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
 * Ton tube: https://fb.watch/kQhSwhuo8S/
@@ -22,28 +28,27 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * Un apprentissage par le cœur (comprendre par Curiosité). Autrement dit apprendre en s'amusant seul et/ou à plusieurs (active-filters sharing).
 
 ***
-**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.**
+**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Configuration_.**
   
 **Le Joueur Construit son cheminement Manuellement et apprend à Gérer son A.P.A. (Assistant Pilote Automatisé).**
 ***
-## Vecteurs et Topologie
+# Topologie
+## Vecteurs
 ### Vecteurs d'Entrée
 ### Vecteurs de Sortie
 ### Domaine Différenciel
-### Inertie
 
+## Rémanence
+### Inertie et Trame
 
-## Trame
-### Rémanence
-
-## Contrôle
+## Contrôle du Stream, _la Visualisation_
 ### Union, Inter et Sans
 * _**Union**_ et _**Inter**_ sont des Opérateurs Commutatifs.
 > A union B = B union A, A inter B = B inter A.
 * _**Sans**_ est un Opérateur non-Commutatif.
 > A Sans B != B Sans A
 
-## Manipulation du Stream, le Canvas
+## Manipulation du Stream, _le Canvas_
 ### Les Parenthéses
 
 ***
