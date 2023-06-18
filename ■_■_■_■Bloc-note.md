@@ -78,5 +78,4 @@ Les philosophes de la grèce Antique personifiaient les concepts. Ils évoquaien
 
 ***
 Il ne faut pas confondre **Freaks** et **Cervelles-Fondues**. Les **Cervelles-Fondues** se syncronisent entre elles et prennent la place biologique de **Maman**. Alors que les **Freaks** sont des combinaisons **UNIQUES** qui enrichissent la **Nature-Humaine**.
-***
-* [PlayGround • Organic Remix](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
+
