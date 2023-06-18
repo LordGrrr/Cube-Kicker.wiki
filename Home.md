@@ -22,7 +22,18 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ***
 **Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.**
 ***
+## Topologie
 
+## Vecteurs
+
+## Tissus
+
+## Controle
+
+## manipulation
+
+***
+***
 ## Spirit / inspiration:
 * [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
