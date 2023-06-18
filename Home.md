@@ -75,8 +75,6 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ###
 > _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
   
-> _"Memory defines humanity and no one knows how to define what Memory is."_ (Warning: Google linear translation)
-  
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ###
 
