@@ -1,8 +1,10 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
 ***
 **Les rêves sont porteur de réel.** (cf. [Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard))
-###
-"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures conscientes) afin de parfaire notre observation de l'instant (Résultante)."
+***
+> Cube-Kicker is an **OpenSource** project where you take what you want in it and do your own seed else where.
+***
+_"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures conscientes) afin de parfaire notre observation de l'instant (Résultante)."_
 ***
 **DISCLAMER/WARNING:**
 **Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
@@ -16,7 +18,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 
 ### Concept Game
 * De temps du Réel à temps-Réel. Par le cœur, agrégateur de saveur.
-* No tutorial, no predetermination purpose. Like Mother-Nature, Cube-Kicker is an **OpenSource** project where you take what you want in it and do your own seed else where.
+* No tutorial, no predetermination purpose.
 * Un apprentissage par le cœur (comprendre). Autrement dit apprendre en s'amusant seul et/ou à plusieurs (active-filters sharing).
 
 ***
