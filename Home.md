@@ -97,4 +97,4 @@ La **Configuration** des Opérateurs fonctionnels est  **Régulé** par les Para
 * La quatrième marche est la [psyché](https://github.com/LordGrrr/Cube-Kicker/wiki/III-Syncronisity-&-TimeBinding-(Core-Engine)#la-conscience-est-une-interface-%C3%A0-lunivers-car-elle-est-issue-de-lunivers).
 * **[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
 
-* Pshyché fait l
+> **Psyché** engendre **la pensée**, qui fait **l'Amour** à la **Psyché**, qui engendre **les idées**, qui nourrissent **la pensée**.
