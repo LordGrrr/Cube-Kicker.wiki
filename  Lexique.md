@@ -44,7 +44,7 @@ Caractère de ce qui apporte une information déjà donnée sous une autre forme
 ### Indécidabilité (fr) [LOGIQUE]
 Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en dehors d'un contexte et/ou d'une temporalité.
 * Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
-
+* * Vrai ou Faux?
 ***
 
 ### Holistique (fr) [Adjectif]
