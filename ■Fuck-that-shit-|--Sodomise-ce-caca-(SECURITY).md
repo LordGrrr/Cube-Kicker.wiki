@@ -19,8 +19,7 @@ _Blockchain_
 * [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.).
 * [base n](https://fr.wikipedia.org/wiki/Base_(arithm%C3%A9tique)).
 * [Fibonacci](https://it.wikipedia.org/wiki/Leonardo_Fibonacci).
-###
-Reminder: I love my [triangle #3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/G%C3%A9om%C3%A9trie---Nexus-Spirit#3le-triangle-amoureux-et-professionnel)
+
 ***
 ## Pour en finir avec les trous noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
 
