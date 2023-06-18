@@ -45,6 +45,11 @@ Caractère de ce qui apporte une information déjà donnée sous une autre forme
 Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en dehors d'un contexte et/ou d'une temporalité.
 * Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
 * * Vrai ou Faux?
+> L'Indécidabilité vient du faite qu'il manque un Contexte pour savoir si oui ou non l'affirmation est vrai.
+  
+* Exemple: Une équipe à un prisonnier: _"Dis nous une vérité et tu es libre, sinon nous te tuons."_
+* * Le prisonnier: _"Vous allez me tuer"_
+> Ici l'indécidabilité vient du faite que la vérité, ou la réponse, porte sur un verbe. Le verbe étant l'_action_, comment décidé si une action est vrai avant qu'elle n'est eu lieu? 
 ***
 
 ### Holistique (fr) [Adjectif]
