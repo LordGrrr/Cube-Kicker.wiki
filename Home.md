@@ -26,7 +26,6 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ## Spirit / inspiration:
 * [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
-* [`Federica Marrone & Laurent BEYSSON`](https://www.facebook.com/lbeysson)
 * [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 * [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 * [`Isaac Asimov`](https://en.wikipedia.org/wiki/Isaac_Asimov)
