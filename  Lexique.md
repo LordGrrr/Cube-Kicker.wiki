@@ -1,5 +1,32 @@
+### Algorithmie (fr) [DIDACTIQUE]
+Domaine d'étude de la résolution de problèmes par la mise en œuvre de suites d'opérations élémentaires selon un processus défini aboutissant à une **solution**. Il ne faut pas la confondre avec la programmation informatique qui est sa mise en application. [Source wikipédia](https://fr.wiktionary.org/wiki/algorithmie#:~:text=Nom%20commun&text=Domaine%20d'%C3%A9tude%20de%20la,est%20sa%20mise%20en%20application.)
+
+***
+
+### Causalité (fr) [PHYSIQUE]
+Irréversible _cf. Division Cellulaire._
+
+***
+
 ### cf. (latin) [ABREVIATION]
 Du latin confer, signifiant « reportez-vous à », renvoie à un ouvrage, un passage, ou invite à une comparaison. Equivalent d'un hyper-lien (cf. hyper-lien).
+
+***
+### Entropie (fr) [CONCEPT]
+Le terme entropie a été introduit en 1865 par [Rudolf Clausius](https://fr.wikipedia.org/wiki/Rudolf_Clausius) à partir d'un mot grec signifiant « transformation ». Il caractérise le niveau de désorganisation, ou d'imprédictibilité du contenu en information d'un système. [Source wikipédia](https://fr.wikipedia.org/wiki/Entropie)
+
+***
+
+### Holistique [Adjectif]
+Qui s'intéresse à son objet dans sa globalité.
+
+***
+
+### Holographique [HOLISTIQUE]
+
+***
+
+### Holomorphique (fr) [HOLISTIQUE]
 
 ***
 
@@ -7,22 +34,18 @@ Du latin confer, signifiant « reportez-vous à », renvoie à un ouvrage, un pa
 Equivalent de l'abréviation latine **_cf._**
 
 ***
-
-### Système (fr) [DIDACTIQUE]
-Ensemble de structures et d'informations.
-
-***
-
-### Algorithmie (fr) [DIDACTIQUE]
-Domaine d'étude de la résolution de problèmes par la mise en œuvre de suites d'opérations élémentaires selon un processus défini aboutissant à une **solution**. Il ne faut pas la confondre avec la programmation informatique qui est sa mise en application. [Source wikipédia](https://fr.wiktionary.org/wiki/algorithmie#:~:text=Nom%20commun&text=Domaine%20d'%C3%A9tude%20de%20la,est%20sa%20mise%20en%20application.)
-
-***
-
-### Entropie (fr) [CONCEPT]
-Le terme entropie a été introduit en 1865 par [Rudolf Clausius](https://fr.wikipedia.org/wiki/Rudolf_Clausius) à partir d'un mot grec signifiant « transformation ». Il caractérise le niveau de désorganisation, ou d'imprédictibilité du contenu en information d'un système. [Source wikipédia](https://fr.wikipedia.org/wiki/Entropie)
+### Indécidabilité [LOGIQUE]
+Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en dehors d'un contexte et/ou d'une temporalité.
+* Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
+* * Vrai ou Faux?
+> L'Indécidabilité vient du faite qu'il manque un Contexte pour savoir si oui ou non l'affirmation est vrai.
+  
+* Exemple: Une équipe à un prisonnier: _"Dis nous une vérité et tu es libre, sinon nous te tuons."_
+* * Le prisonnier: _"Vous allez me tuer"_
+> Ici l'indécidabilité vient du faite que la condition à évité porte sur un verbe. Le verbe étant l'_action_ porté à une situation, à un contexte, on ne peut pas décidé si une action est vrai avant qu'elle n'est eu lieu. Et l'on peut même affirmer qu'elle n'a pas eu lieu tant qu'elle n'a pas eu lieu _(Principe de bon-sens)_.
 
 ***
-### Propriocetion (fr) [PHYSIOLOGIQUE]
+### Proprioception (fr) [PHYSIOLOGIQUE]
 La proprioception (formé de proprio-, tiré du latin proprius, « propre », et de [ré]ception), ou sensibilité profonde, désigne la perception, consciente ou non, de la position des différentes parties du corps.
 [link](https://www.google.com/search?q=proprioception&source=lmns&bih=967&biw=958&hl=fr&sa=X&ved=2ahUKEwir_IDw-sz_AhVxrEwKHd0uC90Q_AUoAHoECAEQAA)
 ***
@@ -32,10 +55,6 @@ Cause première active. Connaissance, recherche des principes (métaphysique, ph
 ***
 ### Pédagogie (fr) [DIDACTIQUE]
 Ensemble de méthodes de transmission valables de 7 à 77 ans.
-***
-
-### Causality (en) [PHYSICS]
-Meaning no reverse (that the way it is). _cf. Cell division._
 
 ***
 
@@ -43,38 +62,12 @@ Meaning no reverse (that the way it is). _cf. Cell division._
 Caractère de ce qui apporte une information déjà donnée sous une autre forme.
 
 ***
-
-### Indécidabilité (fr) [LOGIQUE]
-Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en dehors d'un contexte et/ou d'une temporalité.
-* Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
-* * Vrai ou Faux?
-> L'Indécidabilité vient du faite qu'il manque un Contexte pour savoir si oui ou non l'affirmation est vrai.
-  
-* Exemple: Une équipe à un prisonnier: _"Dis nous une vérité et tu es libre, sinon nous te tuons."_
-* * Le prisonnier: _"Vous allez me tuer"_
-> Ici l'indécidabilité vient du faite que la condition à évité porte sur un verbe. Le verbe étant l'_action_ porté à une situation, à un contexte, on ne peut pas décidé si une action est vrai avant qu'elle n'est eu lieu. Et l'on peut même affirmer qu'elle n'a pas eu lieu tant qu'elle n'a pas eu lieu _(Principe de bon-sens)_.
-***
-
-### Holistique (fr) [Adjectif]
-Qui s'intéresse à son objet dans sa globalité.
+### Système (fr) [DIDACTIQUE]
+Ensemble de structures et d'informations.
 
 ***
-
-### Holographique (fr) [HOLISTIQUE]
-Maman est un concept autant que maman est ma maman. Maman est:
-* Ma maman originelle (ouin-ouin).
-* Sa maman, ma grand-mère (et par extension mon arrière grand-mère autant que celle de mon père).
-* La mère de mes enfants ou de la femme que j'aime.
-###
-Maman est une notion entité scalaire.
-
+## _4 FUN_
 ***
-
-### Holomorphique (fr) [HOLISTIQUE]
-"_Allez tape dans l'fond, je ne suis pas ta mère!"_ (Film Québécois)
-
-***
-
 ### Mécréant (fr) [ANTI-RELOU][Néologisme]
 Abruti(e) spirituel(le), Le plus souvent à cul rose et français.
 
@@ -90,7 +83,7 @@ Sac de merde qui m'emmerde et sur qui je chie de la merde.
 
 ***
 
-### Hyper-GitHubien (fr) [SNOB][Néologisme]
+### Hyper-GitHubien [SNOB][Néologisme]
 Suceur de boule de GitHubien-expérimenté.
 
 ***
