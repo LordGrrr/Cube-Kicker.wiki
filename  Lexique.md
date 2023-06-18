@@ -37,7 +37,7 @@ Ensemble des éléments de l'**Holo-Sphère**.
 
 ***
 ### Holo-Sphère (fr) [HOLISTIQUE]
-Ensemble des éléments entiers
+Ensemble des éléments entiers.
 ***
 
 ### Hyper-lien (fr) [INTERNET]
