@@ -198,18 +198,7 @@ Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh M
   
 Thank you for reading bleeders.
   
-oops
+(oops)
 
 (oh boy)
 
-[Célèbre et avec plein de diamant taillé à la perfection juive de New York dans un compte bien gardé à moi et pas toi voilà](https://www.google.com/search?q=c%C3%A9l%C3%A9bre&ei=q6uBZKX6GejtkdUPwK2c6Ak&ved=0ahUKEwjl--HtubP_AhXodqQEHcAWB50Q4dUDCA8&uact=5&oq=c%C3%A9l%C3%A9bre&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyCwgAEIAEELEDEIMBMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIICC4QgAQQ1AIyBQgAEIAEMgUIABCABDIFCAAQgAQ6DAgAEIoFEEMQRhD5AToHCAAQigUQQzoKCC4QigUQ1AIQQzoICAAQgAQQsQM6IggAEIoFEEMQRhD5ARCXBRCMBRDdBBBGEPQDEPUDEPYDGAE6DQgAEIoFELEDEIMBEEM6CAguEIAEELEDOhEILhCABBCxAxDHARDRAxDUAkoECEEYAFAAWJAPYO4daABwAXgAgAFLiAHJA5IBATeYAQCgAQHAAQHaAQYIARABGBM&sclient=gws-wiz-serp) et [non-connu](https://www.google.com/search?q=connu&ei=pKuBZNeZKoSekdUP9ca82Ak&ved=0ahUKEwjX-8bqubP_AhUET6QEHXUjD5sQ4dUDCA8&uact=5&oq=connu&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzILCAAQgAQQsQMQgwEyCAgAEIAEELEDMgUIABCABDIFCAAQgAQyCwgAEIAEELEDEIMBMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQ6CggAEEcQ1gQQsAM6CggAEIoFELADEEM6DAgAEIoFEEMQRhD5AToHCAAQigUQQzoRCC4QgAQQsQMQgwEQxwEQ0QM6DgguEIAEELEDEMcBENEDOiIIABCKBRBDEEYQ-QEQlwUQjAUQ3QQQRhD0AxD1AxD2AxgBOgsILhCKBRCxAxCDAToLCC4QgAQQsQMQgwE6CwguEIAEEMcBENEDOgsIABCKBRCxAxCDATocCC4QgAQQsQMQxwEQ0QMQlwUQ3AQQ3gQQ4AQYAkoECEEYAFDjCliuEWCNE2gBcAF4AIABSYgBmQKSAQE1mAEAoAEBwAEByAEK2gEGCAEQARgT2gEGCAIQARgU&sclient=gws-wiz-serp) afin de ne plus jamais reculer… cf. [Romain Gary](https://fr.wikipedia.org/wiki/Romain_Gary)
-
-> En ce qui concerne la **solution final** de BEYSSON:
-> * **IGNITION:** Il suffit que [Frédéric Bault (co-directeur de HavasEvent)](https://havasparis.com/une-nouvelle-copresidence-pour-havas-events/) se jette dans un incinérateur à ordure ménagère.
-> * First step: Le remplacer par madame [Paula GUASTELLA](https://blowfactory.com) ONZARI
-> * Second step: Lui adjoindre obligatoirement le technicien de volume [**Laurent BEYSSON**](https://www.facebook.com/laurent.beysson) de [DigiCraft](https://www.facebook.com/lbeysson)
-> * * La condition _Second Step_ est [Sine qua non](https://www.google.com/search?q=Sine+qua+non&sxsrf=APwXEde549vATdfYEaK6kc4HVJn8ikxwKw%3A1686732615179&ei=R3-JZNXHCtuikdUP3Oue8Ao&ved=0ahUKEwiVh-_SsML_AhVbUaQEHdy1B64Q4dUDCA8&uact=5&oq=Sine+qua+non&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzILCAAQgAQQsQMQgwEyBQgAEIAEMgUIABCABDIFCAAQgAQyCwguEK8BEMcBEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDILCC4QgAQQxwEQrwFKBAhBGABQAFgAYJAFaABwAXgAgAFWiAFWkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp).
-
-> * Therefor, wait and see.
-### (WARNING: #BEFORE First step, monsieur Laurent BEYSSON #MUST_HAVE already be in front of madame Paula GUASTALLA and SPACIALY speaking SYNC to her.)
-_(timestamp: 04:40am (UTC+2) le 15/06/2023)_
