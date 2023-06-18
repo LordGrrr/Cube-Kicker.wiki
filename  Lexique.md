@@ -30,6 +30,9 @@ La proprioception (formé de proprio-, tiré du latin proprius, « propre », et
 Cause première active. Connaissance, recherche des principes (métaphysique, philosophie).
 
 ***
+### Pédagogie (fr) [DIDACTIQUE]
+De 7 à 77 ans.
+***
 
 ### Causality (en) [PHYSICS]
 Meaning no reverse (that the way it is). _cf. Cell division._
