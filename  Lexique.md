@@ -31,7 +31,7 @@ Cause première active. Connaissance, recherche des principes (métaphysique, ph
 
 ***
 ### Pédagogie (fr) [DIDACTIQUE]
-De 7 à 77 ans.
+Ensemble de méthodes de transmission valables de 7 à 77 ans.
 ***
 
 ### Causality (en) [PHYSICS]
