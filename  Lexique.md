@@ -52,11 +52,11 @@ Equivalent de l'abréviation latine **_cf._**
 ***
 ### Indécidabilité (fr) [LOGIQUE]
 Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en dehors d'un contexte et/ou d'une temporalité.
-* Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
+* Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
 * * Vrai ou Faux?
 > L'Indécidabilité vient du faite qu'il manque un Contexte pour savoir si oui ou non l'affirmation est vrai.
-  
-* Exemple: Une équipe à un prisonnier: _"Dis nous une vérité et tu es libre, sinon nous te tuons."_
+###
+* Une équipe à un prisonnier: _"Dis nous une vérité et tu es libre, sinon nous te tuons."_
 * * Le prisonnier: _"Vous allez me tuer"_
 > Ici l'indécidabilité vient du faite que la condition à évité porte sur un verbe. Le verbe étant l'_action_ porté à une situation, à un contexte, on ne peut pas décidé si une action est vrai avant qu'elle n'est eu lieu. Et l'on peut même affirmer qu'elle n'a pas eu lieu tant qu'elle n'a pas eu lieu _(Principe de bon-sens)_.
 
