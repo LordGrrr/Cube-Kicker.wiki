@@ -29,6 +29,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 * [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 * [`Isaac Asimov`](https://en.wikipedia.org/wiki/Isaac_Asimov)
+* [`Arthur C. Clarke`](https://en.wikipedia.org/wiki/Arthur_C._Clarke)
 * [`Alan TURING`](https://en.wikipedia.org/wiki/Alan_Turing)
 ###
 
