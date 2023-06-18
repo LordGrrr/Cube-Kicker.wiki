@@ -22,15 +22,18 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ***
 **Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.**
 ***
-## Topologie
+## Vecteurs et Topologie
+### Differential Domain 
 
-## Vecteurs
+## Trame
+### Stream Line
+### Rémanence
 
-## Tissus
+## Contrôle
+### Union, Inter et Sans
 
-## Controle
-
-## manipulation
+## Manipulation
+### Les Parenthèses
 
 ***
 ***
