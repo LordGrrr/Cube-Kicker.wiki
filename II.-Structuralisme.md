@@ -13,6 +13,9 @@ Référence: [Claude Lévi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9
 * [**Algorithmie:**](https://fr.wiktionary.org/wiki/p%C3%A9dagogue)
 > Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.
 
+## La Notion de Système
+### Un ensemble de Structures et d'Informations
+**Les structures sont de Nature redondantes et l'Information est de Nature Versatile.**
 ## Invariants
 
 
