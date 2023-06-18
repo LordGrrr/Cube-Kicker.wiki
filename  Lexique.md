@@ -136,7 +136,7 @@ Qui est tout sauf de nature Aristotélicienne
 ### Schnouffé (fr) [Néologisme][Argo]
 Cervelle Fondue ayant trop abusé des amphétamines combinées au MDMA et étant soumit à son environnement de sédentaire.
   
-Le ou la Schnouffé règle ses problèmes relationnels à coup d'ecstasy, et devient une horreur humain en vieillissant.
+Le Schnouffé règle ses problèmes relationnels à coup d'ecstasy, et devient une horreur humaine en vieillissant.
 ***
 ### Freaks (fr) [Néologisme][Argo]
 Individu en ayant pris plein la tronche chimiquement, culturellement et affectivement, qui fini par trouvé son équilibre unicitaire dans sa chair.
