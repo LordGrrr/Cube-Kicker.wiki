@@ -64,8 +64,8 @@ La **Configuration** des Opérateurs fonctionnels est  **Régulé** par les Para
 ***
 ***
 ## Spirit / inspiration:
-* [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 * [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
+* [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
 * [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 * [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
 * [`Isaac Asimov`](https://en.wikipedia.org/wiki/Isaac_Asimov)
@@ -74,7 +74,7 @@ La **Configuration** des Opérateurs fonctionnels est  **Régulé** par les Para
 ###
 
 * [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=nws&sa=X&ved=2ahUKEwjEhcWUqcT_AhUcVKQEHXogAlYQ0pQJegQICBAB&biw=1020&bih=653&dpr=1)
-* [`PlayGround`](https://apps.apple.com/us/app/playground-organic-remix/id963753435) • Organic Remix
+* [`PlayGround`](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
 * [www.inter-zone.org](https://www.inter-zone.org/)
 ###
 > _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
