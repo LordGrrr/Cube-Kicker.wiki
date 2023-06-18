@@ -22,7 +22,10 @@ Domaine d'étude de la résolution de problèmes par la mise en œuvre de suites
 Le terme entropie a été introduit en 1865 par [Rudolf Clausius](https://fr.wikipedia.org/wiki/Rudolf_Clausius) à partir d'un mot grec signifiant « transformation ». Il caractérise le niveau de désorganisation, ou d'imprédictibilité du contenu en information d'un système. [Source wikipédia](https://fr.wikipedia.org/wiki/Entropie)
 
 ***
-
+### Propriocetion (fr) [PHYSIOLOGIQUE]
+La proprioception (formé de proprio-, tiré du latin proprius, « propre », et de [ré]ception), ou sensibilité profonde, désigne la perception, consciente ou non, de la position des différentes parties du corps.
+[link](https://www.google.com/search?q=proprioception&source=lmns&bih=967&biw=958&hl=fr&sa=X&ved=2ahUKEwir_IDw-sz_AhVxrEwKHd0uC90Q_AUoAHoECAEQAA)
+***
 ### Principe (fr) [DIDACTIQUE]
 Cause première active. Connaissance, recherche des principes (métaphysique, philosophie).
 
@@ -86,11 +89,6 @@ Suceur de boule de GitHubien-expérimenté.
 
 ### Non-Français(fr) [SNOB][Néologisme]
 exemple: Laurent BEYSSON n'en ayant rien à carré de sa carte d'identité puisque il a un passeport (Dans le derche la balayette).
-
-***
-
-### Sapiophile (fr) [Sexualité] [Néologisme]
-Laurent BEYSSON quand il pense à Paula et/ou Federica. _Eros se met à vibrer_.
 
 ***
 
