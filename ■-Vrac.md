@@ -1,5 +1,3 @@
-_[Input Closed]_
-_Time-stamp: printemps/été 2023_
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
 * **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 
