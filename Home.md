@@ -54,12 +54,12 @@ _**S**ystème-**o**pérant **A**ssistant **P**ilote **A**utomatisé_
 > A Sans B != B Sans A
 
 ## Les Paramètres fonctionnels (_Sliders_)
-### Monitoring
-**Configuration** des Opérateurs fonctionnels **Réguler** par les Paramètres fonctionnels.
+### Monitoring (_APA.Output_)
+La **Configuration** des Opérateurs fonctionnels est  **Régulé** par les Paramètres fonctionnels.
 
 # Manipulation du Stream, _le Canvas_
 ## Le Plan de Travail
-### Les Parenthéses
+### Les Parenthèses
 
 ***
 ***
