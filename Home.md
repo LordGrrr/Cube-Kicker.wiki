@@ -30,25 +30,36 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ***
 **Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Configuration_.**
   
-**Le Joueur Construit son cheminement Manuellement et apprend à Gérer son A.P.A. (Assistant Pilote Automatisé).**
+**Le Joueur Construit son Cheminement Manuellement et Apprend à Gérer son A.P.A.**
 ***
+# A.P.A.
+**A**ssistant **P**ilote **A**utomatisé
+  
+**A**utomated **P**ilot **A**ssistant
+## _The Operating System_
+***
+
 # Topologie
 ## Vecteurs
 ### Vecteurs d'Entrée
 ### Vecteurs de Sortie
 ### Domaine Différenciel
-
 ## Rémanence
 ### Inertie et Trame
 
-## Contrôle du Stream, _la Visualisation_
+# Contrôle du Stream
+## Les Opérateurs fonctionnels (_Bricks, Build_)
 ### Union, Inter et Sans
 * _**Union**_ et _**Inter**_ sont des Opérateurs Commutatifs.
 > A union B = B union A, A inter B = B inter A.
 * _**Sans**_ est un Opérateur non-Commutatif.
 > A Sans B != B Sans A
 
-## Manipulation du Stream, _le Canvas_
+## Les Paramètres fonctionnels (_Sliders_)
+### Représentation
+
+# Manipulation du Stream, _le Canvas_
+## Le Plan de Travail
 ### Les Parenthéses
 
 ***
