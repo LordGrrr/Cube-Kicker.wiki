@@ -28,7 +28,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * Un apprentissage par le cœur (comprendre par Curiosité). Autrement dit apprendre en s'amusant seul et/ou à plusieurs (active-filters sharing).
 
 ***
-**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Configuration_.**
+**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**
   
 **Le Joueur Construit son Cheminement Manuellement et Apprend à Gérer son A.P.A.**
 ***
