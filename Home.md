@@ -23,19 +23,28 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 
 ***
 **Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.**
+  
+**Le Joueur Construit son cheminement Manuellement et apprend à Gérer son A.P.A. (Assistant Pilote Automatisé).**
 ***
 ## Vecteurs et Topologie
-### Differential Domain 
+### Vecteurs d'Entrée
+### Vecteurs de Sortie
+### Domaine Différenciel
+### Inertie
+
 
 ## Trame
-### Stream Line
 ### Rémanence
 
 ## Contrôle
 ### Union, Inter et Sans
+* _**Union**_ et _**Inter**_ sont des Opérateurs Commutatifs.
+> A union B = B union A, A inter B = B inter A.
+* _**Sans**_ est un Opérateur non-Commutatif.
+> A Sans B != B Sans A
 
-## Manipulation
-### Les Parenthèses
+## Manipulation du Stream, le Canvas
+### Les Parenthéses
 
 ***
 ***
