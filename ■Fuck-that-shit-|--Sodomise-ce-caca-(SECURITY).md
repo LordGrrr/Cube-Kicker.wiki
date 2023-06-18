@@ -11,6 +11,7 @@ _Time-stamp: printemps/été 2023_
 ### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction opératoire
 
 * Récursion scalaire de [Blockchain](https://en.wikipedia.org/wiki/Blockchain): l'encatapulsion
+  
 ![Blockchain_svg](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b81a1316-fd74-4469-9a67-8d011f76f1a0)
 _Blockchain_
 * [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.).
