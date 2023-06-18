@@ -32,12 +32,10 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
   
 **Le Joueur Construit son Cheminement Manuellement et Apprend à Gérer son A.P.A.**
 ***
-# A.P.A.
-**A**ssistant **P**ilote **A**utomatisé
+# _Os_ A.P.A.
+_**O**perating-**s**ystem **A**utomated **P**ilot **A**ssistant_
   
-**A**utomated **P**ilot **A**ssistant
-## _The Operating System_
-***
+_**S**ystème-**o**pérant **A**ssistant **P**ilote **A**utomatisé_
 
 # Topologie
 ## Vecteurs
@@ -56,7 +54,8 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 > A Sans B != B Sans A
 
 ## Les Paramètres fonctionnels (_Sliders_)
-### Représentation
+### Monitoring
+**Configuration** des Opérateurs fonctionnels **Réguler** par les Paramètres fonctionnels.
 
 # Manipulation du Stream, _le Canvas_
 ## Le Plan de Travail
