@@ -86,10 +86,11 @@ _Indice: la réponse est à l'intérieure._
 _(Qu'en est-il des orphelins?)_
   ***
 ### Trame temporelle générationnelle
-* **Fil noir = le privé / l'intime** _(Propriété privée. No trespassing / L'énergie du noir nous enrobe et nous répare)_.
-* **Fil transparent = le réel** (alias [42](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy)).
-* **Fil blanc = l'officiel** (des spectacles dans mon cas).
-* **Fil rouge = chacun le sien.** Apprentissage unipersonnel (En biologie, le système sanguin est la seul chose qui n'appartient pas à maman. Sous-entendu à l'échelle cellulaire).
+
+* **Trame transparente = Le réel.**
+* **Trame noire = le privé.**
+* **Trame blanche = Les structures du réel.**
+
   
 ![Pentothal_vintage_package_-_truth_serum](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/98834f6a-eeba-4a2c-bf04-bd2eadc757c5)
 ## _Psyché vous punis de ne pas savoir ce que vous faites là ou **elle-même/elle m'aime** est face à l'inconnu (cf. [amphétamine](https://fr.wikipedia.org/wiki/S%C3%A9rum_de_v%C3%A9rit%C3%A9))_
