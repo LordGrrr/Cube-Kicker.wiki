@@ -7,7 +7,7 @@
 **DISCLAMER/WARNING:**
 **Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
 # Welcome to the Cube-Kicker wiki!
-Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only treat natural numbers. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
+Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal natural numbers with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
 
 ### Unity interface type preview:
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
@@ -24,14 +24,13 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ***
 
 ## Spirit / inspiration:
-
-* [`Federica Marrone & Laurent BEYSSON`](https://www.facebook.com/lbeysson) (alias 4 ever and ever and ever ...)
-* [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
-* [`Cédric Villani`](https://www.cedricvillani.org/) (alias "_Il faut sauver le soldat Ryan_")
-* [`Alan TURING`](https://en.wikipedia.org/wiki/Alan_Turing)  (alias "_Qu'est-ce tu veux à ma maman?"_)
 * [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
+* [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
+* [`Federica Marrone & Laurent BEYSSON`](https://www.facebook.com/lbeysson)
 * [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 * [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
+* [`Isaac Asimov`](https://en.wikipedia.org/wiki/Isaac_Asimov)
+* [`Alan TURING`](https://en.wikipedia.org/wiki/Alan_Turing)
 ###
 
 * [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=nws&sa=X&ved=2ahUKEwjEhcWUqcT_AhUcVKQEHXogAlYQ0pQJegQICBAB&biw=1020&bih=653&dpr=1)
