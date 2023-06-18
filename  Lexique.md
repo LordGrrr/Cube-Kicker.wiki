@@ -49,7 +49,7 @@ Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en de
   
 * Exemple: Une équipe à un prisonnier: _"Dis nous une vérité et tu es libre, sinon nous te tuons."_
 * * Le prisonnier: _"Vous allez me tuer"_
-> Ici l'indécidabilité vient du faite que la vérité, ou la réponse, porte sur un verbe. Le verbe étant l'_action_, comment décidé si une action est vrai avant qu'elle n'est eu lieu? 
+> Ici l'indécidabilité vient du faite que la condition à évité porte sur un verbe. Le verbe étant l'_action_ porté à une situation, à un contexte, on ne peut pas décidé si une action est vrai avant qu'elle n'est eu lieu. _(Principe de bon-sens)_
 ***
 
 ### Holistique (fr) [Adjectif]
