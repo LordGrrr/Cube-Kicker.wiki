@@ -58,7 +58,7 @@ Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en de
 ###
 * Une équipe à un prisonnier: _"Dis nous une vérité et tu es libre, sinon nous te tuons."_
 * * Le prisonnier: _"Vous allez me tuer"_
-> Ici l'indécidabilité vient du faite que la condition à évité porte sur un verbe. Le verbe étant l'_action_ porté à une situation, à un contexte, on ne peut pas décidé si une action est vrai, ou va avoir lieu, avant qu'elle n'est eu lieu. Et l'on peut même affirmer qu'elle n'a pas eu lieu tant qu'elle n'a pas eu lieu _(Principe de bon-sens)_.
+> Ici l'indécidabilité vient du faite que la condition à évité porte sur un verbe. Le verbe étant l'_action_ porté à une situation, à un contexte, on ne peut pas décidé si une action est vrai, ou va avoir lieu, avant qu'elle n'est eu lieu même si cette dernière est possible. L'on peut même affirmer qu'elle n'a pas eu lieu tant qu'elle n'a pas eu lieu _(Principe de bon-sens)_.
 
 ***
 ### Proprioception (fr) [PHYSIOLOGIQUE]
