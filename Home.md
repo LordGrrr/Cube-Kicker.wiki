@@ -95,7 +95,7 @@ La **Configuration** des Opérateurs fonctionnels est  **Régulé** par les Para
 * La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
 * La troisième est la physiologie (Médecine).
 * La quatrième marche est la [psyché](https://github.com/LordGrrr/Cube-Kicker/wiki/III-Syncronisity-&-TimeBinding-(Core-Engine)#la-conscience-est-une-interface-%C3%A0-lunivers-car-elle-est-issue-de-lunivers).
-> ***[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
+> **[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
 * Psyché **engendre** la pensée,
 * Qui **fait l'Amour** à la Psyché,
 * Qui **engendre** les idées,
