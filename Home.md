@@ -34,6 +34,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ###
 
 * [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=nws&sa=X&ved=2ahUKEwjEhcWUqcT_AhUcVKQEHXogAlYQ0pQJegQICBAB&biw=1020&bih=653&dpr=1)
+* [`PlayGround`](https://apps.apple.com/us/app/playground-organic-remix/id963753435) • Organic Remix
 * [www.inter-zone.org](https://www.inter-zone.org/)
 ###
 > _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
