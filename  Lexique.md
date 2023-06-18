@@ -17,12 +17,12 @@ Le terme entropie a été introduit en 1865 par [Rudolf Clausius](https://fr.wik
 
 ***
 
-### Holistique [Adjectif]
+### Holistique (fr) [Adjectif]
 Qui s'intéresse à son objet dans sa globalité.
 
 ***
 
-### Holographique [HOLISTIQUE]
+### Holographique (fr) [HOLISTIQUE]
 
 ***
 
@@ -34,7 +34,7 @@ Qui s'intéresse à son objet dans sa globalité.
 Equivalent de l'abréviation latine **_cf._**
 
 ***
-### Indécidabilité [LOGIQUE]
+### Indécidabilité (fr) [LOGIQUE]
 Caractère d'une formule, d'une théorie qui ne peut pas être démontrée en dehors d'un contexte et/ou d'une temporalité.
 * Example: Laurent BEYSSON à dit: _"Laurent BEYSSON ne ment jamais."_
 * * Vrai ou Faux?
@@ -108,17 +108,17 @@ Source historique. cf. Karl Marx [Source wikipedia](https://en.wikipedia.org/wik
 
 ***
 
-### Système-libéral [Néologisme]
+### Système-libéral (fr) [Néologisme]
 Ensemble de structures et d'informations au sein d'un ensemble où _débrouille toi toi-même et trouve la place là où elle est_ (sous-entendu un espace libre disponible).
 ***
-### Libéralisme [Néologisme]
+### Libéralisme (fr) [Néologisme]
 _"Trouve un manque et comble se manque."_ [Robots (Pixar)](https://en.wikipedia.org/wiki/Robots_(2005_film))
 ***
-### Non-aristotélicianisme [To C Later]
+### Non-aristotélicianisme (fr) [To C Later]
 Qui est tout sauf de nature Aristotélicienne
 ***
-### Schnouffé [Néologisme]
+### Schnouffé (fr) [Néologisme][Argo]
 Cervelle Fondue masculine ayant trop abusé des amphétamines combinées au MDMA et étant soumit à son environnement de sédentaire.
 ***
-### Freaks [Néologisme]
+### Freaks (fr) [Néologisme][Argo]
 Individu en ayant pris plein la tronche chimiquement, culturellement et affectivement, qui fini par trouvé son équilibre unicitaire dans sa chair.
