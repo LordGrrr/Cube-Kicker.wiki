@@ -21,10 +21,11 @@ La **Structure** est de **Nature-Redondante** et l'**Information** est de **Natu
 Les **Invariants** sont des propriétés que l'on retrouve dans l'**Organisation Naturelle**, dans l'organisation par la Nature:
   
 Les Invariant sont de **Nature-Causale** et _traversent_ les échelles.
-> * **De** l'échelle _Structure_ **au**  domaine de l'_Information_. (Conception)-(Utilisation)
-> * **De** _Pérenne_ **à** _Ephémère_. (Esthétique)
-> * **De** _Configuration_ **à** _Combinaison-Unique_. (Technique)
-> * **De** _Redondant_ **à** _Versatile_. (Core-Engine)
+> * **De** l'échelle _Structure_ **au**  domaine de l'_Information_. _(Conception)-(Utilisation)_
+> * **De** _Pérenne_ **à** _Ephémère_. _(Esthétique)_
+> * * **De** _Ephémère_ **à** _Pérenne_. _(Biais-Esthétique)_
+> * I. **De** _Configuration_ **à** _Combinaison-Unique_. _(Technique)_
+> * II. **De** _Redondant_ **à** _Versatile_. _(Core-Engine)_
 
 
 
