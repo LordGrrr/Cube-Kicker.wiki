@@ -7,7 +7,9 @@ Domaine d'étude de la résolution de problèmes par la mise en œuvre de suites
 Irréversible _cf. Division Cellulaire._
 
 ***
-
+### Chrono-Sphère (fr) [HOLISTIQUE]
+Ensemble des combinaisons vécues.
+***
 ### cf. (latin) [ABREVIATION]
 Du latin confer, signifiant « reportez-vous à », renvoie à un ouvrage, un passage, ou invite à une comparaison. Equivalent d'un hyper-lien (cf. hyper-lien).
 
@@ -23,11 +25,18 @@ Qui s'intéresse à son objet dans sa globalité.
 ***
 
 ### Holographique (fr) [HOLISTIQUE]
-
+_Du grec holos (« en entier ») et graphein (« écrire »)._
+  
+Elément récurant de la **Chrono-Sphere**.
 ***
 
 ### Holomorphique (fr) [HOLISTIQUE]
+Du grec holos (« en entier ») et morphe (« relative à la forme »)._
+Ensemble des éléments de l'**Holo-Sphère**.
 
+***
+### Holo-Sphère (fr) [HOLISTIQUE]
+Ensemble des éléments entiers
 ***
 
 ### Hyper-lien (fr) [INTERNET]
