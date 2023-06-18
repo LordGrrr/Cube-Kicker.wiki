@@ -26,12 +26,13 @@ Qui s'intéresse à son objet dans sa globalité.
 
 ### Holographique (fr) [HOLISTIQUE]
 _Du grec holos (« en entier ») et graphein (« écrire »)._
-  
+   
 Elément récurant de la **Chrono-Sphere**.
 ***
 
 ### Holomorphique (fr) [HOLISTIQUE]
 Du grec holos (« en entier ») et morphe (« relative à la forme »)._
+  
 Ensemble des éléments de l'**Holo-Sphère**.
 
 ***
