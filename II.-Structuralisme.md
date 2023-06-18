@@ -19,5 +19,5 @@ La **Structure** est de **Nature-Redondante** et l'**Information** est de **Natu
 ## La Structure
 ### Invariants
 Les **Invariants** sont des propriétés que l'on retrouve dans l'**Organisation Naturelle**, dans l'organisation par la Nature.
-> **De** l'échelle Structure **à** Information, **de** Redondant **à** Versatile.
+> **De** l'échelle _Structure_ **à** _Information_, **de** _Redondant_ **à** _Versatile_.
 
