@@ -19,7 +19,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ### Concept Game
 * De temps du Réel à temps-Réel. Par le cœur, agrégateur de saveur.
 * No tutorial, no predetermination purpose.
-* Un apprentissage par le cœur (comprendre). Autrement dit apprendre en s'amusant seul et/ou à plusieurs (active-filters sharing).
+* Un apprentissage par le cœur (comprendre par Curiosité). Autrement dit apprendre en s'amusant seul et/ou à plusieurs (active-filters sharing).
 
 ***
 **Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie.**
