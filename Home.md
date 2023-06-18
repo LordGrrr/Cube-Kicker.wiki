@@ -32,10 +32,10 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
   
 **Le Joueur Construit son Cheminement Manuellement et Apprend à Gérer son A.P.A.**
 ***
-# _Os_ A.P.A.
-_**O**perating-**s**ystem **A**utomated **P**ilot **A**ssistant_
+# A.P.A.
+_**A**utomated **P**ilot **A**ssistant_
   
-_**S**ystème-**o**pérant **A**ssistant **P**ilote **A**utomatisé_
+_**A**ssistant **P**ilote **A**utomatisé_
 
 # Topologie
 ## Vecteurs
