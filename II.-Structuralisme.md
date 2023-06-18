@@ -1,0 +1,18 @@
+Passerelle vers le projet [Escape Game](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki)
+
+ 
+Référence: [Claude Lévi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
+
+### Un plan de travail pour travailler sur le plan sans avoir de plan...
+**Croyances** (étape: à l'étude) reposant sur des **certitudes** (étape: en fonction), qui elles mêmes reposent sur des **invariants** (étape: implanté).
+
+
+* **Pédagogie:**
+> [Didactique](https://fr.wiktionary.org/wiki/didactique) de 7 à 77 ans.
+
+* [**Algorithmie:**](https://fr.wiktionary.org/wiki/p%C3%A9dagogue)
+> Domaine d'étude de la résolution de **problèmes** par la **mise en œuvre** de suites d’opérations élémentaires selon un **processus défini** aboutissant à une **solution**.
+
+## Invariants
+
+
