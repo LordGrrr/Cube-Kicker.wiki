@@ -14,6 +14,12 @@ Ensemble des combinaisons vécues.
 Du latin confer, signifiant « reportez-vous à », renvoie à un ouvrage, un passage, ou invite à une comparaison. Equivalent d'un hyper-lien (cf. hyper-lien).
 
 ***
+
+### Codex (fr) [HOLISTIQUE]
+Chrono-Sphère **inter** Holo-Sphère.
+
+***
+
 ### Entropie (fr) [CONCEPT]
 Le terme entropie a été introduit en 1865 par [Rudolf Clausius](https://fr.wikipedia.org/wiki/Rudolf_Clausius) à partir d'un mot grec signifiant « transformation ». Il caractérise le niveau de désorganisation, ou d'imprédictibilité du contenu en information d'un système. [Source wikipédia](https://fr.wikipedia.org/wiki/Entropie)
 
@@ -37,7 +43,7 @@ Ensemble des éléments de l'**Holo-Sphère**.
 
 ***
 ### Holo-Sphère (fr) [HOLISTIQUE]
-Ensemble des éléments entiers.
+Ensemble des éléments entiers unique.
 ***
 
 ### Hyper-lien (fr) [INTERNET]
