@@ -18,5 +18,6 @@ Référence: [Claude Lévi-Strauss](https://en.wikipedia.org/wiki/Claude_L%C3%A9
 La **Structure** est de **Nature-Redondante** et l'**Information** est de **Nature-Versatile**.
 ## La Structure
 ### Invariants
-Les **Invariants** sont des propriétés que l'on retrouve dans l'**Organisation Naturelle**, dans l'organisation de la Nature. De l'échelle Structure à Information, de Redondant à Versatile.
+Les **Invariants** sont des propriétés que l'on retrouve dans l'**Organisation Naturelle**, dans l'organisation par la Nature.
+> **De** l'échelle Structure **à** Information, **de** Redondant **à** Versatile.
 
