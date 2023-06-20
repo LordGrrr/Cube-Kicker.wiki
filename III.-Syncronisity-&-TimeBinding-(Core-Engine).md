@@ -6,50 +6,72 @@ Psyché s'occupe de la mise en relation.
 # Streams et Buffers
 ## Streams
 Les **Streams** sont les **Vecteurs** d'**Entrée** et de **Sortie**. Ils s'écrivent dans les **Buffers**.
-### Opérateurs
-Les Opérateurs de Stream sont l' **Addition** et la **Soustraction**.
+### Opérateurs Aritmétiques
+Les Opérateurs de Stream sont l' **Addition [+]** et la **Soustraction [-]**.
 
 ## Buffers
-Les **Buffers** servent de **Rémanence** ou de _"réservoir"_ aux **Streams**.
+Les **Buffers** servent de **Rémanence** ou de _réservoir_ aux **Streams**.
   
-Il peuvent aussi servir de **Configuration**.
-### Opérateurs
-Les Opérateurs de Buffer sont l' **union**, **inter** et **Sans**.
+Il peuvent aussi servir de d'**Espace Vectoriel**.
+### Opérateurs Booléennes
+Les Opérateurs de Buffer sont **union**, **inter** et **Sans**.
 
 ## Commutatif et non-Commutatif
 ### Commutatif
 Un opérateur **Commutatif** offre le même résultat Dans un sens que dans l'autre.
-> * _Pour les Streams:_ A + B = B + A
-> * _Pour les Buffers:_ A union B = B union A
+> A + B = B + A
 ### non-Commutatif
-Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'ordre.
+Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'ordination des ensembles.
 > A - B != B - A
-> A Sans B = B Sans A
 
+# Configurations Polarisées
+## I. Par le Magnétisme. Les Aimants.
+_commutatif_
+### Regroupement par Différence
+* (+) attire (-)
+* (-) attire (+)
+* (+) repousse (+)
+* (-) repousse (-)
+
+## II. Par similitude
+_commutatif_
+### Regroupement par Similitude
+* (+) attire (+) 
+* (-) attire (-)
+* (+) repousse (-)
+* (-) repousse (+)
+
+## III. Le Flux, 4 Streams
+_non-Commutatif_
+### L'effet _Run-Away_. Le Cheminement
+**A**
+* (+) attire (+)
+* (+) attire (-)
+* (-) repousse (+)
+* (-) repousse (-)
+  
+**B**
+* (-) attire (-)
+* (+) attire (-)
+* (-) repousse (+)
+* (+) repousse (+)
+  
+**C**
+* (+) attire (+)
+* (-) attire (+)
+* (+) repousse (-)
+* (-) repousse (-)
+  
+**D**
+* (-) attire (-)
+* (-) attire (+)
+* (+) repousse (-)
+* (+) repousse (+)
+***
 ## Opérateurs Arithmétique:
 ### Plus [+] et Moins [-]
 ## Opérateurs de Flux
 
-##
-### Union
-**Union** est un opérateur _Commutatif_.
-  
-**C** = A **union** B **[A+B]**
-##
-### Inter
-**Inter** est un opérateur _Commutatif_.
-
-**C** = A **Inter** B **[(A-B)+(B-A)]**
-##
-### Sans
-**Sans** est un opérateur _non-Commutatif_.
-  
-C = A **Sans** B **[A-B]**
-  
-D = B **Sans** A **[B-A]**
-##
-
-Mise en relation **holistique**.
 
 1. **22 seed** _carrier wave_ [(John Conway Look 'n' Say)](https://en.wikipedia.org/wiki/Look-and-say_sequence)
 2. **OneShot**
@@ -104,9 +126,9 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 ***
 
 ### Géométrie Relationnelle et Spatiale
-* **Zéro:** 0 - Point Nodal, Responsable de Soi
-* **Un:** +1 - Premier cercle, confiance implicite.
-* **Deux:** +2 - Second cercle, le Groupe.
+* **Zéro:** 0 - Point Nodal.
+* **Un:** +1 - Premier cercle, Triangle.
+* **Deux:** +2 - Second cercle, Carré
 * **Trois:** +3 - Troisième cercle, l'Espace.
 > [**Modèle des épicycles**](https://www.google.com/search?q=spirograph&tbm=isch&ved=2ahUKEwjh6rCy-8r_AhUMmicCHSOWBeEQ2-cCegQIABAA&oq=spirograph&gs_lcp=CgNpbWcQAzIHCAAQigUQQzIFCAAQgAQyBwgAEIoFEEMyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOgQIIxAnUKELWNwVYLMcaAFwAHgAgAE_iAFzkgEBMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=Zf-NZKGkJYy0nsEPo6yWiA4&bih=967&biw=1242&hl=fr).
 
@@ -116,10 +138,7 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * **Deux:** 2D - Plan.
 * **Trois**: 3D - Volume.
 ***
-## Configurations polarisées (Topologie)
- _**Je t'aime moi non-plus.**_
-### Paramètres 
-* **Polarité:**
+## Syntaxe
 * Attire [+]
 * Repousse [-]
 * **Fonctions:**
@@ -128,51 +147,3 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * **_Vecteurs:_**
 * _Vers Dehors (+1)_
 * _Vers Dedans (-1)_
-
-### I. Par le Magnétisme. Les Aimants.
-  
-**Regroupement par Différence**
-  
-_commutatif_
-
-* (+) attire (-)
-* (-) attire (+)
-* (+) repousse (+)
-* (-) repousse (-)
-
-### II. Par similitude. Qui se ressemble s'assemble.
-**Regroupement par Similitude**
-  
-_commutatif_
-
-* (+) attire (+) 
-* (-) attire (-)
-* (+) repousse (-)
-* (-) repousse (+)
-
-### III. Le Flux, la Folie
-**L'effet _Run-Away_. Le Cheminement**
-
-_non-commutatif_
-
-### A
-* (+) attire (+)
-* (+) attire (-)
-* (-) repousse (+)
-* (-) repousse (-)
-### B
-* (-) attire (-)
-* (+) attire (-)
-* (-) repousse (+)
-* (+) repousse (+)
-### C
-* (+) attire (+)
-* (-) attire (+)
-* (+) repousse (-)
-* (-) repousse (-)
-### D
-* (-) attire (-)
-* (-) attire (+)
-* (+) repousse (-)
-* (+) repousse (+)
-***
