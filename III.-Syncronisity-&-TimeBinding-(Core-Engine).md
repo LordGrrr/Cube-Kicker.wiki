@@ -18,16 +18,7 @@ Contexte:
 * `MAGIC`: Un **filtre-actif** à été généré mais on ne sait pas pourquoi.
 ***
 * `non-thing`: Everything except `thing`. (Mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski))
-***
-**CANVAS:**
-* A: `carrier_wave_index`
-* B: `firstShot`
-* C: `mainShot`
-* D: `secondShot`
-* E: `active-filter`
-* If (E is null) _meaning without active-filter_
-* * a command is thrown and E become the canvas it self. The Limit occurs when stack overflow is reached.
-***
+
 ***
 # Easing functions
 [![The-set-of-Penners-easing-functions](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/17ee7ef0-d196-476e-8ef0-e41c26886677)](https://easings.net/)
@@ -65,7 +56,19 @@ _**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
 Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
 
 Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement. 
+***
+### Géométrie Relationnelle et Spatiale
+* **Zéro:** 0 - Point Nodal, Responsable de Soi
+* **Un:** +1 - Premier cercle, confiance implicite.
+* **Deux:** +2 - Second cercle, le Groupe.
+* **Trois:** +3 - Troisième cercle, l'Espace.
+> [**Modèle des épicycles**](https://www.google.com/search?q=spirograph&tbm=isch&ved=2ahUKEwjh6rCy-8r_AhUMmicCHSOWBeEQ2-cCegQIABAA&oq=spirograph&gs_lcp=CgNpbWcQAzIHCAAQigUQQzIFCAAQgAQyBwgAEIoFEEMyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOgQIIxAnUKELWNwVYLMcaAFwAHgAgAE_iAFzkgEBMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=Zf-NZKGkJYy0nsEPo6yWiA4&bih=967&biw=1242&hl=fr).
 
+### Géométrie Dimensionnelle Spatio-Temporelle
+* **Zéro:** Origin - Référenciel -, Time-Stamp.
+* **Un:** 1D - Axe (Invariant), segment (Vecteur), **fil temporel**.
+* **Deux:** 2D - Plan.
+* **Trois**: 3D - Volume.
 ***
 ## Configurations polarisées (Topologie)
  _**Je t'aime moi non-plus.**_
