@@ -2,7 +2,7 @@
 Psyché s'occupe au minimum de la mise en relation. Forme et Tempo appartiennent à la Nature.
 > Sans hasard, pas de vie.
   
-Dans le cadre de la **Densité Technologique**, l'humanité à une possibilité de suivre _Inertiellement_ son évolution. C.a.d de préméditer la Forme qu'elle souhaite lui donner. Le Tempo restant un mystère...
+
 ### Fonction de syncronisation
 Mise en relation **holistique**.
 
