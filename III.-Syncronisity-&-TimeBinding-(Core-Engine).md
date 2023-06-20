@@ -13,7 +13,7 @@ Les Opérateurs de Stream sont l' **Addition [+]** et la **Soustraction [-]**.
 Les **Buffers** servent de **Rémanence** ou de _réservoir_ aux **Streams**.
   
 Il peuvent aussi servir de d'**Espace Vectoriel**.
-### Opérateurs Booléennes
+### Opérateurs Booléens
 Les Opérateurs de Buffer sont **union**, **inter** et **Sans**.
 
 ## Commutatif et non-Commutatif
