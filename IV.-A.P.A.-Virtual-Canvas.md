@@ -69,17 +69,15 @@ To do:
 * **Un:** Départ
 * **Deux:** Reconnaitre
 * **Trois:** Suivre
+***
+**CANVAS:**
+* A: `carrier_wave_index`
+* B: `firstShot`
+* C: `mainShot`
+* D: `secondShot`
+* E: `active-filter`
+* If (E is null) _meaning without active-filter_
+* * a command is thrown and E become the canvas it self. The Limit occurs when stack overflow is reached.
+***
 
-### Géométrie Relationnelle et Spatiale
-* **Zéro:** 0 - Point Nodal, Responsable de Soi
-* **Un:** +1 - Premier cercle, confiance implicite.
-* **Deux:** +2 - Second cercle, le Groupe.
-* **Trois:** +3 - Troisième cercle, l'Espace.
-> [**Modèle des épicycles**](https://www.google.com/search?q=spirograph&tbm=isch&ved=2ahUKEwjh6rCy-8r_AhUMmicCHSOWBeEQ2-cCegQIABAA&oq=spirograph&gs_lcp=CgNpbWcQAzIHCAAQigUQQzIFCAAQgAQyBwgAEIoFEEMyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOgQIIxAnUKELWNwVYLMcaAFwAHgAgAE_iAFzkgEBMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=Zf-NZKGkJYy0nsEPo6yWiA4&bih=967&biw=1242&hl=fr).
-
-### Géométrie Dimensionnelle Spatio-Temporelle
-* **Zéro:** Origin - Référenciel -, Time-Stamp.
-* **Un:** 1D - Axe (Invariant), segment (Vecteur), **fil temporel**.
-* **Deux:** 2D - Plan.
-* **Trois**: 3D - Volume.
 
