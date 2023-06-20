@@ -67,3 +67,63 @@ Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure 
 Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement. 
 
 ***
+## Configurations polarisées (Topologie)
+ _**Je t'aime moi non-plus.**_
+### Paramètres 
+* **Polarité:**
+* Attire [+]
+* Repousse [-]
+* **Fonctions:**
+* Défend (+)
+* Attaque(-)
+* **_Vecteurs:_**
+* _Vers Dehors (+1)_
+* _Vers Dedans (-1)_
+
+### I. Par le Magnétisme. Les Aimants.
+  
+**Regroupement par Différence**
+  
+_commutatif_
+
+* (+) attire (-)
+* (-) attire (+)
+* (+) repousse (+)
+* (-) repousse (-)
+
+### II. Par similitude. Qui se ressemble s'assemble.
+**Regroupement par Similitude**
+  
+_commutatif_
+
+* (+) attire (+) 
+* (-) attire (-)
+* (+) repousse (-)
+* (-) repousse (+)
+
+### III. Le Flux, la Folie
+**L'effet _Run-Away_. Le Cheminement**
+
+_non-commutatif_
+
+### A
+* (+) attire (+)
+* (+) attire (-)
+* (-) repousse (+)
+* (-) repousse (-)
+### B
+* (-) attire (-)
+* (+) attire (-)
+* (-) repousse (+)
+* (+) repousse (+)
+### C
+* (+) attire (+)
+* (-) attire (+)
+* (+) repousse (-)
+* (-) repousse (-)
+### D
+* (-) attire (-)
+* (-) attire (+)
+* (+) repousse (-)
+* (+) repousse (+)
+***
