@@ -1,9 +1,54 @@
-## La conscience est une interface à l'Univers car elle est issue de l'Univers.
-Psyché s'occupe au minimum de la mise en relation. Forme et Tempo appartiennent à la Nature.
+_**"La conscience est une interface à l'Univers car elle est issue de l'Univers."**_
+  
+Psyché s'occupe de la mise en relation.
 > Sans hasard, pas de vie.
   
+# Streams et Buffers
+## Streams
+Les **Streams** sont les **Vecteurs** d'**Entrée** et de **Sortie**. Ils s'écrivent dans les **Buffers**.
+### Opérateurs
+Les Opérateurs de Stream sont l' **Addition** et la **Soustraction**.
 
-### Fonction de syncronisation
+## Buffers
+Les **Buffers** servent de **Rémanence** ou de _"réservoir"_ aux **Streams**.
+  
+Il peuvent aussi servir de **Configuration**.
+### Opérateurs
+Les Opérateurs de Buffer sont l' **union**, **inter** et **Sans**.
+
+## Commutatif et non-Commutatif
+### Commutatif
+Un opérateur **Commutatif** offre le même résultat Dans un sens que dans l'autre.
+> * _Pour les Streams:_ A + B = B + A
+> * _Pour les Buffers:_ A union B = B union A
+### non-Commutatif
+Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'ordre.
+> A - B != B - A
+> A Sans B = B Sans A
+
+## Opérateurs Arithmétique:
+### Plus [+] et Moins [-]
+## Opérateurs de Flux
+
+##
+### Union
+**Union** est un opérateur _Commutatif_.
+  
+**C** = A **union** B **[A+B]**
+##
+### Inter
+**Inter** est un opérateur _Commutatif_.
+
+**C** = A **Inter** B **[(A-B)+(B-A)]**
+##
+### Sans
+**Sans** est un opérateur _non-Commutatif_.
+  
+C = A **Sans** B **[A-B]**
+  
+D = B **Sans** A **[B-A]**
+##
+
 Mise en relation **holistique**.
 
 1. **22 seed** _carrier wave_ [(John Conway Look 'n' Say)](https://en.wikipedia.org/wiki/Look-and-say_sequence)
@@ -57,6 +102,7 @@ Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure 
 
 Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement. 
 ***
+
 ### Géométrie Relationnelle et Spatiale
 * **Zéro:** 0 - Point Nodal, Responsable de Soi
 * **Un:** +1 - Premier cercle, confiance implicite.
