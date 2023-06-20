@@ -47,11 +47,12 @@ Dissociative Mode: 4 possible combinations (relative to [ABCD]) for all levels:
 * ` 2! + 2!  => 4 things`
 * `(2  + 2)! => 24 things`
 
-To do: 
-### [42 - 24]
-* 2 + 2 = 4 `manuel`
+## [13] Séquentiel
+* 1 + 3 = 4
+## [42 - 24] Parallèle, Stream
 * 2 * 2 = 4 `semi-automatique`
-* 2²    = 4 `automatique`
+* 2 + 2 = 4 `manuel`
+* 2² = 4 `automatique`
 
 * A:[What_ever] B:[*] C:[(-1)] D:[=] E:[mon_cul]. Sous entendu C = A:[(] B:[-] C:[] D:[)] | Oops, pas de résultante [E]! C contient donc un sous-canvas.
 
