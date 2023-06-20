@@ -34,7 +34,7 @@ a = amplitude and q = frequency
 * y1 = 2^n/(-xn)!
 * y2 = 1/(xn)!
 * y3 = 1/(-xn)!
-* **_Signal: f(x) = sin(x.q)*a_**
+* **_Stream: f(x) = sin(x.q)*a_**
 * r1 = y0 + y1 + f(x)
 * r2 = y2 + y3 + f(x)
 * * Resultant is  r = r1 - r2
