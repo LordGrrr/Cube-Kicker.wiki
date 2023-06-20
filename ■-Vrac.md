@@ -31,12 +31,12 @@ _Blockchain_
 * Réponse: Je n'en sais rien mais cela doit être parce que je suis au [r.s.a.](https://fr.wikipedia.org/wiki/Revenu_de_solidarit%C3%A9_active) et pas lui.
 
 Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référenciel est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
-
+##
 ### Contexte: Au sujet de l'anti-gravité
 * Question: "_Qu'est-ce la gravité_?"
 * Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
 * Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
-***
+##
 ### No Big Bang
 Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il pas le même effet optique que si elles s'éloignaient les une de autres?
 ***
@@ -234,3 +234,44 @@ Soit **[A, B, C, D]**
 * * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
 * * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
 * * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
+
+***
+# Décagone de Trigramme Relationnel
+### 1.Le triangle Familiale 
+_Laurent BEYSSON (1971)_, **Virginie BEYSSON (1978)** et _Thiphanie BEYSSON (1981)_
+> (100%)
+
+### 2.Le Triangle Sexo-Sensuel Professionnel 
+_Adèle (nom d'artiste)_, **Laurent** et _Corinna (nom de naissance)_
+> (50% + 50%) = 100%
+
+### 3.Le Triangle Dream-Team without dream :(
+_Federica (IT)_, **Laurent (FR)** et _Paula (AR)_
+> (33% + (**33.33333...%** + 33%)) = 99.33333...%
+
+### 4.Le triangle Administratif
+_Emmanuel Macron (Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_
+> (16% + **33%** + 16%) = 65%
+
+### 5.Le Triangle Court de récré
+_Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Active)** et _Bernard Arnault (Chef d'entreprise)_
+> ((16% + 33%) + **1%** + (16% + 33%)) = 99%
+
+### 6.Le Triangle maudit de Garçon 
+_**Boris-Alexandre Kolinka, Renaud HERICORD et son pote Greg**_
+> (100%( 
+
+### 7.Le Triangle maudit de Fille
+_Virginie Krief_, **Corentine Buron** et _Maud Siri_
+> (25% + **50%** + 25%) = 100%
+
+### 8.  Free slot 
+> (90% + (9% + 1%)) = 100%
+
+### 9. Le Triangle maudit du passé toujours présent alias _le Bouchon_
+_Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et _Maurice Godelier_
+> (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
+
+### 10. Always Free 
+> ((3% * 3%) + 1%) = 10%
+***
