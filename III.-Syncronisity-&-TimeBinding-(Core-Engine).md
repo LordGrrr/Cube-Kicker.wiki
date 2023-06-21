@@ -12,7 +12,7 @@ Les **Flux** sont les signaux d'**Entrée** ou de **Sortie**.
 Les Opérateurs de Flux sont l' **Addition**, la **Soustraction** et le **Différenciel**.
 
 ## Tampons
-Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Fields**.
+Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Blocks Field**.
 ### Opérateurs Booléens
 Les Opérateurs de Buffer sont **union**, **inter** et **sans**.
 * A **union** B = (A + B)
@@ -26,6 +26,17 @@ Un opérateur **Commutatif** offre le même résultat Dans un sens que dans l'au
 ### non-Commutatif
 Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'ordination des ensembles.
 > A - B != B - A
+
+## Particule 22
+* Vient avec une **Polarité (+)** ou **(-)**.
+* Et une **Fonction Attirer [-]** ou **Repousser [+]**, défini par une **Configuration Polarisée**.
+> **P[id] = {Polarité, Fonction}**
+
+# L'Espace des Champs
+## Les Signaux
+
+### Transversale
+
 ***
 (EN)
 ***
