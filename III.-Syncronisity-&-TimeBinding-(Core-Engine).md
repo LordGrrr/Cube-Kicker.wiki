@@ -13,41 +13,81 @@ Les Opérateurs de Flux sont l' **Addition**, la **Soustraction** et le **Diffé
 
 ## Tampons
 Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Blocks Field**.
+  
+Soit **A** et **B**, deux ensembles de **Blocks Field**.
+### Commutatif et non-Commutatif
+* Commutatif: **A + B = B + A**
+* non-Commutatif: **A - B != B - A**
+
 ### Opérateurs Booléens
 Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
-* A **union** B = (A + B)
+* A **union** B = (A + B) = (B + A)
 * A **inter** B = (A - B) + (B - A)
 * A **sans** B = (A - B)
 * B **sans** A = (B - A)
-## Commutatif et non-Commutatif
-### Commutatif
-Un opérateur **Commutatif** offre le même résultat Dans un sens que dans l'autre.
-> A + B = B + A
-### non-Commutatif
-Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'ordination des ensembles.
-> A - B != B - A
 
-# Sémantique
 ## Les Liens, Links
-### Profondeur de Process, Les Configurations
-**ex:[4 3 1]**
-* [**n** y z] n est le nombre d'élément.
-* [x **n** z] n est le type de Configuration Polarisée:
-* * 1: Magnétisme, 2:Similitude, 3: 4 choix modes possibles.
-* [x y **n**] n est le mode choisie pour y = 3
-* Le premier caractère représente le nombre d'élément.
-* Le deuxième caractère indique la Configuration Polarisée
-* Le troisième caractère indique le mode de la Configuration
+### Les Types
+Les Types sont des Configuration Polarisées.
+  
+**6 combinaisons possibles.**
+
+
+<html>
+  <table>
+    <tr>
+      <td>Magnétisme</td>
+      <td>Similitude</td>
+      <td>Run-Away mode a</td>
+      <td>Run-Away mode b</td>
+      <td>Run-Away mode c</td>
+      <td>Run-Away mode d</td>
+    </tr>
+    <tr>
+      <td>+ Attire -</td>
+      <td>+ Attire +</td>
+      <td>+ Attire +</td>
+      <td>- Attire -</td>
+      <td>- Attire +</td>
+      <td>- Attire -</td>
+    </tr>
+<tr>
+      <td>- Attire +</td>
+      <td>- Attire -</td>
+      <td>+ Attire -</td>
+      <td>+ Attire -</td>
+      <td>- Attire +</td>
+      <td>- Attire +</td>
+    </tr>
+<tr>
+      <td>+ Repousse +</td>
+      <td>+ Repousse  -</td>
+      <td>- Repousse  +</td>
+      <td>- Repousse  +</td>
+      <td>+ Repousse  -</td>
+      <td>+ Repousse  -</td>
+    </tr>
+<tr>
+      <td>- Repousse  -</td>
+      <td>- Repousse  +</td>
+      <td>- Repousse  -</td>
+      <td>+ Repousse  +</td>
+      <td>- Repousse  -</td>
+      <td>+ Repousse  +</td>
+    </tr>
+  </table>
+</html>
+
+## Profondeur de Process, Les Configurations
 # L'Espace des Champs
 ## Les Signaux
 * Les **Signaux** d'Éntrées sont les **Input**
-* Les *Signaux** de Sortie sont les **Fonctions**.
+* Les **Signaux** de Sortie sont les **Configuration polarité**.
 ### Transversale
-Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule 22**.
-## La Particule 42
-> **Look and Say** : 2 digits (2) - 1st digit is 4 (14), 2nd digit is 2 (22) - 
+Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
+## La Particule
 * Vient avec une **Polarité (+)** ou **(-)**.
-* Et une **Fonction Attirer [-]** ou **Repousser [+]**, défini par une **Configuration Polarisée**.
+* Et une **Configuration Polarisée**.
 > **Particle[uid] = {(Polarité), [Configuration Polarisée]}**
 ## Blocks Field, les Champs de Blocs
 ***
@@ -96,50 +136,7 @@ Switches A to I.
 (Fr)
 ***
 
-# Configurations Polarisées
-## I. Par le Magnétisme. Les Aimants.
-_commutatif_
-### Regroupement par Différence
-* (+) attire (-)
-* (-) attire (+)
-* (+) repousse (+)
-* (-) repousse (-)
 
-## II. Par similitude
-_commutatif_
-### Regroupement par Similitude
-* (+) attire (+) 
-* (-) attire (-)
-* (+) repousse (-)
-* (-) repousse (+)
-
-## III. L'effet Run-Away
-_non-Commutatif_
-### Le Cheminement
-**A**
-* (+) attire (+)
-* (+) attire (-)
-* (-) repousse (+)
-* (-) repousse (-)
-  
-**B**
-* (-) attire (-)
-* (+) attire (-)
-* (-) repousse (+)
-* (+) repousse (+)
-  
-**C**
-* (+) attire (+)
-* (-) attire (+)
-* (+) repousse (-)
-* (-) repousse (-)
-  
-**D**
-* (-) attire (-)
-* (-) attire (+)
-* (+) repousse (-)
-* (+) repousse (+)
-***
 
 ***
 # Easing functions
@@ -169,7 +166,7 @@ a = amplitude and q = frequency
 * * Resultant is  r = r1 - r2
 ###
 
-[![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/ty1gevjnpn)
+[![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/xds75orkdp)
 
 ***
 ## **Contexte topologique séquentiel:**
