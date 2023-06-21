@@ -26,50 +26,66 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * A **sans** B = (A - B)
 * B **sans** A = (B - A)
 
-## Les Liens, Links
-### Les Types
-Les Types sont des Configuration Polarisées.
+# Les Configuration Polarisées
+## Catégories
+* **Classique**: _Magnétisme ou Similitude_
   
-**6 combinaisons possibles.**
-
-
+**OU**
+* **Run-away**: _mode a, b, c, d_
+### Classique
 <html>
   <table>
     <tr>
       <td>Magnétisme</td>
       <td>Similitude</td>
-      <td>Run-Away mode a</td>
-      <td>Run-Away mode b</td>
-      <td>Run-Away mode c</td>
-      <td>Run-Away mode d</td>
     </tr>
     <tr>
       <td>+ Attire -</td>
       <td>+ Attire +</td>
+    </tr>
+    <tr>
+      <td>- Attire +</td>
+      <td>- Attire -</td>
+    </tr>
+    <tr>
+      <td>+ Repousse +</td>
+      <td>+ Repousse  -</td>
+    </tr>
+    <tr>
+      <td>- Repousse  -</td>
+      <td>- Repousse  +</td>
+    </tr>
+  </table>
+</html>
+
+### Run-away
+<html>
+  <table>
+    <tr>
+      <td>Run-away mode a</td>
+      <td>Run-away mode b</td>
+      <td>Run-away mode c</td>
+      <td>Run-away mode d</td>
+    </tr>
+    <tr>
       <td>+ Attire +</td>
       <td>- Attire -</td>
       <td>- Attire +</td>
       <td>- Attire -</td>
     </tr>
 <tr>
-      <td>- Attire +</td>
-      <td>- Attire -</td>
       <td>+ Attire -</td>
       <td>+ Attire -</td>
       <td>- Attire +</td>
       <td>- Attire +</td>
     </tr>
 <tr>
-      <td>+ Repousse +</td>
-      <td>+ Repousse  -</td>
       <td>- Repousse  +</td>
       <td>- Repousse  +</td>
       <td>+ Repousse  -</td>
       <td>+ Repousse  -</td>
     </tr>
 <tr>
-      <td>- Repousse  -</td>
-      <td>- Repousse  +</td>
       <td>- Repousse  -</td>
       <td>+ Repousse  +</td>
       <td>- Repousse  -</td>
@@ -78,7 +94,6 @@ Les Types sont des Configuration Polarisées.
   </table>
 </html>
 
-## Profondeur de Process, Les Configurations
 # L'Espace des Champs
 ## Les Signaux
 * Les **Signaux** d'Éntrées sont les **Input**
@@ -89,38 +104,13 @@ Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **
 * Vient avec une **Polarité (+)** ou **(-)**.
 * Et une **Configuration Polarisée**.
 > **Particle[uid] = {(Polarité), [Configuration Polarisée]}**
+
 ## Blocks Field, les Champs de Blocs
+### Profondeur de Process
+Les Blocks Field contiennent des Fields qui contiennent des Particules, issues des Flux.
 ***
 (EN)
 ***
-# Wire
-Streamed Data
-# Layers
-Each wire comes with 2 Layers
-* Layer #1
-* Layer #2
-
-# Switches
-The Switches determine the active layer #1 or #2
-## Configurations
-### Matrice 1x2
-Switches A and B.
-* **A:** [ Layer #1 or #2 ] - **B:** [ Layer #1 or #2 ]
-
-### Matrice 2x2
-Switches A to D.
-* **A:** [ Layer #1 or #2 ] - **B:** [ Layer #1 or #2 ]
-* **C:** [ Layer #1 or #2 ] - **D:** [ Layer #1 or #2 ]
- 
-### Matrice 1x3
-Switches A to C.
-* **A:** [ Layer #1 or #2 ] - **B:** [ Layer #1 or #2 ] - **C:** [ Layer #1 or #2 ]
-### Matrice 3x3
-Switches A to I.
-* **A:** [ Layer #1 or #2 ] - **B:** [ Layer #1 or #2 ] - **C:** [ Layer #1 or #2 ]
-* **D:** [ Layer #1 or #2 ] - **E:** [ Layer #1 or #2 ] - **F:** [ Layer #1 or #2 ]
-* **G:** [ Layer #1 or #2 ] - **H:** [ Layer #1 or #2 ] - **I:** [ Layer #1 or #2 ]
-
 # Domaine
 ## Fields
 ### Processing Cells
