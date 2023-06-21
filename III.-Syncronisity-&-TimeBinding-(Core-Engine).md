@@ -58,9 +58,14 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
       <td>- Repousse  -</td>
       <td>- Repousse  +</td>
     </tr>
- <tr>
+    <tr>
       <td>Génére +- et -+</td>
       <td>Génére ++ et --</td>
+    </tr>
+<tr>
+      <td>Dissocie ++ et --</td>
+      <td>Dissocie +- et -+</td>
+    </tr>
   </table>
 </html>
 
