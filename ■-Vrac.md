@@ -275,3 +275,47 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 ### 10. Always Free 
 > ((3% * 3%) + 1%) = 10%
 ***
+# Configurations Polarisées
+## I. Par le Magnétisme. Les Aimants.
+_commutatif_
+### Regroupement par Différence
+* (+) attire (-)
+* (-) attire (+)
+* (+) repousse (+)
+* (-) repousse (-)
+
+## II. Par similitude
+_commutatif_
+### Regroupement par Similitude
+* (+) attire (+) 
+* (-) attire (-)
+* (+) repousse (-)
+* (-) repousse (+)
+
+## III. L'effet Run-Away
+_non-Commutatif_
+### Le Cheminement
+**A**
+* (+) attire (+)
+* (+) attire (-)
+* (-) repousse (+)
+* (-) repousse (-)
+  
+**B**
+* (-) attire (-)
+* (+) attire (-)
+* (-) repousse (+)
+* (+) repousse (+)
+  
+**C**
+* (+) attire (+)
+* (-) attire (+)
+* (+) repousse (-)
+* (-) repousse (-)
+  
+**D**
+* (-) attire (-)
+* (-) attire (+)
+* (+) repousse (-)
+* (+) repousse (+)
+***
