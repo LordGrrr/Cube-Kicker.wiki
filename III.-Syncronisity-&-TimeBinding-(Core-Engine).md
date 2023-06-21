@@ -89,7 +89,7 @@ _commutatif_
 * (+) repousse (-)
 * (-) repousse (+)
 
-## III. Le Flux, 4 Streams
+## III. Les 4 Flux
 _non-Commutatif_
 ### L'effet _Run-Away_. Le Cheminement
 **A**
