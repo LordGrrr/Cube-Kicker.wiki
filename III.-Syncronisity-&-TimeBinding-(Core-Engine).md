@@ -117,8 +117,8 @@ Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues de
 (EN)
 ***
 # Domaine
-## Fields
-### Processing Cells
+## Field
+### Processing Cell
 **[+] Field** Processing Cell, 1D, 2D or 3D 
 * **Fields** take Vectors in **Input** and distribute on neighbors as **Output**.
 * Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
