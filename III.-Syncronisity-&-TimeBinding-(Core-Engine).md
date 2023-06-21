@@ -2,21 +2,6 @@ _**"La conscience est une interface pour l'Univers car elle est issue de l'Unive
   
 Psyché s'occupe de la mise en relation.
 > Without randomness, there is no life.
-
-# Switches
-## Matrice 2x2
-
-# Domaine
-## Fields
-### Processing Cells
-**[+] Field** Processing Cell, 1D, 2D or 3D 
-* **Fields** take Vectors in **Input** and distribute on neighbors as **Output**.
-* Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
-> **Semantic:** **Fields** are the **Context** when dealing with the Vectors.
-## Vectors
-**(+) Vector** is a **Momentum** in a **Field**
-* Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
-
 # Streams et Buffers
 ## Streams
 Les **Streams** sont les **Vecteurs** d'**Entrée** et de **Sortie**.
@@ -38,6 +23,45 @@ Un opérateur **Commutatif** offre le même résultat Dans un sens que dans l'au
 ### non-Commutatif
 Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'ordination des ensembles.
 > A - B != B - A
+
+# Layers
+Each wire comes with 2 Layers
+* Layer #1
+* Layer #2
+
+# Switches
+The Switches determine the active layer #1 or #2
+## Configurations
+### Matrice 1x2
+Switches A and B.
+* **A:** [ Layer #1 or #2 ] - **B:** [ Layer #1 or #2 ]
+
+### Matrice 2x2
+Switches A to D.
+* **A:** [ Layer #1 or #2 ] - **B:** [ Layer #1 or #2 ]
+* **C:** [ Layer #1 or #2 ] - **D:** [ Layer #1 or #2 ]
+ 
+### Matrice 1x3
+Switches A to C.
+* **A:** [ Layer #1 or #2 ] - **B:** [ Layer #1 or #2 ] - **C:** [ Layer #1 or #2 ]
+### Matrice 3x3
+Switches A to I.
+* **A:** [ Layer #1 or #2 ] - **B:** [ Layer #1 or #2 ] - **C:** [ Layer #1 or #2 ]
+* **D:** [ Layer #1 or #2 ] - **E:** [ Layer #1 or #2 ] - **F:** [ Layer #1 or #2 ]
+* **G:** [ Layer #1 or #2 ] - **H:** [ Layer #1 or #2 ] - **I:** [ Layer #1 or #2 ]
+
+# Domaine
+## Fields
+### Processing Cells
+**[+] Field** Processing Cell, 1D, 2D or 3D 
+* **Fields** take Vectors in **Input** and distribute on neighbors as **Output**.
+* Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
+> **Semantic:** **Fields** are the **Context** when dealing with the Vectors.
+## Vectors
+**(+) Vector** is a **Momentum** in a **Field**
+* Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
+
+
 
 # Configurations Polarisées
 ## I. Par le Magnétisme. Les Aimants.
