@@ -2,6 +2,7 @@ _**"La conscience est une interface pour l'Univers car elle est issue de l'Unive
   
 Psyché s'occupe de la mise en relation.
 > Without randomness, there is no life.
+***
 
 # Flux et Tampons
 ## Flux
@@ -25,14 +26,16 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * A **inter** B = (A - B) + (B - A)
 * A **sans** B = (A - B)
 * B **sans** A = (B - A)
-
+***
 # Les Configuration Polarisées
-## Catégories
+## Types d'Interactions
 * **Classique**: _Magnétisme ou Similitude_
-  
+   
 **OU**
-* **Run-away**: _mode a, b, c, d_
+  
+ * **Run-away**: _mode a, b, c, d_
 ### Classique
+**2 Configurations**
 <html>
   <table>
     <tr>
@@ -59,6 +62,7 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 </html>
 
 ### Run-away
+**4 Configurations**
 <html>
   <table>
     <tr>
@@ -94,6 +98,7 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
   </table>
 </html>
 
+***
 # L'Espace des Champs
 ## Les Signaux
 * Les **Signaux** d'Éntrées sont les **Input**
@@ -105,9 +110,9 @@ Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **
 * Et une **Configuration Polarisée**.
 > **Particle[uid] = {(Polarité), [Configuration Polarisée]}**
 
-## Blocks Field, les Champs de Blocs
+## Les Champs de Blocs, Blocks-Field
 ### Profondeur de Process
-Les Blocks Field contiennent des Fields qui contiennent des Particules, issues des Flux.
+Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues des Flux.
 ***
 (EN)
 ***
@@ -188,12 +193,13 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * **Trois**: 3D - Volume.
 ***
 ## Syntaxe
+* **Force:**
 * Attire [+]
 * Repousse [-]
-* **Fonctions:**
+* **Fonction:**
 * Défend (+)
 * Attaque(-)
-* **_Vecteurs:_**
+* **_Vecteur:_**
 * _Vers Dehors (+1)_
 * _Vers Dedans (-1)_
 
