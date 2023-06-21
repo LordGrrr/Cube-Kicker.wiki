@@ -28,7 +28,7 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * B **sans** A = (B - A)
 ***
 # Les Configuration Polarisées
-## Types d'Interactions
+## Types d'Interactions, Règles
 * **Classique**: _Magnétisme ou Similitude_
    
 **OU**
