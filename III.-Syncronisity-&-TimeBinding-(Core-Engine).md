@@ -1,7 +1,10 @@
 _**"La conscience est une interface pour l'Univers car elle est issue de l'Univers."**_
   
 Psyché s'occupe de la mise en relation.
-> Sans hasard, pas de vie.
+> Without randomness, there is no life.
+
+# Switches
+## Matrice 2x2
 
 # Domaine
 ## Fields
@@ -13,32 +16,21 @@ Psyché s'occupe de la mise en relation.
 ## Vectors
 **(+) Vector** is a **Momentum** in a **Field**
 * Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
-## Imbrication
-### Symmetric
-`{1D: {2D: [3D: [2D: (1D:(+) ) ] ] } }`
-
-## 22, the Carrier Wave
-* (x, y)
-* Functions f(x) and g(x)
-* y = ( ( f(x) + f(-x) ), ( g(x) + g(-x) ) )
-## 212, the Fitting Function
-* (x, y)
-* (x, f(x) + f(-x) ) _// polarized (180°)_
 
 # Streams et Buffers
 ## Streams
-Les **Streams** sont les **Vecteurs** d'**Entrée** et de **Sortie**. Ils s'écrivent dans les **Buffers**.
-Stream Buffer = Ensemble de Vecteurs
+Les **Streams** sont les **Vecteurs** d'**Entrée** et de **Sortie**.
 ### Opérateurs Aritmétiques
 Les Opérateurs de Stream sont l' **Addition**, la **Soustraction**.
 
 ## Buffers
-Les **Buffers** servent de **Rémanence** ou de _réservoir_ aux **Streams**.
-  
-Il peuvent aussi servir de d'**Espace Vectoriel**.
+Les **Buffers** servent d'**Espace Vectoriel** aux **Streams**. Ils stockent et gèrent les **Fields**.
 ### Opérateurs Booléens
-Les Opérateurs de Buffer sont **union**, **inter** et **Sans**.
-
+Les Opérateurs de Buffer sont **union**, **inter** et **sans**.
+* A **union** B = (A + B)
+* A **inter** B = (A - B) + (B - A)
+* A **sans** B = (A - B)
+* B **sans** A = (B - A)
 ## Commutatif et non-Commutatif
 ### Commutatif
 Un opérateur **Commutatif** offre le même résultat Dans un sens que dans l'autre.
@@ -97,6 +89,13 @@ _non-Commutatif_
 [![The-set-of-Penners-easing-functions](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/17ee7ef0-d196-476e-8ef0-e41c26886677)](https://easings.net/)
 ***
 # Carrier Wave
+## 22, the Carrier Wave
+* (x, y)
+* Functions f(x) and g(x)
+* y = ( ( f(x) + f(-x) ), ( g(x) + g(-x) ) )
+## 212, the Fitting Function
+* (x, y)
+* (x, f(x) + f(-x) ) _// polarized (180°)_
 
 ### Formula:
 n = [-8, ..., 8] in Natural
