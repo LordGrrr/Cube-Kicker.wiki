@@ -3,6 +3,20 @@ _**"La conscience est une interface à l'Univers car elle est issue de l'Univers
 Psyché s'occupe de la mise en relation.
 > Sans hasard, pas de vie.
 
+# Domaine
+## Fields
+### Processing Cells
+**[+] Field** Processing Cell, 1D, 2D or 3D 
+* **Fields** take Vectors in **Input** and distribute on neighbors as **Output**.
+* Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
+> **Semantic:** **Fields** are the **Context** when dealing with the Vectors.
+### Vectors
+**(+) Vector** is a **Momentum** in a **Field**
+* Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
+## Imbrication
+### Symmetric
+`{1D: {2D: [3D: [2D: (1D:(+) ) ] ] } }`
+
 ## 22, the Carrier Wave
 * (x, y)
 * Functions f(x) and g(x)
@@ -77,23 +91,6 @@ _non-Commutatif_
 * (+) repousse (-)
 * (+) repousse (+)
 ***
-## Opérateurs Arithmétique:
-### Plus [+] et Moins [-]
-## Opérateurs de Flux
-
-
-1. **22 seed** _carrier wave_ [(John Conway Look 'n' Say)](https://en.wikipedia.org/wiki/Look-and-say_sequence)
-2. **OneShot**
-3. **aSync**
-4. **dSync** `OR NOT` (Conditional state before integration is the last chance before not editable. _Principle of causality_) `WITH OR WITHOUT` active-filter because bugs can occur `SHIT HAPPENS`.
-5. **Sync** `XAND `(XnOR)
-### Anti-Sync is auto-integrated. `SECURITY`
-Contexte:
-* `ONLY IF`: Quand une porteuse à été trouvé, un **filtre-actif** y est automatiquement généré. 
-* `WHAT EVER`: Quand une porteuse à été trouvé mais aucun filtre n'a été généré **(Warning: reaching `stack-overflow`)**. 
-* `MAGIC`: Un **filtre-actif** à été généré mais on ne sait pas pourquoi.
-***
-* `non-thing`: Everything except `thing`. (Mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski))
 
 ***
 # Easing functions
@@ -157,19 +154,6 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * _Vers Dehors (+1)_
 * _Vers Dedans (-1)_
 
-# Domaine
-## Fields
-### Processing Cells
-**[+] Field** Processing Cell, 1D, 2D or 3D 
-* **Fields** take Vectors in **Input** and distribute on neighbors as **Output**.
-* Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
-> **Semantic:** **Fields** are the **Context**
-### Vectors
-**(+) Vector** is a **Momentum** in a **Field**
-* Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
-## Imbrication
-### Symmetric
-`{1D: {2D: [3D: [2D: (1D:(+) ) ] ] } }`
 
 ### Pair Level
 * **
