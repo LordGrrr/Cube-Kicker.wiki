@@ -80,7 +80,7 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 <tr>
       <td>+ Attire -</td>
       <td>+ Attire -</td>
-      <td>- Attire +</td>
+      <td>+ Attire +</td>
       <td>- Attire +</td>
     </tr>
 <tr>
@@ -89,9 +89,15 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
       <td>+ Repousse  -</td>
       <td>+ Repousse  -</td>
     </tr>
-<tr>
+    <tr>
       <td>- Repousse  -</td>
       <td>+ Repousse  +</td>
+      <td>- Repousse  -</td>
+      <td>+ Repousse  +</td>
+    </tr>
+<tr>
+      <td>Génére ++</td>
+      <td>Génére --</td>
       <td>- Repousse  -</td>
       <td>+ Repousse  +</td>
     </tr>
