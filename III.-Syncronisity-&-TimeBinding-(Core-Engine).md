@@ -2,6 +2,9 @@ _**"La conscience est une interface pour l'Univers car elle est issue de l'Unive
   
 Psyché s'occupe de la mise en relation.
 > Without randomness, there is no life.
+***
+(Fr/En)
+***
 # Streams et Buffers
 ## Streams
 Les **Streams** sont les **Vecteurs** d'**Entrée** et de **Sortie**.
@@ -23,7 +26,9 @@ Un opérateur **Commutatif** offre le même résultat Dans un sens que dans l'au
 ### non-Commutatif
 Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'ordination des ensembles.
 > A - B != B - A
-
+***
+(EN)
+***
 # Layers
 Each wire comes with 2 Layers
 * Layer #1
@@ -61,7 +66,9 @@ Switches A to I.
 **(+) Vector** is a **Momentum** in a **Field**
 * Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
 
-
+***
+(Fr)
+***
 
 # Configurations Polarisées
 ## I. Par le Magnétisme. Les Aimants.
