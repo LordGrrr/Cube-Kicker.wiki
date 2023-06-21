@@ -14,7 +14,7 @@ Les Opérateurs de Flux sont l' **Addition**, la **Soustraction** et le **Diffé
 ## Tampons
 Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Blocks Field**.
 ### Opérateurs Booléens
-Les Opérateurs de Buffer sont **union**, **inter** et **sans**.
+Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * A **union** B = (A + B)
 * A **inter** B = (A - B) + (B - A)
 * A **sans** B = (A - B)
@@ -27,16 +27,29 @@ Un opérateur **Commutatif** offre le même résultat Dans un sens que dans l'au
 Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'ordination des ensembles.
 > A - B != B - A
 
-## Particule 22
-* Vient avec une **Polarité (+)** ou **(-)**.
-* Et une **Fonction Attirer [-]** ou **Repousser [+]**, défini par une **Configuration Polarisée**.
-> **P[id] = {Polarité, Fonction}**
-
+# Sémantique
+## Les Liens, Links
+### Profondeur de Process, Les Configurations
+**ex:[4 3 1]**
+* [**n** y z] n est le nombre d'élément.
+* [x **n** z] n est le type de Configuration Polarisée:
+* * 1: Magnétisme, 2:Similitude, 3: 4 choix modes possibles.
+* [x y **n**] n est le mode choisie pour y = 3
+* Le premier caractère représente le nombre d'élément.
+* Le deuxième caractère indique la Configuration Polarisée
+* Le troisième caractère indique le mode de la Configuration
 # L'Espace des Champs
 ## Les Signaux
-
+* Les **Signaux** d'Éntrées sont les **Input**
+* Les *Signaux** de Sortie sont les **Fonctions**.
 ### Transversale
-
+Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule 22**.
+## La Particule 42
+> **Look and Say** : 2 digits (2) - 1st digit is 4 (14), 2nd digit is 2 (22) - 
+* Vient avec une **Polarité (+)** ou **(-)**.
+* Et une **Fonction Attirer [-]** ou **Repousser [+]**, défini par une **Configuration Polarisée**.
+> **Particle[uid] = {(Polarité), [Configuration Polarisée]}**
+## Blocks Field, les Champs de Blocs
 ***
 (EN)
 ***
@@ -100,9 +113,9 @@ _commutatif_
 * (+) repousse (-)
 * (-) repousse (+)
 
-## III. Les 4 Flux
+## III. L'effet Run-Away
 _non-Commutatif_
-### L'effet _Run-Away_. Le Cheminement
+### Le Cheminement
 **A**
 * (+) attire (+)
 * (+) attire (-)
