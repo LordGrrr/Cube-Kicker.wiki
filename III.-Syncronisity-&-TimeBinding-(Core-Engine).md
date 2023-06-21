@@ -2,17 +2,17 @@ _**"La conscience est une interface pour l'Univers car elle est issue de l'Unive
   
 Psyché s'occupe de la mise en relation.
 > Without randomness, there is no life.
-***
-(Fr/En)
-***
-# Streams et Buffers
-## Streams
-Les **Streams** sont les **Vecteurs** d'**Entrée** et de **Sortie**.
-### Opérateurs Aritmétiques
-Les Opérateurs de Stream sont l' **Addition**, la **Soustraction**.
 
-## Buffers
-Les **Buffers** servent d'**Espace Vectoriel** aux **Streams**. Ils stockent et gèrent les **Fields**.
+# Flux et Tampons
+## Flux
+Les **Flux** sont les signaux d'**Entrée** ou de **Sortie**.
+* Les **Éntrées** sont notés **(-1)**
+* Les **Sorties** sont notés **(+1)**
+### Opérateurs de Flux
+Les Opérateurs de Flux sont l' **Addition**, la **Soustraction** et le **Différenciel**.
+
+## Tampons
+Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Fields**.
 ### Opérateurs Booléens
 Les Opérateurs de Buffer sont **union**, **inter** et **sans**.
 * A **union** B = (A + B)
@@ -29,6 +29,8 @@ Alors qu'un opérateur **non-Commutatif** offre un résultat différent selon l'
 ***
 (EN)
 ***
+# Wire
+Streamed Data
 # Layers
 Each wire comes with 2 Layers
 * Layer #1
