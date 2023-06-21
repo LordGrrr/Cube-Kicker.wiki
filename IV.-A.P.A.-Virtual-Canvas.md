@@ -55,6 +55,22 @@ Dissociative Mode: 4 possible combinations (relative to [ABCD]) for all levels:
 * 2² = 4 `automatique`
 
 * A:[What_ever] B:[*] C:[(-1)] D:[=] E:[mon_cul]. Sous entendu C = A:[(] B:[-] C:[] D:[)] | Oops, pas de résultante [E]! C contient donc un sous-canvas.
+## Opérateurs Arithmétique:
+### Plus [+] et Moins [-]
+## Opérateurs de Flux
+
+1. **22 seed** _carrier wave_ [(John Conway Look 'n' Say)](https://en.wikipedia.org/wiki/Look-and-say_sequence)
+2. **OneShot**
+3. **aSync**
+4. **dSync** `OR NOT` (Conditional state before integration is the last chance before not editable. _Principle of causality_) `WITH OR WITHOUT` active-filter because bugs can occur `SHIT HAPPENS`.
+5. **Sync** `XAND `(XnOR)
+### Anti-Sync is auto-integrated. `SECURITY`
+Contexte:
+* `ONLY IF`: Quand une porteuse à été trouvé, un **filtre-actif** y est automatiquement généré. 
+* `WHAT EVER`: Quand une porteuse à été trouvé mais aucun filtre n'a été généré **(Warning: reaching `stack-overflow`)**. 
+* `MAGIC`: Un **filtre-actif** à été généré mais on ne sait pas pourquoi.
+***
+* `non-thing`: Everything except `thing`. (Mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski))
 
 ### Natural divsion
 * **[A]:** 1 * **I** => 1 thing = 1
