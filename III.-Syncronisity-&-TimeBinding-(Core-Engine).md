@@ -2,12 +2,21 @@ _**"La conscience est une interface à l'Univers car elle est issue de l'Univers
   
 Psyché s'occupe de la mise en relation.
 > Sans hasard, pas de vie.
-  
+
+## 22, the Carrier Wave
+* (x, y)
+* Functions f(x) and g(x)
+* y = ( ( f(x) + f(-x) ), ( g(x) + g(-x) ) )
+## 212, the Fitting Function
+* (x, y)
+* (x, f(x) + f(-x) ) _// polarized (180°)_
+
 # Streams et Buffers
 ## Streams
 Les **Streams** sont les **Vecteurs** d'**Entrée** et de **Sortie**. Ils s'écrivent dans les **Buffers**.
+Stream Buffer = Ensemble de Vecteurs
 ### Opérateurs Aritmétiques
-Les Opérateurs de Stream sont l' **Addition [+]** et la **Soustraction [-]**.
+Les Opérateurs de Stream sont l' **Addition**, la **Soustraction**.
 
 ## Buffers
 Les **Buffers** servent de **Rémanence** ou de _réservoir_ aux **Streams**.
@@ -90,20 +99,20 @@ Contexte:
 # Easing functions
 [![The-set-of-Penners-easing-functions](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/17ee7ef0-d196-476e-8ef0-e41c26886677)](https://easings.net/)
 ***
-# Carrier Wave (22)
-* Post-Bind in case of bug detected (fitting-function).
-* **Warning:** To post-Bind (implicitement conscient) donne l'illusion d'être en avance si on ne le prend pas en compte. Illusion par rapport à un regard interne. 
+# Carrier Wave
+
 ### Formula:
 n = [-8, ..., 8] in Natural
   
 a = amplitude and q = frequency
-* y0 = 2^n/(xn)!
-* y1 = 2^n/(-xn)!
-* y2 = 1/(xn)!
-* y3 = 1/(-xn)!
-* **_Stream: f(x) = sin(x.q)*a_**
-* r1 = y0 + y1 + f(x)
-* r2 = y2 + y3 + f(x)
+* f(x) = 2^n/(xn)!
+* g(x) = 2^n/(-xn)!
+* h(x) = 1/(xn)!
+* i(x) = 1/(-xn)!
+* **_Stream: A(x) = sin(x.q1)*a_**
+* **_Stream: B(x) = cos(x.q2)*a_**
+* r1 = f(x) + g(x) + A(x)
+* r2 = h(x) + i(x) + B(x)
 * * Resultant is  r = r1 - r2
 ###
 
@@ -147,3 +156,29 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * **_Vecteurs:_**
 * _Vers Dehors (+1)_
 * _Vers Dedans (-1)_
+
+# Domaine
+## Fields
+### Processing Cells
+**[+] Field** Processing Cell, 1D, 2D or 3D 
+* **Fields** take Vectors in **Input** and distribute on neighbors as **Output**.
+* Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
+> **Semantic:** **Fields** are the **Context**
+### Vectors
+**(+) Vector** is a **Momentum** in a **Field**
+* Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
+## Imbrication
+### Symmetric
+`{1D: {2D: [3D: [2D: (1D:(+) ) ] ] } }`
+
+### Pair Level
+* **
+Table des vecteurs.
+* ID
+* 
+* **[(+)] Density Field**
+* **
+* (+) level #1 = (+)
+* (++) level #2 = (+)(+)
+* (+++) level #3 = (++)(++) = ((+)(+))((+)(+))
+* (++++) level #4 = (+++)(+++) = ((++)(++))((++)(++)) = (((+)(+))((+)(+)))(((+)(+))((+)(+)))
