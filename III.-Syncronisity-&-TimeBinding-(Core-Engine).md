@@ -1,4 +1,4 @@
-_**"La conscience est une interface à l'Univers car elle est issue de l'Univers."**_
+_**"La conscience est une interface pour l'Univers car elle est issue de l'Univers."**_
   
 Psyché s'occupe de la mise en relation.
 > Sans hasard, pas de vie.
