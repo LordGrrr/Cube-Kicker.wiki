@@ -4,9 +4,7 @@
 
 # Auto-Réflexivité
 Un programme qui **nourri** un programme (programme dans le programme).
-## Non-Elément
-Un non-élément est **tout** sauf l'élément lui-même. 
-
-
-
-
+## **&#195;**, Non-Elément
+Soit un Ensemble A d'éléments fini. L'Ensemble **&#195;** (non-A) représente tout les Élements que ne contient pas A.
+> Il est intéressant de constater que A, ne se contenant pas lui-même, fait partie de l'Ensemble **&#195;**
+> * **&#195;** Est un filtre aux éléments de A sauf si tous les éléments de A sont présent.
