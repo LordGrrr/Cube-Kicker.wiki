@@ -176,7 +176,7 @@ Exemples:
 # Warning: [H2G2](https://www.primevideo.com/detail/H2G2-Le-Guide-du-voyageur-galactique/0T64258NUYM9KMY549SUWRJK2C?_encoding=UTF8&language=fr_FR) Volume II
 _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 ## _The final explanation of 42_
-
+**(Spoiler Alert) The answer is 42 = XY**
 ## THE  BIG TOP OF THE TOP TOP TOP REVELATION OF THE GIGA MEGA ULTRA WALLALALALAVALAMAPALATAHAJAQAMALALALALAH SECRET OF THE, AND NOT OFF, UNIVERS-(+1)
 Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh Magic! Elles se ferment d'elles même grâce au cheminement conscient ou tout simple par une "prise de conscience".
 >Parenthèse de l'Univers je vous aiiiiiiiiiiiiiime. (Ligne d'inspiration BEYSSONNIENNE)
