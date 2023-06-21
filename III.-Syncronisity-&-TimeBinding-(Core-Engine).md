@@ -10,7 +10,7 @@ Psyché s'occupe de la mise en relation.
 * **Fields** take Vectors in **Input** and distribute on neighbors as **Output**.
 * Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
 > **Semantic:** **Fields** are the **Context** when dealing with the Vectors.
-### Vectors
+## Vectors
 **(+) Vector** is a **Momentum** in a **Field**
 * Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
 ## Imbrication
