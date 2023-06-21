@@ -109,6 +109,12 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
       <td>Génére ++ et -+</td>
       <td>Génére -- et -+</td>
     </tr>
+<tr>
+      <td>Dissocie -+ et --</td>
+      <td>Dissocie -+ et ++</td>
+      <td>Dissocie +- et -+-</td>
+      <td>Dissocie  +- et -+</td>
+    </tr>
   </table>
 </html>
 
