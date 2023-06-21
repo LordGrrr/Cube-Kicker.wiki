@@ -58,6 +58,9 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
       <td>- Repousse  -</td>
       <td>- Repousse  +</td>
     </tr>
+ <tr>
+      <td>Génére +- et -+</td>
+      <td>Génére ++ et --</td>
   </table>
 </html>
 
@@ -95,11 +98,11 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
       <td>- Repousse  -</td>
       <td>+ Repousse  +</td>
     </tr>
-<tr>
+    <tr>
       <td>Génére ++</td>
       <td>Génére --</td>
-      <td>- Repousse  -</td>
-      <td>+ Repousse  +</td>
+      <td>Génére ++</td>
+      <td>Génére --</td>
     </tr>
   </table>
 </html>
