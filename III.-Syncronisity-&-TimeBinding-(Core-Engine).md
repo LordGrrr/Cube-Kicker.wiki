@@ -10,18 +10,22 @@ Psyché s'occupe de la mise en relation.
 > **Stream Datagram**
 ```
 Datagram
-   ├─── uid: <UniqueID.datagram>
+   ├─── uid: <uniqueID>
    ├─── Stream ID: <Stream.uid>
-   └─── data <float> // output
+   ├─── data <float>: /* OUPTUT */
    │     ├─── a = <float> [-1.0f, +1.0f]
    │     ├─── b = <float> [-1.0f, +1.0f]
    │     ├─── c = <float> [-1.0f, +1.0f]
    │     └─── d = <float> [-1.0f, +1.0f]
-   └─── data <virtual> // input
-         ├─── a = <UniqueID>
-         ├─── b = <UniqueID>
-         ├─── c = <UniqueID>
-         └─── d = <UniqueID>
+   └─── data <virtual> /* INPUT */
+         ├─── a = <Datagram.uid>
+         │    └── data channel
+         ├─── b = <Datagram.uid>
+         │    └── data channel
+         ├─── c = <Datagram.uid>
+         │    └── data channel
+         └─── d = <Datagram.data.d>
+              └── data channel
 ```
 # Flux et Tampons
 ## Flux
@@ -32,7 +36,7 @@ Les **Flux** transportent les signaux d'**Entrée** vers la **Sortie** et non de
 ```
 Stream
   ├─── uid: <uint>
-  ├─── value: <Datagram>
+  ├─── data: <Datagram>
   └─── Stack: <Timestamp, Datagram[]>
 ```
 ### Opérateurs de Flux
@@ -41,15 +45,23 @@ Stream
 _Réduction de 2 Flux vers 1_
   
 Les Opérateurs de Flux sont l' **Addition [+]**, la **Soustraction [-]** et le **Différenciel [/]**.
-  
+
+### Commutatif et non-Commutatif
+* Commutatif: **A + B = B + A**
+* non-Commutatif: **A - B != B - A** et **A / B != B / A**
+
 Soit **A**, **B** deux **Flux** et **C** leur **Résultante**.
 ```
-Flux A, B, C
+Stream A, B, C
 
 C = A + B
-C = A - B, C = B - A
-C = A / B, C = B / A
+
+C = A - B
+C = B - A
+C = A / B
+C = B / A
 ```
+
 ## État Réel du Système
 > **Real-State**
 
@@ -63,10 +75,6 @@ Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gè
 Soit **A** et **B**, deux ensembles d'**Espaces Blocks-Field**.
 
 Les Espaces A et B se superposent dans le **Temps** (Synchronicité).
-
-### Commutatif et non-Commutatif
-* Commutatif: **A + B = B + A**
-* non-Commutatif: **A - B != B - A** et **A / B != B / A**
 
 ### Opérateurs Booléens
 > **Booleans**
