@@ -18,7 +18,7 @@ Flux
    ├─── uid: <uint>
    ├─── Type: <FluxType>
    ├─── Value: <float> [-1.0f, +1.0f]
-   └─── Stack: <float[]>
+   └─── Stack: <timeStamp, float[]>
 ```
 ### Opérateurs de Flux
 > **Streams Operators**
@@ -92,10 +92,10 @@ Particle
 La Couche **Kinetic** est la Résultante d'un ensemble de Particules soumis à une Configuration Polarisées.
 ```
 Kinetic
-   └─── uid: <uint>
-         ├─── ConfigIndex: de (1 à 6)
-         ├─── Position: <Vector3>
-         └─── Stack: <Vector3[]>
+   ├─── uid: <uint>
+   ├─── ConfigIndex: de (1 à 6)
+   ├─── Position: <Vector3>
+   └─── Stack: <timeStamp, Vector3[]>
 ```
 ## Les Champs de Blocs, Blocks-Field
 ### Profondeur de Process
@@ -105,10 +105,10 @@ Kinetic
 Block
    ├─── uid: <uint>
    ├─── Flux
-   │     ├─── In : <Flux.uid>
-   │     └─── Out: <Flux.uid>
-   ├─── Particles: <Particle[]>
-   └─── Cinetics: <Kinetic[]>
+   │     ├─── <FluxType.In>: Flux.uid
+   │     └─── <FluxType.Out>: Flux.uid
+   ├─── <Particle[]>
+   └─── <Kinetic[]>
 ```
 
 # Les Configuration Polarisées
