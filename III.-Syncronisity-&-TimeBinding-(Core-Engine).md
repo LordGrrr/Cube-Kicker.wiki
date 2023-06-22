@@ -52,10 +52,6 @@ Les Espaces A et B se superposent dans le **Temps**.
 > **Booleans**
   
 Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
-* A **union** B = (A + B) = (B + A)
-* A **inter** B = (A - B) + (B - A)
-* A **sans** B = (A - B)
-* B **sans** A = (B - A)
 ```
 Flux A, B, C
 
@@ -63,6 +59,9 @@ C = A.union(B); // (A + B) = (B + A)
 C = A.inter(B); // (A - B) + (B - A)
 C = A.sans(B);  // (A - B)
 C = B.sans(A);  // (B - A)
+
+C = A.differencial(B); // (A / B)
+C = B.differencial(A); // (B / A)
 ```
 ##
 # L'Espace des Champs
