@@ -15,10 +15,10 @@ Les **Flux** transportent les signaux d'**Entrée** et de **Sortie** et non de v
 enum FluxType { In: -1, Out: 1 }
 
 Flux
-   ├─── uid: <uint>
-   ├─── Type: <FluxType>
-   ├─── Value: <float> [-1.0f, +1.0f]
-   └─── Stack: <timeStamp, float[]>
+  ├─── uid: <uint>
+  ├─── Type: <FluxType>
+  ├─── Value: <float> [-1.0f, +1.0f]
+  └─── Stack: <timeStamp, float[]>
 ```
 ### Opérateurs de Flux
 > **Streams Operators**
