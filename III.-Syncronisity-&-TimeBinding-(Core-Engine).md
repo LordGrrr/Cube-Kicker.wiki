@@ -20,10 +20,6 @@ Datagram
          ├─── c = <float> [-1.0f, +1.0f]
          └─── d = <float> [-1.0f, +1.0f]
 ```
-## État Réel du Système
-> **Real-State**
-
-L'ensemble de **tous** les **Datagrammes** et de **tous** les **Flux** représentent l'état **Actuel** du Système.
 # Flux et Tampons
 ## Flux
 > **Streams**
@@ -55,6 +51,11 @@ C = A + B
 C = A - B, C = B - A
 C = A / B, C = B / A
 ```
+## État Réel du Système
+> **Real-State**
+
+L'ensemble de **tous** les **Datagrammes** et de **tous** les **Flux** représentent l'état **Actuel** du Système.
+
 ## Tampons
 > **Buffers**
   
@@ -73,7 +74,7 @@ Les Espaces A et B se superposent dans le **Temps**.
   
 Les Opérateurs de **Tampon** sont **union**, **inter**, **sans** et **Différenciel**.
 ```
-enum FluxOperator { union = -1, differencial = 0, inter = 1, without = 2 }
+enum FluxOperator { union = -1, without = 0, inter = 1, differencial = 2 }
 Flux A, B, C
 
 C = new Flux(A, B, FluxOperator.union);    // (A + B) = (B + A)
@@ -91,7 +92,7 @@ C = new Flux(B, A, FluxOperator.differencial); // (B / A)
 **L'Espace des Champs** est un ensemble de **Buffers**.
 ## Process-Zone
 * Les **Paramètres** d'Éntrées sont les **Particules**.
-* Le **Process** de **Transformation Vectoriel**.
+* **Process** de **Transformation Vectoriel**.
 * La  **Résultante** de Sortie est la **Distribution aux Champs Connexes**.
 
 ### Transversale
