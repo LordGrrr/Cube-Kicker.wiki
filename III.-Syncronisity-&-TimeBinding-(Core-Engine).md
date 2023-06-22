@@ -14,11 +14,16 @@ Datagram
    ├─── Flux
    │     ├─── In: Flux.uid
    │     └─── Out: Flux.uid
-   └─── data
-         ├─── a = <float> [-1.0f, +1.0f]
-         ├─── b = <float> [-1.0f, +1.0f]
-         ├─── c = <float> [-1.0f, +1.0f]
-         └─── d = <float> [-1.0f, +1.0f]
+   └─── data <float>
+   │     ├─── a = <float> [-1.0f, +1.0f]
+   │     ├─── b = <float> [-1.0f, +1.0f]
+   │     ├─── c = <float> [-1.0f, +1.0f]
+   │     └─── d = <float> [-1.0f, +1.0f]
+   └─── data <virtual>
+         ├─── a = <Datagram.uid>
+         ├─── b = <Datagram.uid>
+         ├─── c = <Datagram.uid>
+         └─── d = <Datagram.uid>
 ```
 # Flux et Tampons
 ## Flux
