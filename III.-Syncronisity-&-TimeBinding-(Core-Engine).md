@@ -56,6 +56,14 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * A **inter** B = (A - B) + (B - A)
 * A **sans** B = (A - B)
 * B **sans** A = (B - A)
+```
+Flux A, B, C
+
+C = A.union(B); // (A + B) = (B + A)
+C = A.inter(B); // (A - B) + (B - A)
+C = A.sans(B);  // (A - B)
+C = B.sans(A);  // (B - A)
+```
 ##
 # L'Espace des Champs
 > **Space Fields**
