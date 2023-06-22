@@ -81,9 +81,6 @@ Un Particule née d'un Flux (-1) et se dirige vers un Flux (+1) .
 ```
 Particle
    ├─── uid: <uint>
-   └─── Flux
-   │      ├─── (-1): <Flux.uid>
-   │      └─── (+1): <Flux.uid>
    ├─── Polarité: <polarity>
    │      └─── Config_Index: de (1 à 6)
    └─── Charge: <float> [-1.0f, +1.0f]
@@ -107,6 +104,9 @@ Kinetic
 ```
 Block
    ├─── uid: <uint>
+   ├─── Flux
+   │     ├─── In : <Flux.uid>
+   │     └─── Out: <Flux.uid>
    ├─── Particles: <Particle[]>
    └─── Cinetics: <Kinetic[]>
 ```
