@@ -2,11 +2,10 @@ _**"La conscience est une interface pour l'Univers car elle est issue de l'Unive
   
 Psyché s'occupe de la mise en relation.
   
- _Engendrer un gradient de Statique à Versatile._
 > Without randomness, there is no life.
   
-
 ***
+ _Engendrer un gradient de Statique à Versatile._
 # Datagramme
 > **Datagram**
 ```
@@ -24,7 +23,7 @@ Datagram
 ## État Réel du Système
 > **Real-State**
 
-L'ensemble de **tous** les Datagrammes représente l'état **Actuel** du Système.
+L'ensemble de **tous** les Datagrammes et de **tous** les **Flux** représentent l'état **Actuel** du Système.
 # Flux et Tampons
 ## Flux
 > **Streams**
@@ -135,6 +134,7 @@ Kinetic
 ```
 Block
    ├─── uid: <uint>
+   ├─── Data: <Datagram>
    ├─── Particle: <Particle[]>
    └─── Kinetics: <Kinetic[]>
 ```
