@@ -5,25 +5,23 @@ Psyché s'occupe de la mise en relation.
 > Without randomness, there is no life.
   
 ***
- _Engendrer un gradient de Statique à Versatile._
+
 # Datagramme d'un Flux
 > **Stream Datagram**
 ```
 Datagram
-   ├─── uid: <uint>
-   ├─── Flux
-   │     ├─── In: Flux.uid
-   │     └─── Out: Flux.uid
-   └─── data <float>
+   ├─── uid: <UniqueID.datagram>
+   ├─── Stream ID: <Stream.uid>
+   └─── data <float> // output
    │     ├─── a = <float> [-1.0f, +1.0f]
    │     ├─── b = <float> [-1.0f, +1.0f]
    │     ├─── c = <float> [-1.0f, +1.0f]
    │     └─── d = <float> [-1.0f, +1.0f]
-   └─── data <virtual>
-         ├─── a = <Datagram.uid>
-         ├─── b = <Datagram.uid>
-         ├─── c = <Datagram.uid>
-         └─── d = <Datagram.uid>
+   └─── data <virtual> // input
+         ├─── a = <UniqueID>
+         ├─── b = <UniqueID>
+         ├─── c = <UniqueID>
+         └─── d = <UniqueID>
 ```
 # Flux et Tampons
 ## Flux
@@ -32,7 +30,7 @@ Datagram
 Les **Flux** transportent les signaux d'**Entrée** vers la **Sortie** et non de valeur qu'à l'instant T.
 
 ```
-Flux
+Stream
   ├─── uid: <uint>
   ├─── value: <Datagram>
   └─── Stack: <Timestamp, Datagram[]>
@@ -131,16 +129,25 @@ Kinetic
    └─── Stack: <timeStamp, Vector3[]>
 ```
 ## Les Champs de Blocs, Blocks-Field
-### Profondeur de Process
-* Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues des Flux.
-* Les Blocks-Field engendre des couches **Kinétiques** pour simuler les Particules dans un Espace.
-* Les Blocks-Field Calcul le déplacement des Particules, leurs **Transformation**.
+### Les Champs
+> **Fields**
+```
+Field
+  ├─── uid: <uint>
+  ├─── Data: <Datagram>
+  ├─── Particles: <particle[]>
+  └─── Kinetics: <Kinetic[]>
+```
+### Les Blocs
+> **Blocks**
+* Les Blocs contiennent des Champs qui contiennent des Particules, issues des Flux.
+* Les Blocs engendre des couches **Kinétiques** pour simuler les Particules dans un Espace.
+* Les Blocs Calcul le déplacement des Particules, leurs **Transformation**.
 ```
 Block
    ├─── uid: <uint>
    ├─── Data: <Datagram>
-   ├─── Particle: <Particle[]>
-   └─── Kinetics: <Kinetic[]>
+   └─── Fields: <Field[]>
 ```
 
 # Les Configuration Polarisées
