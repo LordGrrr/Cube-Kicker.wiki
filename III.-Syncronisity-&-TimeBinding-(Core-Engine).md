@@ -12,9 +12,11 @@ Les **Flux** transportent les signaux d'**Entrée** et de **Sortie** et non de v
 * Les **Éntrées** sont notés **(-1)**
 * Les **Sorties** sont notés **(+1)**
 ```
+enum FluxType { In: -1, Out: 1 }
+
 Flux
    ├─── uid: <uint>
-   ├─── Type: <int> (-1) or (+1)
+   ├─── Type: <FluxType>
    ├─── Value: <float> [-1.0f, +1.0f]
    └─── Stack: <float[]>
 ```
