@@ -38,7 +38,7 @@ Flux
   └─── Stack: <Timestamp, Datagram[]>
 ```
 ### Opérateurs de Flux
-> **Streams Operators**
+> **Stream Operators**
 
 _Réduction de 2 Flux vers 1_
   
