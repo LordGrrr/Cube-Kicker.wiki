@@ -23,7 +23,7 @@ Datagram
 ## État Réel du Système
 > **Real-State**
 
-L'ensemble de **tous** les Datagrammes et de **tous** les **Flux** représentent l'état **Actuel** du Système.
+L'ensemble de **tous** les **Datagrammes** et de **tous** les **Flux** représentent l'état **Actuel** du Système.
 # Flux et Tampons
 ## Flux
 > **Streams**
