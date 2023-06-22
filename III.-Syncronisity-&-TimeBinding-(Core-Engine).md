@@ -29,7 +29,8 @@ Les **Flux** transportent les signaux d'**Entrée** et de **Sortie** et non de v
 * Les **Sorties** sont notés **(+1)**
 ```
 enum FluxType { In: -1, Out: 1 }
-
+```
+```
 Flux
   ├─── uid: <uint>
   ├─── Type: <FluxType>
@@ -74,16 +75,18 @@ Les Espaces A et B se superposent dans le **Temps**.
   
 Les Opérateurs de **Tampon** sont **union**, **inter**, **sans** et **Différenciel**.
 ```
-enum FluxOperator { union = -1, without = 0, inter = 1, differencial = 2 }
+enum StreamOperator { union = -1, without = 0, inter = 1, differencial = 2 }
+```
+```
 Flux A, B, C
 
-C = new Flux(A, B, FluxOperator.union);    // (A + B) = (B + A)
-C = new Flux(A, B, FluxOperator.inter);    // (A - B) + (B - A)
-C = new Flux(A, B, FluxOperator.without);  // (A - B)
-C = new Flux(B, A, FluxOperator.without);  // (B - A)
+C = new Flux(A, B, StreamOperator .union);    // (A + B) = (B + A)
+C = new Flux(A, B, StreamOperator .inter);    // (A - B) + (B - A)
+C = new Flux(A, B, StreamOperator .without);  // (A - B)
+C = new Flux(B, A, StreamOperator .without);  // (B - A)
 
-C = new Flux(A, B, FluxOperator.differencial); // (A / B)
-C = new Flux(B, A, FluxOperator.differencial); // (B / A)
+C = new Flux(A, B, StreamOperator .differencial); // (A / B)
+C = new Flux(B, A, StreamOperator .differencial); // (B / A)
 ```
 ##
 # L'Espace des Champs
