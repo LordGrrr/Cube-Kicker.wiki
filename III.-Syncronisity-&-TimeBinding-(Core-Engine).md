@@ -27,6 +27,11 @@ Datagram
          └─── d = <Datagram.data.d>
               └── data channel
 ```
+## État Réel du Système
+> **Real-State**
+
+L'ensemble de **tous** les **Datagrammes** représentent l'état **Actuel** du Système.
+
 # Flux et Tampons
 ## Flux
 > **Streams**
@@ -62,10 +67,6 @@ C = A / B
 C = B / A
 ```
 
-## État Réel du Système
-> **Real-State**
-
-L'ensemble de **tous** les **Datagrammes** et de **tous** les **Flux** représentent l'état **Actuel** du Système.
 
 ## Tampons
 > **Buffers**
@@ -86,13 +87,13 @@ enum StreamOperator { union = -1, without = 0, inter = 1, differencial = 2 }
 ```
 Flux A, B, C
 
-C = new Flux(A, B, StreamOperator .union);    // (A + B) = (B + A)
-C = new Flux(A, B, StreamOperator .inter);    // (A - B) + (B - A)
-C = new Flux(A, B, StreamOperator .without);  // (A - B)
-C = new Flux(B, A, StreamOperator .without);  // (B - A)
+C = new Flux(A, B, StreamOperator.union);    // (A + B) = (B + A)
+C = new Flux(A, B, StreamOperator.inter);    // (A - B) + (B - A)
+C = new Flux(A, B, StreamOperator.without);  // (A - B)
+C = new Flux(B, A, StreamOperator.without);  // (B - A)
 
-C = new Flux(A, B, StreamOperator .differencial); // (A / B)
-C = new Flux(B, A, StreamOperator .differencial); // (B / A)
+C = new Flux(A, B, StreamOperator.differencial); // (A / B)
+C = new Flux(B, A, StreamOperator.differencial); // (B / A)
 ```
 ##
 # L'Espace des Champs
