@@ -6,19 +6,35 @@ Psyché s'occupe de la mise en relation.
 
 # Flux et Tampons
 ## Flux
-Les **Flux** sont les signaux d'**Entrée** ou de **Sortie**.
+Les **Flux** sont les signaux d'**Entrée** et de **Sortie** et non de valeur qu'à l'instant T.
 * Les **Éntrées** sont notés **(-1)**
+```
+Flux[uid].type = -1
+Flux[uid].Value(Delta) = (float) [-1.0f, +1.0f]
+```
 * Les **Sorties** sont notés **(+1)**
+```
+Flux[uid].type = +1
+Flux[uid].Value(Delta) = (float) [-1.0f, +1.0f]
+```
 ### Opérateurs de Flux
-Les Opérateurs de Flux sont l' **Addition**, la **Soustraction** et le **Différenciel**.
-
+_Réduction de 2 Flux vers 1_
+  
+Les Opérateurs de Flux sont l' **Addition [+]**, la **Soustraction [-]** et le **Différenciel [/]**.
+  
+Soit **A**, **B** deux **Flux** et **C** leur **Résultante**.
+```
+C = A + B
+C = A - B, C = B - A
+C = A / B, C = B / A
+```
 ## Tampons
 Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Blocks Field**.
   
 Soit **A** et **B**, deux ensembles de **Blocks Field**.
 ### Commutatif et non-Commutatif
 * Commutatif: **A + B = B + A**
-* non-Commutatif: **A - B != B - A**
+* non-Commutatif: **A - B != B - A** et **A / B != B / A**
 
 ### Opérateurs Booléens
 Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
@@ -39,8 +55,8 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 <html>
   <table>
     <tr>
-      <td>Magnétisme</td>
-      <td>Similitude</td>
+      <th>1. Magnétisme</th>
+      <th>2. Similitude</th>
     </tr>
     <tr>
       <td>+ Attire -</td>
@@ -59,12 +75,12 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
       <td>- Repousse  +</td>
     </tr>
     <tr>
-      <td>Génére +- et -+</td>
-      <td>Génére ++ et --</td>
+      <th>Génére +- et -+</th>
+      <th>Génére ++ et --</th>
     </tr>
 <tr>
-      <td>Dissocie ++ et --</td>
-      <td>Dissocie +- et -+</td>
+      <th>Dissocie ++ et --</th>
+      <th>Dissocie +- et -+</th>
     </tr>
   </table>
 </html>
@@ -74,10 +90,10 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 <html>
   <table>
     <tr>
-      <td>Run-away mode a</td>
-      <td>Run-away mode b</td>
-      <td>Run-away mode c</td>
-      <td>Run-away mode d</td>
+      <th>a. Run-away</th>
+      <th>b. Run-away</th>
+      <th>c. Run-away</th>
+      <th>d. Run-away</th>
     </tr>
     <tr>
       <td>+ Attire +</td>
@@ -104,16 +120,16 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
       <td>+ Repousse  +</td>
     </tr>
     <tr>
-      <td>Génére ++ et +-</td>
-      <td>Génére -- et +-</td>
-      <td>Génére ++ et -+</td>
-      <td>Génére -- et -+</td>
+      <th>Génére ++ et +-</th>
+      <th>Génére -- et +-</th>
+      <th>Génére ++ et -+</th>
+      <th>Génére -- et -+</th>
     </tr>
 <tr>
-      <td>Dissocie -+ et --</td>
-      <td>Dissocie -+ et ++</td>
-      <td>Dissocie +- et -+-</td>
-      <td>Dissocie  +- et -+</td>
+      <th>Dissocie -+ et --</th>
+      <th>Dissocie -+ et ++</th>
+      <th>Dissocie +- et -+-</th>
+      <th>Dissocie  +- et -+</th>
     </tr>
   </table>
 </html>
@@ -121,18 +137,41 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 ***
 # L'Espace des Champs
 ## Les Signaux
-* Les **Signaux** d'Éntrées sont les **Input**
-* Les **Signaux** de Sortie sont les **Configuration polarité**.
+* Les **Signaux** d'Éntrées sont les **Particules**.
+* Les **Signaux** de Sortie sont les **Distributions aux Champs Connexes**.
 ### Transversale
 Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
 ## La Particule
-* Vient avec une **Polarité (+)** ou **(-)**.
-* Et une **Configuration Polarisée**.
-> **Particle[uid] = {(Polarité), [Configuration Polarisée]}**
+Un Particule née d'un Flux e attiré par un autre Flux (Prédéterminé).
+
+* Un identifiant unique **uid**
+* * Vient avec une **Polarité (+)** ou **(-)**.
+* * Un valeur **Charge**.
+* * Et une **Configuration Polarisée**.
+
+```
+Particle
+   ├─── uid: (uint)
+   ├─── Polarité: (bool) // True:+1, False:-1
+   ├─── Charge: (float) [-1.0f, +1.0f]
+   └─── ConfigIndex: de (1 à 6)
+
+Particles[uid] = {uid, (Polarité), Charge, [Configuration Polarisée]}
+```
+**Les Particules** n'acquièrent une Position et une Vitesse que dans **l'Espace** des **Blocks-Field**.
 
 ## Les Champs de Blocs, Blocks-Field
 ### Profondeur de Process
-Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues des Flux.
+* Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues des Flux.
+* Les Blocks-Field engendre des paramètres **Topologique** aux Particules.
+```
+Block
+   ├─── uid: <uint>
+   ├─── Particles: <Particle[]>
+   └─── Cinetics: <Cinetic[]>
+```
+
+
 ***
 (EN)
 ***
