@@ -67,12 +67,14 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 ### Transversale
 Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
 ## La Particule
-Un Particule née d'un Flux e attiré par un autre Flux (Prédéterminé).
+_un destin Prédéterminé_
+  
+Un Particule née d'un Flux (-1) et se dirige vers un Flux (+1) .
 
 * Un identifiant unique **uid**
-* * Vient avec une **Polarité (+)** ou **(-)**.
-* * Un valeur **Charge**.
-* * Et une **Configuration Polarisée**.
+* Vient avec une **Polarité (+)** ou **(-)**.
+* Un valeur **Charge**.
+* Et une **Configuration Polarisée**.
 
 ```
 Particle
