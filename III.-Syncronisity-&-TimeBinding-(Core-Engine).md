@@ -29,16 +29,11 @@ Datagram
 ## Flux
 > **Streams**
   
-Les **Flux** transportent les signaux d'**Entrée** et de **Sortie** et non de valeur qu'à l'instant T.
-* Les **Éntrées** sont notés **(-1)**
-* Les **Sorties** sont notés **(+1)**
-```
-enum FluxType { In: -1, Out: 1 }
-```
+Les **Flux** transportent les signaux d'**Entrée** vers la **Sortie** et non de valeur qu'à l'instant T.
+
 ```
 Flux
   ├─── uid: <uint>
-  ├─── Type: <FluxType>
   ├─── value: <Datagram>
   └─── Stack: <Timestamp, Datagram[]>
 ```
@@ -69,7 +64,7 @@ Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gè
   
 Soit **A** et **B**, deux ensembles d'**Espaces Blocks-Field**.
 
-Les Espaces A et B se superposent dans le **Temps**.
+Les Espaces A et B se superposent dans le **Temps** (Synchronicité).
 
 ### Commutatif et non-Commutatif
 * Commutatif: **A + B = B + A**
