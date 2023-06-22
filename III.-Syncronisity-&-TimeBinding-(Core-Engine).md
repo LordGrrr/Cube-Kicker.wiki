@@ -1,9 +1,30 @@
 _**"La conscience est une interface pour l'Univers car elle est issue de l'Univers."**_
   
 Psyché s'occupe de la mise en relation.
+  
+ _Engendrer un gradient de Statique à Versatile._
 > Without randomness, there is no life.
-***
+  
 
+***
+# Datagramme
+> **Datagram**
+```
+Datagram
+   ├─── uid: <uint>
+   ├─── Flux
+   │     ├─── In: Flux.uid
+   │     └─── Out: Flux.uid
+   └─── data
+         ├─── a = <float> [-1.0f, +1.0f]
+         ├─── b = <float> [-1.0f, +1.0f]
+         ├─── c = <float> [-1.0f, +1.0f]
+         └─── d = <float> [-1.0f, +1.0f]
+```
+## État Réel du Système
+> **Real-State**
+
+L'ensemble de **tous** les Datagrammes représente l'état **Actuel** du Système.
 # Flux et Tampons
 ## Flux
 > **Streams**
@@ -17,8 +38,8 @@ enum FluxType { In: -1, Out: 1 }
 Flux
   ├─── uid: <uint>
   ├─── Type: <FluxType>
-  ├─── Value: <float> [-1.0f, +1.0f]
-  └─── Stack: <timeStamp, float[]>
+  ├─── value: <Datagram>
+  └─── Stack: <Timestamp, Datagram[]>
 ```
 ### Opérateurs de Flux
 > **Streams Operators**
@@ -51,17 +72,18 @@ Les Espaces A et B se superposent dans le **Temps**.
 ### Opérateurs Booléens
 > **Booleans**
   
-Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
+Les Opérateurs de **Tampon** sont **union**, **inter**, **sans** et **Différenciel**.
 ```
+enum FluxOperator { union = -1, differencial = 0, inter = 1, without = 2 }
 Flux A, B, C
 
-C = A.union(B); // (A + B) = (B + A)
-C = A.inter(B); // (A - B) + (B - A)
-C = A.sans(B);  // (A - B)
-C = B.sans(A);  // (B - A)
+C = new Flux(A, B, FluxOperator.union);    // (A + B) = (B + A)
+C = new Flux(A, B, FluxOperator.inter);    // (A - B) + (B - A)
+C = new Flux(A, B, FluxOperator.without);  // (A - B)
+C = new Flux(B, A, FluxOperator.without);  // (B - A)
 
-C = A.differencial(B); // (A / B)
-C = B.differencial(A); // (B / A)
+C = new Flux(A, B, FluxOperator.differencial); // (A / B)
+C = new Flux(B, A, FluxOperator.differencial); // (B / A)
 ```
 ##
 # L'Espace des Champs
@@ -88,9 +110,8 @@ Un Particule née d'un Flux (-1) et se dirige vers un Flux (+1) .
 ```
 Particle
    ├─── uid: <uint>
-   ├─── Polarité: <polarity>
-   │      └─── Config_Index: de (1 à 6)
-   └─── Charge: <float> [-1.0f, +1.0f]
+   ├─── Data: <Datagram>
+   └─── Polarité: <polarity>
 ```
 **Les Particules** n'acquièrent une Position et une Vitesse que dans **l'Espace** des **Blocks-Field**.
 ## La Couche Kinétique
@@ -100,22 +121,22 @@ La Couche **Kinetic** est la Résultante d'un ensemble de Particules soumis à u
 ```
 Kinetic
    ├─── uid: <uint>
+   ├─── Data: <Datagram>
    ├─── ConfigIndex: de (1 à 6)
-   ├─── Position: <Vector3>
+   ├─── Particles: <Particle[]>
+   ├─── Positions: <Vector3[]>
    └─── Stack: <timeStamp, Vector3[]>
 ```
 ## Les Champs de Blocs, Blocks-Field
 ### Profondeur de Process
 * Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues des Flux.
-* Les Blocks-Field engendre des paramètres **Topologique** aux Particules.
+* Les Blocks-Field engendre des couches **Kinétiques** pour simuler les Particules dans un Espace.
+* Les Blocks-Field Calcul le déplacement des Particules, leurs **Transformation**.
 ```
 Block
    ├─── uid: <uint>
-   ├─── Flux
-   │     ├─── <FluxType.In>: Flux.uid
-   │     └─── <FluxType.Out>: Flux.uid
-   ├─── <Particle[]>
-   └─── <Kinetic[]>
+   ├─── Particle: <Particle[]>
+   └─── Kinetics: <Kinetic[]>
 ```
 
 # Les Configuration Polarisées
