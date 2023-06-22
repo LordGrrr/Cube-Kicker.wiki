@@ -40,7 +40,7 @@ Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gè
   
 Soit **A** et **B**, deux ensembles d'**Espaces Blocks-Field**.
 
-Les Espaces A et B se superposent.
+Les Espaces A et B se superposent dans le **Temps**.
 
 ### Commutatif et non-Commutatif
 * Commutatif: **A + B = B + A**
@@ -56,13 +56,14 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * B **sans** A = (B - A)
 ##
 # L'Espace des Champs
-> **Space Field**
+> **Space Fields**
   
-L'Espace des Champs est construit avec des Blocks-Field.
+**L'Espace des Champs** est un ensemble de **Buffers**.
+## Process-Zone
+* Les **Paramètres** d'Éntrées sont les **Particules**.
+* Le **Process** de **Transformation Vectoriel**.
+* La  **Résultante** de Sortie est la **Distribution aux Champs Connexes**.
 
-## Les Signaux
-* Les **Signaux** d'Éntrées sont les **Particules**.
-* Les **Signaux** de Sortie sont les **Distributions aux Champs Connexes**.
 ### Transversale
 Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
 ## La Particule
@@ -85,6 +86,7 @@ Particles[uid] = {uid, (Polarité), Charge, [Configuration Polarisée]}
 **Les Particules** n'acquièrent une Position et une Vitesse que dans **l'Espace** des **Blocks-Field**.
 ## La Couche Kinétique
 > **The Kinetic Layer**
+  
 La Couche **Kinetic** est la Résultante d'un ensemble de Particules soumis à une Configuration Polarisées.
 ```
 Kinetic
