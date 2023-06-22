@@ -83,7 +83,16 @@ Particle
 Particles[uid] = {uid, (Polarité), Charge, [Configuration Polarisée]}
 ```
 **Les Particules** n'acquièrent une Position et une Vitesse que dans **l'Espace** des **Blocks-Field**.
-
+## La Couche Kinétique
+> **The Kinetic Layer**
+La Couche **Kinetic** est la Résultante d'un ensemble de Particules soumis à une Configuration Polarisées.
+```
+Kinetic
+   └─── uid: <uint>
+         ├─── ConfigIndex: de (1 à 6)
+         ├─── Position: <Vector3>
+         └─── Stack: <Vector3[]>
+```
 ## Les Champs de Blocs, Blocks-Field
 ### Profondeur de Process
 * Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues des Flux.
@@ -92,7 +101,7 @@ Particles[uid] = {uid, (Polarité), Charge, [Configuration Polarisée]}
 Block
    ├─── uid: <uint>
    ├─── Particles: <Particle[]>
-   └─── Cinetics: <Cinetic[]>
+   └─── Cinetics: <Kinetic[]>
 ```
 
 # Les Configuration Polarisées
