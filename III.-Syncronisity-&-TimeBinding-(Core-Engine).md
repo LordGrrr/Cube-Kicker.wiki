@@ -6,8 +6,8 @@ Psyché s'occupe de la mise en relation.
   
 ***
  _Engendrer un gradient de Statique à Versatile._
-# Datagramme
-> **Datagram**
+# Datagramme d'un Flux
+> **Stream Datagram**
 ```
 Datagram
    ├─── uid: <uint>
