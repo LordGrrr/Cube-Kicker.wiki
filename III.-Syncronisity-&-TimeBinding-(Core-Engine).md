@@ -6,37 +6,49 @@ Psyché s'occupe de la mise en relation.
 
 # Flux et Tampons
 ## Flux
-Les **Flux** sont les signaux d'**Entrée** et de **Sortie** et non de valeur qu'à l'instant T.
+> **Streams**
+  
+Les **Flux** transportent les signaux d'**Entrée** et de **Sortie** et non de valeur qu'à l'instant T.
 * Les **Éntrées** sont notés **(-1)**
-```
-Flux[uid].type = -1
-Flux[uid].Value(Delta) = (float) [-1.0f, +1.0f]
-```
 * Les **Sorties** sont notés **(+1)**
 ```
-Flux[uid].type = +1
-Flux[uid].Value(Delta) = (float) [-1.0f, +1.0f]
+Flux
+   ├─── uid: <uint>
+   ├─── Type: <int> (-1) or (+1)
+   ├─── Value: <float> [-1.0f, +1.0f]
+   └─── Stack: <float[]>
 ```
 ### Opérateurs de Flux
+> **Streams Operators**
+
 _Réduction de 2 Flux vers 1_
   
 Les Opérateurs de Flux sont l' **Addition [+]**, la **Soustraction [-]** et le **Différenciel [/]**.
   
 Soit **A**, **B** deux **Flux** et **C** leur **Résultante**.
 ```
+Flux A, B, C
+
 C = A + B
 C = A - B, C = B - A
 C = A / B, C = B / A
 ```
 ## Tampons
+> **Buffers**
+  
 Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Blocks Field**.
   
-Soit **A** et **B**, deux ensembles de **Blocks Field**.
+Soit **A** et **B**, deux ensembles d'**Espaces Blocks-Field**.
+
+Les Espaces A et B se superposent.
+
 ### Commutatif et non-Commutatif
 * Commutatif: **A + B = B + A**
 * non-Commutatif: **A - B != B - A** et **A / B != B / A**
 
 ### Opérateurs Booléens
+> **Booleans**
+  
 Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * A **union** B = (A + B) = (B + A)
 * A **inter** B = (A - B) + (B - A)
@@ -44,6 +56,8 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * B **sans** A = (B - A)
 ***
 # Les Configuration Polarisées
+> **Polarized Configuration**
+
 ## Types d'Interactions, Règles
 * **Classique**: _Magnétisme ou Similitude_
    
@@ -51,6 +65,8 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
   
  * **Run-away**: _mode a, b, c, d_
 ### Classique
+> **Classic**
+  
 **2 Configurations**
 <html>
   <table>
