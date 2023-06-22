@@ -54,11 +54,55 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 * A **inter** B = (A - B) + (B - A)
 * A **sans** B = (A - B)
 * B **sans** A = (B - A)
-***
+##
+# L'Espace des Champs
+> **Space Field**
+  
+L'Espace des Champs est construit avec des Blocks-Field.
+
+## Les Signaux
+* Les **Signaux** d'Éntrées sont les **Particules**.
+* Les **Signaux** de Sortie sont les **Distributions aux Champs Connexes**.
+### Transversale
+Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
+## La Particule
+Un Particule née d'un Flux e attiré par un autre Flux (Prédéterminé).
+
+* Un identifiant unique **uid**
+* * Vient avec une **Polarité (+)** ou **(-)**.
+* * Un valeur **Charge**.
+* * Et une **Configuration Polarisée**.
+
+```
+Particle
+   ├─── uid: (uint)
+   ├─── Polarité: (bool) // True:+1, False:-1
+   ├─── Charge: (float) [-1.0f, +1.0f]
+   └─── ConfigIndex: de (1 à 6)
+
+Particles[uid] = {uid, (Polarité), Charge, [Configuration Polarisée]}
+```
+**Les Particules** n'acquièrent une Position et une Vitesse que dans **l'Espace** des **Blocks-Field**.
+
+## Les Champs de Blocs, Blocks-Field
+### Profondeur de Process
+* Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues des Flux.
+* Les Blocks-Field engendre des paramètres **Topologique** aux Particules.
+```
+Block
+   ├─── uid: <uint>
+   ├─── Particles: <Particle[]>
+   └─── Cinetics: <Cinetic[]>
+```
+
 # Les Configuration Polarisées
-> **Polarized Configuration**
+> **Polarized Configurations**
 
 ## Types d'Interactions, Règles
+### Attraction et Répulsion
+> **Attract and Repulse**
+  
+**Attraction** et **Répulsion** sont les deux actions possibles sur une **Particule** dans son Champs (ensemble de **Block-Field**).
 * **Classique**: _Magnétisme ou Similitude_
    
 **OU**
@@ -102,6 +146,8 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 </html>
 
 ### Run-away
+> **Run-away**
+  
 **4 Configurations**
 <html>
   <table>
@@ -151,41 +197,7 @@ Les Opérateurs de **Tampon** sont **union**, **inter** et **sans**.
 </html>
 
 ***
-# L'Espace des Champs
-## Les Signaux
-* Les **Signaux** d'Éntrées sont les **Particules**.
-* Les **Signaux** de Sortie sont les **Distributions aux Champs Connexes**.
-### Transversale
-Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
-## La Particule
-Un Particule née d'un Flux e attiré par un autre Flux (Prédéterminé).
 
-* Un identifiant unique **uid**
-* * Vient avec une **Polarité (+)** ou **(-)**.
-* * Un valeur **Charge**.
-* * Et une **Configuration Polarisée**.
-
-```
-Particle
-   ├─── uid: (uint)
-   ├─── Polarité: (bool) // True:+1, False:-1
-   ├─── Charge: (float) [-1.0f, +1.0f]
-   └─── ConfigIndex: de (1 à 6)
-
-Particles[uid] = {uid, (Polarité), Charge, [Configuration Polarisée]}
-```
-**Les Particules** n'acquièrent une Position et une Vitesse que dans **l'Espace** des **Blocks-Field**.
-
-## Les Champs de Blocs, Blocks-Field
-### Profondeur de Process
-* Les Blocks-Field contiennent des Blocs qui contiennent des Particules, issues des Flux.
-* Les Blocks-Field engendre des paramètres **Topologique** aux Particules.
-```
-Block
-   ├─── uid: <uint>
-   ├─── Particles: <Particle[]>
-   └─── Cinetics: <Cinetic[]>
-```
 
 
 ***
