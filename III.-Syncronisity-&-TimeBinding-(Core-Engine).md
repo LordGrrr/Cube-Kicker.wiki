@@ -78,12 +78,13 @@ Un Particule née d'un Flux (-1) et se dirige vers un Flux (+1) .
 
 ```
 Particle
-   ├─── uid: (uint)
-   ├─── Polarité: (bool) // True:+1, False:-1
-   ├─── Charge: (float) [-1.0f, +1.0f]
-   └─── ConfigIndex: de (1 à 6)
-
-Particles[uid] = {uid, (Polarité), Charge, [Configuration Polarisée]}
+   ├─── uid: <uint>
+   └─── Flux
+   │      ├─── (-1): <Flux.uid>
+   │      └─── (+1): <Flux.uid>
+   ├─── Polarité: <polarity>
+   │      └─── Config_Index: de (1 à 6)
+   └─── Charge: <float> [-1.0f, +1.0f]
 ```
 **Les Particules** n'acquièrent une Position et une Vitesse que dans **l'Espace** des **Blocks-Field**.
 ## La Couche Kinétique
