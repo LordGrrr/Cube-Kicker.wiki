@@ -1,4 +1,3 @@
-# 
 ```
 Les Polarités:
 + et -
