@@ -1,1 +1,22 @@
-# les Porteuses de Synchronicité
+# 
+```
+Les Polarités:
++ et -
+
+Les Porteuses de Synchronicité:
+(++)(++)
+(--)(--)
+
+Les Isoméres
+(+-) et (-+)
+
+Les flux
+Entrée (+)
+Sortie (-)
+
+Les Géométries:
+(+++)
+(---)
+(+-+)
+(-+-)
+```
