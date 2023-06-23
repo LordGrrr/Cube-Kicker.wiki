@@ -28,11 +28,36 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * From Time of the Real (thinking) to Real-Time (automated).
 * No tutorial, no predetermination purpose.
 * Un apprentissage par le cœur (comprendre par Curiosité). Apprendre en s'amusant seul et à plusieurs (active-filters sharing).Par le cœur, agrégateur de saveur.
-
-***
+  
 **Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**
   
 **Le Joueur Construit son Cheminement Manuellement et Apprend à Gérer son A.P.A.**
+***
+## Spirit / inspiration:
+* [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
+* [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
+* [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
+* [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
+* [`Isaac Asimov`](https://en.wikipedia.org/wiki/Isaac_Asimov)
+* [`Arthur C. Clarke`](https://en.wikipedia.org/wiki/Arthur_C._Clarke)
+* [`Alan TURING`](https://en.wikipedia.org/wiki/Alan_Turing)
+###
+
+* [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=nws&sa=X&ved=2ahUKEwjEhcWUqcT_AhUcVKQEHXogAlYQ0pQJegQICBAB&biw=1020&bih=653&dpr=1)
+* [`PlayGround`](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
+* [www.inter-zone.org](https://www.inter-zone.org/)
+###
+> _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
+  
+>  _"Je vous ai compris!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
+  
+[Charles de Gaulle dit _le Général_](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
+###
+> _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
+  
+[Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
+###
+
 ***
 # A.P.A.
 _**A**utomated **P**ilot **A**ssistant_
@@ -63,31 +88,6 @@ La **Configuration** des Opérateurs fonctionnels est  **Régulé** par les Para
 ### Les Parenthèses
 
 ***
-***
-## Spirit / inspiration:
-* [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
-* [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
-* [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
-* [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
-* [`Isaac Asimov`](https://en.wikipedia.org/wiki/Isaac_Asimov)
-* [`Arthur C. Clarke`](https://en.wikipedia.org/wiki/Arthur_C._Clarke)
-* [`Alan TURING`](https://en.wikipedia.org/wiki/Alan_Turing)
-###
-
-* [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=nws&sa=X&ved=2ahUKEwjEhcWUqcT_AhUcVKQEHXogAlYQ0pQJegQICBAB&biw=1020&bih=653&dpr=1)
-* [`PlayGround`](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
-* [www.inter-zone.org](https://www.inter-zone.org/)
-###
-> _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
-  
->  _"Je vous ai compris!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
-  
-[Charles de Gaulle dit _le Général_](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
-###
-> _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
-  
-[Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
-###
 
 ***
 # Organisation Pédagogique
