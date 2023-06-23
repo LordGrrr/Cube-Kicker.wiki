@@ -18,13 +18,13 @@ Les Couples:
 232: [(--)(++)(--)][(++)(--)(++)] Couple contenant 3 éléments de 2 élément chacun.
 233: [(+-+)(+-+)(+-+)][(+-+)(+-+)(+-+)] Couple contenant 3 éléments de 3 élément chacun.
 
-Les Trouple:
+Les Trouples:
 13: (+++) Élément contenant 3 éléments.
 31: [(+)(+)(+)] Trouple contenant 3 éléments de 1 élément chacun.
 32: [(--)(++)(+-)] Trouple contenant 3 éléments de 2 éléments chacun.
 33: [(-+-)(+-+)(-+-)] Trouple contenant 3 éléments de 3 éléments chacun.
 311: {[(+)]}{[(+)]}{[(+)]} Trouple contenant 3 éléments de 1 élément chacun.
-312: {[(--)]}{[(++)]}{[(+-)]} Trouple contenant 3 éléments de 2 éléments chacun.
+312: {[(--)]}{[(++)]}{[(--)]} Trouple contenant 3 éléments de 2 éléments chacun.
 313: {[(---)]}{[(+++)]}{[(+-+)]} Trouple contenant 3 éléments de 3 éléments chacun.
 321: {[(-)(-)]}{[(+)(+)]}{[(+)(+)]} Trouple contenant 2 éléments de 1 élément chacun.
 322: {[(--)(--)]}{[(++)(++)]}{[(++)(++)]} Trouple contenant 2 éléments de 2 éléments chacun.
