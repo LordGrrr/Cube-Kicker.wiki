@@ -1,69 +1,35 @@
 Les distances spatiales (liaisons) augmentes et les distances temporelles (durées) diminuées.
 ```
-[x] éléments contenant (y) éléments contenant z éléments.
-
-0 is a Stream
+Look and Say
 
 Les Polarités:
-1: (+)
-1: (-)
+11: (+) Élément contenant 1 élément.
+11: (-) Élément contenant 1 élément.
 
-Les Couples Symétriques:
-21: (+)(+)
-21: (-)(-)
-22: (++)(++)
-22: (--)(--)
-22: (+-)(+-)
-23: (+++)(+++)
-23: (+-+)(+-+)
-23: (-+-)(-+-)
-23: (---)(---)
+Les Couples:
+12: (--) Élément contenant 2 éléments chacun.
+21: [(+)(+)] Couple contenant de 1 élément chacun.
+22: [(++)(++)] Couple contenant 2 éléments chacun.
+23: [(+++)(+++)] Couple contenant 3 élément chacun.
+221: [(+)(+)][(+)(+)] Couple contenant 2 éléments de 1 élément chacun.
+222: [(--)(--)][(++)(++)] Couple contenant 2 éléments de 2 éléments chacun.
+223: [(-+-)(-+-)][(+-+)(+-+)] Couple contenant 2 éléments de 3 éléments chacun.
+231: [(+)(+)(+)][(+)(+)(+)] Couple contenant 3 éléments de 1 élément chacun.
+232: [(--)(++)(--)][(++)(--)(++)] Couple contenant 3 éléments de 2 élément chacun.
+233: [(+-+)(+-+)(+-+)][(+-+)(+-+)(+-+)] Couple contenant 3 éléments de 3 élément chacun.
 
-Les Couples avec Porteuse(s):
-201: (+)0(+)
-201: (-)0(-)
-202: (++)0(++)
-202: (+-)0(+-)
-202: (--)0(--)
-203: (+++)0(+++)
-203: (+-+)0(+-+)
-203: (-+-)0(-+-)
-203: (---)0(---)
-
-201: (+)0(+)
-202: (++)0(++)
-2022: [(++)(++)]0[(++)(++)]
-2202: [(++)0(++)][(++)0(++)]
-20202: [(--)0(--)]0[(--)0(--)]
-2032: [(++)(--)(++)]0[(++)(--)(++)] 
-2302: [(--)0(++)0(--)][(--)0(++)0(--)]
-20302: [(--)0(++)0(--)]0[(--)0(++)0(--)]
-
-
-Les Isomères:
-12: (+-) = (-+) 
-22: [(+-)(+-)] 
-222: [(--)(--)][(++)(++)] 
-222: [(++)(++)][(--)(--)]
-222: [(+-)(+-)][(+-)(+-)]
-223: [(-+-)(-+-)][(+-+)(+-+)]
-223: [(+-+)(+-+)][(-+-)(-+-)]
-
-Les Géométries:
-3: (+++) stable
-3: (---) stable
-3: (+-+)
-3: (-+-)
-
-Géométries symétriques:
-23: [(+++)(+++)] stable
-23: [(---)(---)] stable
-23: [(+-+)(+-+)]
-23: [(-+-)(-+-)] 
-33: [(+++)(+++)(+++)] stable
-33: [(---)(---)(---)] stable
-33: [(-+-)(-+-)(-+-)]
-33: [(+-+)(+-+)(+-+)]
+Les Trouple:
+13: (+++) Élément contenant 3 éléments.
+31: [(+)(+)(+)] Trouple contenant 3 éléments de 1 élément chacun.
+32: [(--)(++)(+-)] Trouple contenant 3 éléments de 2 éléments chacun.
+33: [(-+-)(+-+)(-+-)] Trouple contenant 3 éléments de 3 éléments chacun.
+311: {[(+)]}{[(+)]}{[(+)]} Trouple contenant 3 éléments de 1 élément chacun.
+312: {[(--)]}{[(++)]}{[(+-)]} Trouple contenant 3 éléments de 2 éléments chacun.
+313: {[(---)]}{[(+++)]}{[(+-+)]} Trouple contenant 3 éléments de 3 éléments chacun.
+321: {[(-)(-)]}{[(+)(+)]}{[(+)(+)]} Trouple contenant 2 éléments de 1 élément chacun.
+322: {[(--)(--)]}{[(++)(++)]}{[(++)(++)]} Trouple contenant 2 éléments de 2 éléments chacun.
+323: {[(---)(---)]}{[(+++)(+++)]}{[(+-+)(+-+)]} Trouple contenant 2 éléments de 3 éléments chacun.
+333: {[(+-+)(+-+)(+-+)][(+-+)(+-+)(+-+)][(+-+)(+-+)(+-+)]} Trouple contenant 3 éléments de 3 élément chacun.
 
 
 ```
