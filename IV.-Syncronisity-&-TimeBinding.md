@@ -1,4 +1,6 @@
 ```
+Les distances spatiales augmentes et les distances temporelles diminués.
+
 Les Polarités:
 + et -
 
