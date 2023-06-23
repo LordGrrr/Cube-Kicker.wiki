@@ -13,17 +13,17 @@ _**Les rêves sont porteur de réel.** ([cf. Gaston BACHELARD](https://fr.wikipe
 Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
   
 > * _**"What is a Natural Number?"**_
-> * A Natural Number is a `thing`.
+> * A Natural Number is a indivisible quantityand/or value.
   
-> * _**"What is nothing?"**_
-> * No-_thing_ is everything except a specific-`thing`.
+> * _**"What is non-thing?"**_
+> * Non-thing is everything except the specific-thing.
 ### Unity interface type preview:
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
 * Ton tube: https://fb.watch/kQhSwhuo8S/
 * _(oops! dyslexia detected)_ [Bonus](https://youtu.be/J0objyJ6628)
 
 ### Concept Game
-* De temps du Réel (réflexion) à temps-Réel (automatisé).
+* From Time of the Real (thinking) to Real-Time (automated).
 * No tutorial, no predetermination purpose.
 * Un apprentissage par le cœur (comprendre par Curiosité). Apprendre en s'amusant seul et à plusieurs (active-filters sharing).Par le cœur, agrégateur de saveur.
 
@@ -37,7 +37,6 @@ _**A**utomated **P**ilot **A**ssistant_
   
 _**A**ssistant **P**ilote **A**utomatisé_
 
-# Topologie
 ## Vecteurs
 ### Vecteurs d'Entrée
 ### Vecteurs de Sortie
