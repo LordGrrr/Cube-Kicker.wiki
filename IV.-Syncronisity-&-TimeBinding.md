@@ -10,7 +10,7 @@ Les Porteuses de Synchronicité:
 
 Les Isoméres:
 (+-) et (-+)
-[(+-)(-+)][(-+)(+-)]
+[(+-)(-+)] et [(-+)(+-)]
 
 Les flux:
 Entrée
@@ -23,8 +23,8 @@ Sortie
 Les Géométries:
 (+++) stable
 (---) stable
-(+-+)
-(-+-)
+(+-+) > [(++)(-)]
+(-+-) > [(--)(+)]
 
 Géométries symétriques:
 [(+++)(+++)] stable
