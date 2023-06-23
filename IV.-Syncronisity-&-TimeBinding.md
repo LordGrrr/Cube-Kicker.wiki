@@ -13,11 +13,9 @@ Les Isoméres:
 [(+-)(-+)] et [(-+)(+-)]
 
 Les flux:
-Entrée
-(+)
+Entrée (+)
 [(+)(+)]
-Sortie
-(-)
+Sortie (-)
 [(-)(-)]
 
 Les Géométries:
