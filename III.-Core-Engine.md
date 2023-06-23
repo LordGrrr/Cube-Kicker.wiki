@@ -7,7 +7,7 @@ Psyché s'occupe de la mise en relation.
 ***
 
 # Datagramme d'un Flux
-> **Stream Datagram**
+> **Streamed Datagram**
 ```
 Datagram
    ├─── uid: <uniqueID>
@@ -42,7 +42,8 @@ L'ensemble de **tous** les **Datagrammes** représentent l'état **Actuel** du S
 > **Streams**
   
 Les **Flux** transportent les signaux d'**Entrée** vers la **Sortie** et non de valeur qu'à l'instant T.
-
+  
+Les flux possèdent une pile (Stack)
 ```
 Stream
   ├─── uid: <uint>
