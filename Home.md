@@ -2,10 +2,12 @@
 
 Cube-Kicker is an **OpenSource** project where you take what you want in it and do your own seed else where.
 ***
-_"Nous fonctionnons sur nos invariants (non-conscient) qui se présentent à nous comme des certitudes (structures conscientes) afin de parfaire notre observation de l'instant (Résultante)."_
+_"Nous fonctionnons sur nos invariants (non-conscient ou acquis) qui se présentent à nous comme des certitudes (structures conscientes) ou bien des croyances (remise en cause) afin de parfaire notre observation de l'instant (Résultante)."_
 
+***  
+_**Les rêves sont porteur de réel.**_
   
-_**Les rêves sont porteur de réel.** ([cf. Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard))_
+[cf. Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard)
 ***
 **DISCLAMER/WARNING:**
 **Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
