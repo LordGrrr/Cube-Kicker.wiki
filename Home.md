@@ -4,10 +4,6 @@ Cube-Kicker is an **OpenSource** project where you take what you want in it and 
 ***
 _"Nous fonctionnons sur nos invariants (non-conscient ou acquis) qui se présentent à nous comme des certitudes (structures conscientes) ou bien des croyances (remise en cause) afin de parfaire notre observation de l'instant (Résultante)."_
 
-***  
-_**Les rêves sont porteur de réel.**_
-  
-[cf. Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard)
 ***
 **DISCLAMER/WARNING:**
 **Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
@@ -57,23 +53,27 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
   
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ###
-
+> _"Les rêves sont porteur de réel."_
+  
+[cf. Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard)
 ***
 # A.P.A.
 _**A**utomated **P**ilot **A**ssistant_
   
 _**A**ssistant **P**ilote **A**utomatisé_
 
-## Vecteurs
+# Streams
+## Stream Sensoriel
 ### Vecteurs d'Entrée
+## Stream fonctionnel
+Ou Stream moteur
 ### Vecteurs de Sortie
-### Domaine Différenciel
-## Rémanence
-### Inertie et Trame
+
+
 
 # Contrôle du Stream
-## Les Opérateurs fonctionnels (_Bricks, Build_)
-### Union, Inter et Sans
+## Les Opérateurs fonctionnels
+### Union, Inter, Sans et Différenciel
 * _**Union**_ et _**Inter**_ sont des Opérateurs Commutatifs.
 > A union B = B union A, A inter B = B inter A.
 * _**Sans**_ est un Opérateur non-Commutatif.
