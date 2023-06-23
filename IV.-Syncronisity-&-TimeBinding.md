@@ -7,10 +7,10 @@ Les Porteuses de Synchronicité:
 (++)(++)
 (--)(--)
 
-Les Isoméres
+Les Isoméres:
 (+-) et (-+)
 
-Les flux
+Les flux:
 Entrée (+)
 Sortie (-)
 
