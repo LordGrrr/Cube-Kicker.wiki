@@ -12,20 +12,25 @@ Psyché s'occupe de la mise en relation.
 Datagram
    ├─── uid: <uniqueID>
    ├─── Stream ID: <Stream.uid>
-   ├─── data <float>: /* OUPTUT */
-   │     ├─── a = <float> [-1.0f, +1.0f]
-   │     ├─── b = <float> [-1.0f, +1.0f]
-   │     ├─── c = <float> [-1.0f, +1.0f]
-   │     └─── d = <float> [-1.0f, +1.0f]
-   └─── data <virtual> /* INPUT */
-         ├─── a = <Datagram.uid>
-         │    └── data channel
-         ├─── b = <Datagram.uid>
-         │    └── data channel
-         ├─── c = <Datagram.uid>
-         │    └── data channel
-         └─── d = <Datagram.data.d>
-              └── data channel
+   └─── Data
+         ├─── Channels: /* OUPTUT */
+         │     ├─── a = <float> [-1.0f, +1.0f]
+         │     ├─── b = <float> [-1.0f, +1.0f]
+         │     ├─── c = <float> [-1.0f, +1.0f]
+         │     └─── d = <float> [-1.0f, +1.0f]
+         └─── data <virtual> /* INPUT */
+               ├─── a 
+               │    ├── <Datagram.uid>
+               │    └── data channel
+               ├─── b
+               │    ├── <Datagram.uid>
+               │    └── data channel
+               ├─── c
+               │    ├── <Datagram.uid>
+               │    └── data channel
+               └─── d
+                    ├── <Datagram.uid>
+                    └── data channel
 ```
 ## État Réel du Système
 > **Real-State**
