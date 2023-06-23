@@ -64,14 +64,13 @@ _**A**ssistant **P**ilote **A**utomatisé_
 
 # Streams
 ## Stream Sensoriel
+> Stream passif
 ### Vecteurs d'Entrée
 ## Stream fonctionnel
-Ou Stream moteur
+> Stream moteur
 ### Vecteurs de Sortie
 
 
-
-# Contrôle du Stream
 ## Les Opérateurs fonctionnels
 ### Union, Inter, Sans et Différenciel
 * _**Union**_ et _**Inter**_ sont des Opérateurs Commutatifs.
