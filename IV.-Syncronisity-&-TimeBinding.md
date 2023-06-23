@@ -1,6 +1,6 @@
 Les distances spatiales augmentes et les distances temporelles diminuées.
 ```
-1 11 2 21 22 3 31 32 33 4 41 42 43 44 5 51 52 63 54 55...
+1 11 2 21 22 3 31 32 33 4 41 42 43 44 5 51 52 53 54 55...
 
 Les Polarités:
 + et -
