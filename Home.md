@@ -11,7 +11,7 @@ _"Nous fonctionnons sur nos invariants (non-conscient ou acquis) qui se présent
 Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
   
 > * _**"What is a Natural Number?"**_
-> * A Natural Number is a indivisible quantityand/or value.
+> * A Natural Number is a indivisible quantity and/or value.
   
 > * _**"What is non-thing?"**_
 > * Non-thing is everything except the specific-thing.
@@ -61,7 +61,8 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 _**A**utomated **P**ilot **A**ssistant_
   
 _**A**ssistant **P**ilote **A**utomatisé_
-
+  
+L'A.P.A. est l'interface entre le joueur et le Core-Engine
 # Streams
 ## Stream Sensoriel
 > Stream passif
