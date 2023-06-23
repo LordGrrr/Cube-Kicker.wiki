@@ -6,17 +6,36 @@ Les Polarités:
 Les Porteuses de Synchronicité:
 (++)(++)
 (--)(--)
+[(++)(++)][(++)(++)]
+[(--)(--)][(--)(--)]
 
 Les Isoméres:
 (+-) et (-+)
+[(+-)(-+)][(-+)(+-)]
 
 Les flux:
-Entrée (+)
-Sortie (-)
+Entrée
+(+)
+[(+)(+)]
+Sortie
+(-)
+[(-)(-)]
 
 Les Géométries:
 (+++)
 (---)
 (+-+)
 (-+-)
+
+Géométries symétriques:
+[(+++)(+++)]
+[(---)(---)]
+[(+-+)(+-+)]
+[(-+-)(-+-)]
+
+Géométries asymétriques:
+[(+-+)(-+-)]
+[(-+-)(+-+)]
+
+
 ```
