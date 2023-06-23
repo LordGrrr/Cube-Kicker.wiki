@@ -19,7 +19,8 @@ Les Porteuses de Synchronicité:
 Les Isoméres:
 (+-) et (-+)
 [(+-)(-+)] et [(-+)(+-)]
-[
+[(--)(--)][(++)(++)]
+[(-+-)(-+-)][(+-+)(+-+)]
 
 Les flux:
 Entrée
