@@ -139,4 +139,4 @@ Cervelle Fondue ayant trop abusé des amphétamines combinées au MDMA et étant
 Le Schnouffé règle ses problèmes relationnels à coup d'ecstasy, et devient une horreur humaine en vieillissant.
 ***
 ### Freaks (fr) [Néologisme][Argo]
-Individu en ayant pris plein la tronche chimiquement, culturellement et affectivement, qui fini par trouvé son équilibre unicitaire dans sa chair.
+Individu en ayant pris plein la tronche chimiquement, culturellement et affectivement, qui fini par trouvé son équilibre unicitaire dans sa chair et à la longue.
