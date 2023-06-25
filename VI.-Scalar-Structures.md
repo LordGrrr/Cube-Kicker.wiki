@@ -10,7 +10,7 @@ Seed (11)
             └─ Element 1/1
                  └─ ... 1/1
 
-Example of a (12) structure (alias Fibonacci): 
+Example of a (12) structure (Fibonacci): 
 Seed (12)
   └─ Element 1/1
        ├─ Element 1/2
