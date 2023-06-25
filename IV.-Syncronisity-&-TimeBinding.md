@@ -13,9 +13,8 @@ Monopôles:
 12: (--) Élément contenant 2 éléments.
 12: (++) Élément contenant 2 éléments.
 12: (-+) Élément contenant 2 éléments.
-12: (+-) Élément contenant 2 éléments.
-Les Couples:
 
+Les Couples:
 21: [(+)(+)] Couple contenant de 1 élément chacun.
 22: [(++)(++)] Couple contenant 2 éléments chacun.
 23: [(+++)(+++)] Couple contenant 3 élément chacun.
