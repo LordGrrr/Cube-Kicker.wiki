@@ -14,25 +14,23 @@
 **Input logical gates: `Yand` `Yor` and `INV` (going to base n)**
 
 ###
-temp: Where Xand (`XnOR`) makes the bridge between classic and now, between CPU and GPU.
-###
-_"When coding, the use of `NOT` is very frequent. A developer manage easily its behavior but throw the hardware towards the user, this shift can't be difficult to perceive."_
+ Xand (`XnOR`) makes the bridge between CPU and GPU.
 
 ### Function slots are:
 * Associative for integration to the Core-engine state.
-* Dissociative for analyzes (representation) and to be apply (`OR NOT`) on the fitting function (Time-Binding).
+* Dissociative for analyzes (representation) and to be apply with the fitting function (Time-Binding).
 ***
 Associative Mode: 10 possible combinations for level 2:
-* `1 thing  + 1 thing  => 1 thing  ` OneShot `XnOR Manual`
-* `1 thing  + 1 thing  => 2 things ` Addition
-* `2 things + 1 thing  => 1 things ` Free
-* `1 thing  + 2 things => 1 thing  ` Free
-* `2 things + 1 thing  => 3 things ` Addition
-* `1 thing  + 2 things => 3 things ` Addition
-* `2 things + 2 things => 1  thing ` OneShot `XnOR Auto`
-* `2 things + 2 things => 2  things` Free
-* `2 things + 2 things => 3  things` Free
-* `2 things + 2 things => 4  things` Addition
+* `1 + 1 => 1 ` OneShot `XnOR Manual`
+* `1 + 1 => 2 ` Addition
+* `2 + 1 => 1 ` Free
+* `1 + 2 => 1 ` Free
+* `2 + 1 => 3 ` Addition
+* `1 + 2 => 3 ` Addition
+* `2 + 2 => 1  ` OneShot `XnOR Auto`
+* `2 + 2 => 2  ` Free
+* `2 + 2 => 3  ` Free
+* `2 + 2 => 4  ` Addition
 
 
 ***
