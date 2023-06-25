@@ -40,26 +40,26 @@ Associative Mode: 10 possible combinations for level 2:
 
 
 ***
-Dissociative Mode: 4 possible combinations (relative to [ABCD]) for all levels:
-* `0! => FirstShot`
-* ` 1! + 1!  => 2 things`
-* `(1  + 1)! => 2 things`
-* ` 2! + 2!  => 4 things`
-* `(2  + 2)! => 24 things`
 
-## [13] Séquentiel
-* 1 + 3 = 4
-## [42 - 24] Parallèle, Stream
+
+## Parallèle, Stream
 * 2 * 2 = 4 `semi-automatique`
 * 2 + 2 = 4 `manuel`
 * 2² = 4 `automatique`
 
-* A:[What_ever] B:[*] C:[(-1)] D:[=] E:[mon_cul]. Sous entendu C = A:[(] B:[-] C:[] D:[)] | Oops, pas de résultante [E]! C contient donc un sous-canvas.
+##
+Dissociative Mode: 4 possible combinations (relative to [ABCD]) for all levels:
+* `0! => FirstShot`
+* ` 1! + 1!  => 2 `
+* `(1  + 1)! => 2 `
+* ` 2! + 2!  => 4 `
+* `(2  + 2)! => 24 `
+
 ## Opérateurs Arithmétique:
 ### Plus [+] et Moins [-]
 ## Opérateurs de Flux
 
-1. **22 seed** _carrier wave_ [(John Conway Look 'n' Say)](https://en.wikipedia.org/wiki/Look-and-say_sequence)
+1. **22 seed** _carrier wave_ 
 2. **OneShot**
 3. **aSync**
 4. **dSync** `OR NOT` (Conditional state before integration is the last chance before not editable. _Principle of causality_) `WITH OR WITHOUT` active-filter because bugs can occur `SHIT HAPPENS`.
