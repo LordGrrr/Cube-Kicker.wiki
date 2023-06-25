@@ -9,8 +9,13 @@ Les Polarités:
 11: (+) Élément contenant 1 élément.
 11: (-) Élément contenant 1 élément.
 
+Monopôles:
+12: (--) Élément contenant 2 éléments.
+12: (++) Élément contenant 2 éléments.
+12: (-+) Élément contenant 2 éléments.
+12: (+-) Élément contenant 2 éléments.
 Les Couples:
-12: (--) Élément contenant 2 éléments chacun.
+
 21: [(+)(+)] Couple contenant de 1 élément chacun.
 22: [(++)(++)] Couple contenant 2 éléments chacun.
 23: [(+++)(+++)] Couple contenant 3 élément chacun.
