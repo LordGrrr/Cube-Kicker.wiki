@@ -48,6 +48,8 @@ Dissociative Mode: 4 possible combinations (relative to [ABCD]) for all levels:
 * `(1  + 1)! => 2 `
 * ` 2! + 2!  => 4 `
 * `(2  + 2)! => 24 `
+* `3!  + 3! => 12 `
+* `(3  + 3)! => 720`
 
 ## Opérateurs Arithmétique:
 ### Plus [+] et Moins [-]
