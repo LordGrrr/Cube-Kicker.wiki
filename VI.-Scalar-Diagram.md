@@ -1,3 +1,5 @@
+# Structures Holographiques
+Structure se répétant dans la construction, dans  l'écriture.
 ```
 (number):Iteration code
 
@@ -43,38 +45,38 @@ Seed 0
 Example of a (42) structure: 
 Seed 0
   ├─ Element 1/4
-  │    ├─ Element 1/2
+  │    ├─ Element 1/4
   │    │    ├─ Element 1/4
   │    │    ├─ Element 2/4
   │    │    ├─ Element 3/4
   │    │    └─ Element 4/4
-  │    └─ Element 2/2
+  │    ├─ Element 1/4
+  │    │    ├─ Element 1/2
+  │    │    └─ Element 2/2
+  │    ├─ Element 3/4
+  │    │    ├─ Element 1/2
+  │    │    └─ Element 2/2
+  │    └─ Element 4/4
   │         ├─ Element 1/2
   │         └─ Element 2/2
   ├─ Element 2/4
   │    ├─ Element 1/2
-  │    │    ├─ Element 1/4
-  │    │    ├─ Element 2/4
-  │    │    ├─ Element 3/4
-  │    │    └─ Element 4/4
+  │    │    ├─ Element 1/2
+  │    │    └─ Element 2/2
   │    └─ Element 2/2
   │         ├─ Element 1/2
   │         └─ Element 2/2
   ├─ Element 3/4
   │    ├─ Element 1/2
-  │    │    ├─ Element 1/4
-  │    │    ├─ Element 2/4
-  │    │    ├─ Element 3/4
-  │    │    └─ Element 4/4
+  │    │    ├─ Element 2/2
+  │    │    └─ Element 2/2
   │    └─ Element 2/2
   │         ├─ Element 1/2
   │         └─ Element 2/2
   └─ Element 4/4
        ├─ Element 1/2
-       │    ├─ Element 1/4
-       │    ├─ Element 2/4
-       │    ├─ Element 3/4
-       │    └─ Element 4/4
+       │    ├─ Element 1/2
+       │    └─ Element 2/2
        └─ Element 2/2
             ├─ Element 1/2
             └─ Element 2/2
