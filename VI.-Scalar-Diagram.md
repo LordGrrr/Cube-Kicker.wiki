@@ -1,5 +1,5 @@
 # Structures Holographiques
-Structure se répétant dans la construction, dans  l'écriture.
+Structure se répétant dans la construction, dans  l'écriture indépendamment de l'échelle.
 ```
 (number):Iteration code
 
