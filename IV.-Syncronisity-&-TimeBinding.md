@@ -1,4 +1,7 @@
 Les distances spatiales (liaisons) augmentes et les distances temporelles (durées) diminuées.
+## Time-Linking et Time-Binding, 
+> **Time-Linking** passe par le cheminement de _Conscience_ et **Time-Binding** est assuré par la _Physiologie_.
+***
 ```
 Look and Say
 
