@@ -53,12 +53,16 @@ The A.P.A. is the interface between the Human and the computer.
 * Qui **nourrissent** la pensée.
 
 ## Inspiration
-* [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=nws&sa=X&ved=2ahUKEwjEhcWUqcT_AhUcVKQEHXogAlYQ0pQJegQICBAB&biw=1020&bih=653&dpr=1)
+* [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=isch)
 * [www.inter-zone.org](https://www.inter-zone.org/)
 ##
 > _human knowledge of the world is limited both by the human nervous system and the languages humans have developed, and thus no one can have direct access to reality, given that the most we can know is that which is filtered through the brain's responses to reality_
 
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
+##
+> _L'avenir, tu n'as pas à le prévoir, mais à le permettre._
+  
+[Antoine de Saint Exupéry](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
 ##
 > _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
   
