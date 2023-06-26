@@ -1,5 +1,5 @@
 # Structures Holographiques
-### Structures repeating in the construction and in the scales
+### Holographic Structures
 ```
 #: digit number
 (##):Iteration code
@@ -337,5 +337,5 @@ Seed (42)
                  ├─ ... 1/2
                  └─ ... 2/2
 ```
-# Structures Holomorphiques
+# Holomorphic Structures
 ### Structures combining several different holographic structures.
