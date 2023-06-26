@@ -4,10 +4,7 @@
 _"We operate on our invariants (unconscious and acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
 **Laurent Beysson**
-
 ***
-**DISCLAMER/WARNING:**
-**Ce jeu n'est pas un jeu sur le cyclimse et requière un minimum d'âge mental of 7 years old.**
 # Welcome to the Cube-Kicker wiki!
 Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
   
@@ -15,7 +12,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 > * A Natural Number is a indivisible quantity and/or value.
   
 > * _**"Why dealing only with Natural Numbers?"**_
-> * Because the interface wants to be as intuitive into complexity constructions as WYSIWYG.
+> * Because the interface wants to be as WYSIWYG as intuitive into complexity constructions.
 ### Unity preview of boot interface type
 * Facebook: https://youtu.be/OvcM6eW4V0w
 * YouTube: https://fb.watch/kQhSwhuo8S/
