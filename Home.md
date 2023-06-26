@@ -1,6 +1,5 @@
 **WIKI UNDER CONSTRUCTION (fr/en mixed)**
 
-Cube-Kicker is an **OpenSource** project where you take what you want in it and do your own seed else where.
 ***
 _"Nous fonctionnons sur nos invariants (non-conscient ou acquis) qui se présentent à nous comme des certitudes (structures conscientes) ou bien des croyances (remise en cause) afin de parfaire notre observation de l'instant (Résultante)."_
 
