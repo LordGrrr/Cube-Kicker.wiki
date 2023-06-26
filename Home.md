@@ -12,8 +12,8 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 > * _**"What is a Natural Number?"**_
 > * A Natural Number is a indivisible quantity and/or value.
   
-> * _**"What is non-thing?"**_
-> * Non-thing is everything except the specific-thing.
+> * _**"Why dealing only with Natural Numbers?"**_
+> * Because the interface wants to be as intuitive into complexity constructions as WYSIWYG.
 ### Unity interface type preview:
 * Tête de livre: https://youtu.be/OvcM6eW4V0w
 * Ton tube: https://fb.watch/kQhSwhuo8S/
@@ -28,18 +28,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
   
 **Le Joueur Construit son Cheminement Manuellement et Apprend à Gérer son A.P.A.**
 ***
-## Spirit / inspiration:
-* [`Jean-Pierre PETIT`](https://www.jp-petit.org/) (alias kaiser Bisounours)
-* [`Claude Lévi-Strauss`](https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss)
-* [`Alfred Korzybski`](https://en.wikipedia.org/wiki/Alfred_Korzybski)
-* [`A. E. van Vogt`](https://en.wikipedia.org/wiki/A._E._van_Vogt)
-* [`Isaac Asimov`](https://en.wikipedia.org/wiki/Isaac_Asimov)
-* [`Arthur C. Clarke`](https://en.wikipedia.org/wiki/Arthur_C._Clarke)
-* [`Alan TURING`](https://en.wikipedia.org/wiki/Alan_Turing)
-###
-
 * [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=nws&sa=X&ved=2ahUKEwjEhcWUqcT_AhUcVKQEHXogAlYQ0pQJegQICBAB&biw=1020&bih=653&dpr=1)
-* [`PlayGround`](https://apps.apple.com/us/app/playground-organic-remix/id963753435)
 * [www.inter-zone.org](https://www.inter-zone.org/)
 ###
 > _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
@@ -71,22 +60,7 @@ L'A.P.A. est l'interface entre le joueur et le Core-Engine
 ### Vecteurs de Sortie
 
 
-## Les Opérateurs fonctionnels
-### Union, Inter, Sans et Différenciel
-* _**Union**_ et _**Inter**_ sont des Opérateurs Commutatifs.
-> A union B = B union A, A inter B = B inter A.
-* _**Sans**_ est un Opérateur non-Commutatif.
-> A Sans B != B Sans A
 
-## Les Paramètres fonctionnels (_Sliders_)
-### Monitoring (_APA.Output_)
-La **Configuration** des Opérateurs fonctionnels est  **Régulé** par les Paramètres fonctionnels.
-
-# Manipulation du Stream, _le Canvas_
-## Le Plan de Travail
-### Les Parenthèses
-
-***
 
 ***
 # Organisation Pédagogique
