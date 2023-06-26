@@ -1,6 +1,5 @@
-# Structures Holographiques
-### Holographic Structures
-These structures can easily been applied to a circle or a sphere. Therefor an angular parameter can be added to it.
+## Holographic Structures
+These structures can easily been applied to a circle or a sphere. Therefor an **angular parameter** can be added to it.
 ```
 #: digit number
 (##):Iteration code
@@ -338,6 +337,7 @@ Seed (42)
                  ├─ ... 1/2
                  └─ ... 2/2
 ```
-# Holomorphic Structures
-### Structures combining several different holographic structures.
+## Holomorphic Structures
+Structures combining several different holographic structures.
+  
 _hmmm, I see trees are green and red roses too._
