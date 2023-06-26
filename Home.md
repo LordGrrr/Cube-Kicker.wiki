@@ -35,19 +35,10 @@ Consider creating avatar behaviors as if you were programming a robot as it move
 # A.P.A.
 _**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatisé_
   
+The A.P.A. is the interface between the Human and the computer.
+  
 **The player builds his course manually and learns to manage his A.P.A.**
-# Streams
-## Stream Sensoriel
-> Stream passif
-### Vecteurs d'Entrée
-## Stream fonctionnel
-> Stream moteur
-### Vecteurs de Sortie
 
-
-
-
-***
 # Organisation Pédagogique
 ## Un présent constant dans lequel il y a tous les mouvements
 [Lien vers le projet Escape-Game](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#postulat-ma%C3%AEtre)
