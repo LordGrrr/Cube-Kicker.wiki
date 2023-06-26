@@ -39,7 +39,7 @@ The A.P.A. is the interface between the Human and the computer.
   
 **The player builds his course manually and learns to manage his A.P.A.**
 ##
-## Pedagogical organization
+# Pedagogical organization
 ### A constant present in which there are all the movements
 [Lien vers le projet Escape-Game](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#postulat-ma%C3%AEtre)
 * La première marche c'est la physique (chimie [cf. Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
