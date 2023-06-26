@@ -9,7 +9,7 @@ Seed (11)
             └─ Element 1/1
                  └─ ... 1/1
 
-Seed (12)
+Seed (12) (Fibonacci)
   └─ Element 1/1
        ├─ Element 1/2
        │    ├─ Element 1/2
