@@ -1,7 +1,7 @@
 **WIKI UNDER CONSTRUCTION**
 
 ***
-(Fr)_"Nous fonctionnons sur nos invariants (non-conscient ou acquis) qui se présentent à nous comme des certitudes (structures conscientes) ou bien des croyances (remise en cause) afin de parfaire notre observation de l'instant (Résultante)."_
+_"We operate on our invariants (unconscious and acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
 **Laurent Beysson**
 
