@@ -21,6 +21,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * YouTube: https://fb.watch/kQhSwhuo8S/
 * _(oops! dyslexia detected)_ [Bonus](https://youtu.be/J0objyJ6628)
 
+Consider creating avatar behaviors as if you were programming a robot as it moves through its environment.
 ### Concept Game
 * From Time of the Real (thinking) to Real-Time (automated).
 * No tutorial, no predetermination purpose.
@@ -32,9 +33,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
  
 ##
 # A.P.A.
-_**A**utomated **P**ilot **A**ssistant_
-  
-_**A**ssistant **P**ilote **A**utomatisé_
+_**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatisé_
   
 **The player builds his course manually and learns to manage his A.P.A.**
 # Streams
