@@ -1,7 +1,8 @@
 # Structures Holographiques
 Structures se répétant dans la construction et dans les échelles.
 ```
-(number):Iteration code
+# digit number
+(##):Iteration code
 
 Seed (11)
   └─ Element 1/1
