@@ -15,7 +15,7 @@
 _Blockchain_
 * [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.).
 * [base n](https://fr.wikipedia.org/wiki/Base_(arithm%C3%A9tique)).
-* [Fibonacci](https://it.wikipedia.org/wiki/Leonardo_Fibonacci).
+* [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/VI.-Scalar-Structures).
 
 ***
 ## Pour en finir avec les trous noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
