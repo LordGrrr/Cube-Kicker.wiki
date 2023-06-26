@@ -24,21 +24,19 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 ### Concept Game
 * From Time of the Real (thinking) to Real-Time (automated).
 * No tutorial, no predetermination purpose.
-* Un apprentissage par le cœur (comprendre par Curiosité). Apprendre en s'amusant seul et à plusieurs (active-filters sharing).Par le cœur, agrégateur de saveur.
-  
-(Fr) _**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**_
+* A learning by the heart (understand by Curiosity). Learn while having fun alone and with others (active-filters sharing). From the heart, flavor aggregator.
   
 (En) _**Cube Kicker is intended to be an educational tool for learning to dissociate the notion of memory and context through algorithmie. To dissociate Chrono-Sphere from Holo-Sphere.**_
-
-**Le Joueur Construit son Cheminement Manuellement et Apprend à Gérer son A.P.A.**
-***
-
+  
+(Fr) _**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**_
+ 
+##
 # A.P.A.
 _**A**utomated **P**ilot **A**ssistant_
   
 _**A**ssistant **P**ilote **A**utomatisé_
   
-L'A.P.A. est l'interface entre le joueur et le Core-Engine
+**The player builds his course manually and learns to manage his A.P.A.**
 # Streams
 ## Stream Sensoriel
 > Stream passif
