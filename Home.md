@@ -58,6 +58,12 @@ _French zone_
 > _human knowledge of the world is limited both by the human nervous system and the languages humans have developed, and thus no one can have direct access to reality, given that the most we can know is that which is filtered through the brain's responses to reality_
 
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
+
+> (fr) _"Si tu ne mets pas Ego dans Chronos, ce n'est que de la Merde. A savoir toi-tu."_
+  
+> (en) _"If you don't put Ego in Chronos, it's just crap. Namely you."_
+  
+Laurent Beysson
 ##
 > (fr) _"L'avenir, tu n'as pas à le prévoir, mais à le permettre."_
 >  
