@@ -61,7 +61,7 @@ _French zone_
 
 > (fr) _"Si tu ne mets pas Ego dans Chronos, ce n'est que de la Merde. A savoir toi-tu."_
   
-> (en) _"If you don't put Ego in Chronos, it's just crap. Namely you."_
+> (en) _"If you don't put Ego into Chronos, it's just crap. Namely you."_
   
 Laurent Beysson
 ##
