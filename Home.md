@@ -67,7 +67,8 @@ The A.P.A. is the interface between the Human and the computer.
   
 [Charles de Gaulle](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
 ##
-> (fr) _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
+> (fr) _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_
+  
 > (en) _"Memory defines humanity and no one knows how to define what memory is."_ 
   
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
