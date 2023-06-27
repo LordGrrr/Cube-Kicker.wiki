@@ -38,6 +38,8 @@ The A.P.A. is the interface between the Human and the computer.
 ##
 # Pedagogical organization
 ### A constant present in which there are all the movements
+_French zone_
+  
 [Lien vers le projet Escape-Game](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#postulat-ma%C3%AEtre)
 * La première marche c'est la physique (chimie [cf. Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
 * La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
@@ -57,23 +59,31 @@ The A.P.A. is the interface between the Human and the computer.
 
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 ##
-> _L'avenir, tu n'as pas à le prévoir, mais à le permettre._
+> (fr) _"L'avenir, tu n'as pas à le prévoir, mais à le permettre."_
+>  
+> (en) _"The future, you don't have to foresee it, but to allow it."_
   
 [Antoine de Saint Exupéry](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
 ##
-> _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
+> (fr) _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
+>  
+> (en) _"In France, we find researchers but we are looking for finders."_
   
->  _"Je vous ai compris!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
+> (fr) _"Je vous ai compris!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
+>  
+> (en) _"I got you!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
   
 [Charles de Gaulle](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
 ##
 > (fr) _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_
   
-> (en) _"Memory defines humanity and no one knows how to define what memory is."_ 
+> (en) _"Memory defines humanity and no one knows how to define what Memory is."_ 
   
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ##
-> _"Les rêves sont porteur de réel."_
+> (fr) _"Les rêves sont porteur de réel."_
+  
+> (en) _"Dreams are  reality carrier."_
   
 [cf. Gaston BACHELARD](https://fr.wikipedia.org/wiki/Gaston_Bachelard)
 ***
