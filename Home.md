@@ -63,7 +63,7 @@ _French zone_
 >  
 > (en) _"If you don't put Ego into Chronos, it's just crap. Namely you."_
   
-Laurent Beysson
+[Laurent Beysson](https://github.com/LordGrrr)
 ##
 > (fr) _"L'avenir, tu n'as pas à le prévoir, mais à le permettre."_
 >  
