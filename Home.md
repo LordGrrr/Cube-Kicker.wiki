@@ -71,7 +71,7 @@ _French zone_
   
 > (fr) _"Je vous ai compris!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
 >  
-> (en) _"I got you!"_ [(oops)](https://fr.wikipedia.org/wiki/Guerre_d%27Alg%C3%A9rie)
+> (en) _"I got you!"_ [(oops)](https://en.wikipedia.org/wiki/Algerian_War)
   
 [Charles de Gaulle](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
 ##
