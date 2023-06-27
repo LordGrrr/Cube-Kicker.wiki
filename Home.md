@@ -24,9 +24,9 @@ Consider creating avatar behaviors as if you were programming a robot as it move
 * No tutorial, no predetermination purpose.
 * A learning by the heart (understand by Curiosity). Learn while having fun alone and with others (active-filters sharing). From the heart, flavor aggregator.
   
-(En) _**Cube Kicker is intended to be an educational tool for learning to dissociate the notion of memory and context through algorithmie. To dissociate Chrono-Sphere from Holo-Sphere.**_
+(en) _**Cube Kicker is intended to be an educational tool for learning to dissociate the notion of memory and context through algorithmie. To dissociate Chrono-Sphere from Holo-Sphere.**_
   
-(Fr) _**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**_
+(fr) _**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**_
  
 ##
 # A.P.A.
@@ -67,7 +67,8 @@ The A.P.A. is the interface between the Human and the computer.
   
 [Charles de Gaulle](https://fr.wikipedia.org/wiki/Charles_de_Gaulle)
 ##
-> _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
+> (fr) _"La Mémoire défini l'humanité et nul ne sait définir ce qu'est la Mémoire."_ 
+> (en) _"Memory defines humanity and no one knows how to define what memory is."_ 
   
 [Ghost in the shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell)
 ##
