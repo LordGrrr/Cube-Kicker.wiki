@@ -1,2 +1,2 @@
-### Tentative de psyché DIGITAL
+### Tentative de psyché DIGITALE
 ### Psyché engendre la pensée, qui fait l'Amour à la Psyché, qui engendre les idées, qui nourrissent la pensée, …
