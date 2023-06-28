@@ -1,5 +1,5 @@
 **WIKI UNDER CONSTRUCTION**
-
+Tout les propos exprimé dans ce document ont pour but **d'aider** et, en ce sens, ne servent que **d'amorce à un raisonnement plus personnel** (C.à.d. relatif à sa propre Chronologie).
 ***
 _"We operate on our invariants (unconscious and acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
