@@ -120,7 +120,7 @@
    <tr>
       <th>Dissocie -+ et --</th>
       <th>Dissocie -+ et ++</th>
-      <th>Dissocie +- et -+-</th>
+      <th>Dissocie +- et --</th>
       <th>Dissocie  +- et -+</th>
     </tr>
   </table>
