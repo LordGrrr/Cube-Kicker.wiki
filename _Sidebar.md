@@ -8,5 +8,5 @@ Porte aux étoiles:
 * Tempos (Harmonie des Ensembles)
 * Ethos (Concepts en œuvres, la vie dans la cité)
 * Logos (Concepts)
-* Pathos (Relationnelle)
+* Pathos (Relationnel)
 * Eros (Moteur du vivant)
