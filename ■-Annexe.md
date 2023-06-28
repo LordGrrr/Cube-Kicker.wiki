@@ -9,83 +9,140 @@
 ![Heptadecagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/36f3b810-b5d1-48a1-86a2-bc8416370a8b)
 
 ***
-# Configurations Polarisées
-## I. Par le Magnétisme. Les Aimants.
-_commutatif_
-### Regroupement par Différence
-<table>
-   <tr>
-      <th>Magnétisme</th>
-   </tr>
-   <tr>
-      <td>(+) attire (-)</td>
-   </tr>
-   <tr>
-      <td>(-) attire (+)</td>
-   </tr>
-   <tr>
-      <td>(+) repousse (+)</td>
-   </tr>
-   <tr>
-      <td>(-) repousse (-)</td>
-   </tr>
-</table>
+# Les Configuration Polarisées
+> **Polarized Configurations**
 
-## II. Par similitude
-_commutatif_
-<table>
-   <tr>
-      <th>similitude</th>
-   </tr>
-   <tr>
-      <td>(+) attire (+)</td>
-   </tr>
-   <tr>
-      <td>(-) attire (-)</td>
-   </tr>
-   <tr>
-      <td>(+) repousse (-)</td>
-   </tr>
-   <tr>
-      <td>(-) repousse (+)</td>
-   </tr>
-</table>
+## Types d'Interactions, Règles
+### Attraction et Répulsion
+> **Attract and Repulse**
+  
+**Attraction** et **Répulsion** sont les deux actions possibles sur une **Particule** dans son Champs (ensemble de **Block-Field**).
+* **Classique**: _Magnétisme ou Similitude_
+   
+**OU**
+  
+ * **Run-away**: _mode a, b, c, d_
+### Classique
+> **Classic**
+  
+**2 Configurations**
+<html>
+  <table>
+    <tr>
+      <th>1. Magnétisme</th>
+      <th>  </th>
+      <th>2. Similitude</th>
+    </tr>
+    <tr>
+      <td>+ Attire -</td>
+      <td>  </td>
+      <td>+ Attire +</td>
+    </tr>
+    <tr>
+      <td>- Attire +</td>
+      <td>  </td>
+      <td>- Attire -</td>
+    </tr>
+    <tr>
+      <td>+ Repousse +</td>
+      <td>  </td>
+      <td>+ Repousse  -</td>
+    </tr>
+    <tr>
+      <td>- Repousse  -</td>
+      <td>  </td>
+      <td>- Repousse  +</td>
+    </tr>
+      <td>  </td>
+      <td>  </td>
+      <td>  </td>
+    <tr>
+      <th>Génére (+-) et (-+)</th>
+      <td>  </td>
+      <th>Génére (++) et (--)</th>
+    </tr>
+    <tr>
+      <th>Dissocie (++) et (--)</th>
+      <td>  </td>
+      <th>Dissocie (+-) et (-+)</th>
+    </tr>
+  </table>
+</html>
 
-## III. L'effet Run-Away
-_non-Commutatif_
-### Le Cheminement
-<table>
+### Run-away
+> **Run-away**
+  
+**4 Configurations**
+<html>
+  <table>
+    <tr>
+      <th>a. Run-away</th>
+      <th>b. Run-away</th>
+      <th>c. Run-away</th>
+      <th>d. Run-away</th>
+    </tr>
+    <tr>
+      <td>+ Attire +</td>
+      <td>- Attire -</td>
+      <td>- Attire +</td>
+      <td>- Attire -</td>
+    </tr>
+<tr>
+      <td>+ Attire -</td>
+      <td>+ Attire -</td>
+      <td>+ Attire +</td>
+      <td>- Attire +</td>
+    </tr>
+<tr>
+      <td>- Repousse  +</td>
+      <td>- Repousse  +</td>
+      <td>+ Repousse  -</td>
+      <td>+ Repousse  -</td>
+    </tr>
+    <tr>
+      <td>- Repousse  -</td>
+      <td>+ Repousse  +</td>
+      <td>- Repousse  -</td>
+      <td>+ Repousse  +</td>
+    </tr>
+    <tr>
+       <td> </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <th>Génére ++ et +-</th>
+      <th>Génére -- et +-</th>
+      <th>Génére ++ et -+</th>
+      <th>Génére -- et -+</th>
+    </tr>
    <tr>
-      <th>Run-away a</th>
-      <th>Run-away b</th>
-      <th>Run-away c</th>
-      <th>Run-away d</th>
-   </tr>
-   <tr>
-      <td>(+) attire (+)</td>
-      <td>(-) attire (-)</td>
-      <td>(+) attire (+)</td>
-      <td>(-) attire (-)</td>
-   </tr>
-   <tr>
-      <td>(+) attire (-)</td>
-      <td>(-) attire (-)</td>
-      <td>(-) attire (+)</td>
-      <td>(-) attire (+)</td>
-   </tr>
-   <tr>
-      <td>(-) repousse (+)</td>
-      <td>(-) repousse (+)</td>
-      <td>(+) repousse (-)</td>
-      <td>(+) repousse (-)</td>
-   </tr>
-   <tr>
-      <td>(-) repousse (-)</td>
-      <td>(+) repousse (+)</td>
-      <td>(-) repousse (-)</td>
-      <td>(+) repousse (+)</td>
-   </tr>
-</table>
+      <th>Dissocie -+ et --</th>
+      <th>Dissocie -+ et ++</th>
+      <th>Dissocie +- et -+-</th>
+      <th>Dissocie  +- et -+</th>
+    </tr>
+  </table>
+</html>
 
+# Les Cercles Relationnels
+![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
+  
+_Mise en relation pouvant se représenter géométriquement autour d'un cercle. In facto, commence avec un minimum de Trois éléments._
 
+### Premier Cercle
+**Couple, Enfant(s), Intimité**
 
+### Deuxième Cercle
+**Famille, Privé, Intime**
+> 
+### Troisième Cercle
+**Relationnel, Structures, Exogène**
+
+### Le Reste, _le Transparent_
+**Free Party**
+  
+Porte d'entrée de l'Escape-Game
+
+***
