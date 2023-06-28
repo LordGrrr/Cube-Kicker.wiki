@@ -14,6 +14,9 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 > * _**"Why dealing only with Natural Numbers?"**_
 > * Because the interface wants to be as WYSIWYG as intuitive into complexity constructions.
 ### Unity preview of boot interface type
+
+![preview](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/42f2eb4c-39a4-43d5-86ee-c75560d74754)
+
 * Facebook: https://youtu.be/OvcM6eW4V0w
 * YouTube: https://fb.watch/kQhSwhuo8S/
 * _(oops! dyslexia detected)_ [Bonus](https://youtu.be/J0objyJ6628)
