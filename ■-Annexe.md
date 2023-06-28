@@ -8,3 +8,7 @@
 
 ![Heptadecagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/36f3b810-b5d1-48a1-86a2-bc8416370a8b)
 
+***
+# Configurations Polarisées
+
+
