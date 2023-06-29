@@ -278,47 +278,17 @@ _Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%
 ### 10. Always Free 
 > ((3% * 3%) + 1%) = 10%
 ***
-# Configurations Polarisées
-## I. Par le Magnétisme. Les Aimants.
-_commutatif_
-### Regroupement par Différence
-* (+) attire (-)
-* (-) attire (+)
-* (+) repousse (+)
-* (-) repousse (-)
+Symétrie Endogène et Éxogène
 
-## II. Par similitude
-_commutatif_
-### Regroupement par Similitude
-* (+) attire (+) 
-* (-) attire (-)
-* (+) repousse (-)
-* (-) repousse (+)
+Symétrie parallèle et symétrie centrale
 
-## III. L'effet Run-Away
-_non-Commutatif_
-### Le Cheminement
-**A**
-* (+) attire (+)
-* (+) attire (-)
-* (-) repousse (+)
-* (-) repousse (-)
+> Attention au Prosélytisme exacerbé: Ne pas dire à l'autre 2 trucs
+>  
+> Truc numéro #1: What he has to do.
+> truc numéro #2: What he has to be.
+Exemple à ne pas suivre:
+_"Le monde ce divisant en deux catégorie, nous pouvons établir de façon strictement rigoureuse qu'il existe ceux qui ont un flingue et ceux qui ont pelle.
   
-**B**
-* (-) attire (-)
-* (+) attire (-)
-* (-) repousse (+)
-* (+) repousse (+)
-  
-**C**
-* (+) attire (+)
-* (-) attire (+)
-* (+) repousse (-)
-* (-) repousse (-)
-  
-**D**
-* (-) attire (-)
-* (-) attire (+)
-* (+) repousse (-)
-* (+) repousse (+)
-***
+Toi, tu creuses."_
+
+[extrait](https://youtu.be/hCRZicO9Bhk)
