@@ -282,6 +282,14 @@ Symétrie Endogène et Éxogène
 
 Symétrie parallèle et symétrie centrale
 
+```
+(22) Pardonner/Excuser
+Avancer/Reculer
+
+Combis
+  ├ 
+```
+
 > Attention au Prosélytisme exacerbé: Ne pas dire à l'autre 2 trucs
 >  
 > Truc numéro #1: What he has to do.
