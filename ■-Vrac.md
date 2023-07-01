@@ -2,6 +2,7 @@
 * **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 
 ***
+
 ***
  _Engendrer un gradient de Statique à Versatile._
 ***
