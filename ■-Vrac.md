@@ -230,6 +230,7 @@ Soit **[A, B, C, D]**
   
 ***
 # _Club Spirit_
+**Tolérance Zéro**
 * Conditions Initiales de Départ. **Droits d'Entrée**
 * Configuration: **Quadrigramme (2+2) et (1+3)**.
 * Envie, motivation et **altérité positive:**
