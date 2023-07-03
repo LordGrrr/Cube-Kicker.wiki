@@ -66,7 +66,7 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
 
 
 ***
-### Référenciel temporel commun
+# Référenciel temporel commun
 * Age calendaire => annuel
 * Age saisonnier => annuel * [four saisons](https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)) (printemps, été, automne et hiver)
 ###
