@@ -303,7 +303,9 @@ Combis
 > Attention au Prosélytisme exacerbé: Ne pas dire à l'autre 2 trucs
 >  
 > Truc numéro #1: What he has to do.
+>  
 > truc numéro #2: What he has to be.
+  
 Exemple à ne pas suivre:
 _"Le monde ce divisant en deux catégorie, nous pouvons établir de façon strictement rigoureuse qu'il existe ceux qui ont un flingue et ceux qui ont pelle.
   
