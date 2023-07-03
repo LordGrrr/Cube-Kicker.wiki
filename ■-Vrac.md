@@ -91,6 +91,14 @@ _Indice: la réponse est à l'intérieure._
 ### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (ou malheureux) il y a un enfant qui a été heureux.
 _(Qu'en est-il des orphelins?)_
   ***
+## Différenciel entre un sac A merde et un sac DE merde
+Le sac A merde est agaçant alors que le sac De merde est rempli de merde.
+> Le sac De merde peut-être également nommé **Connard-Sphérique** car quelque soit l'angle d'approche qu'on lui porte, (sous entendu vers son centre ego-narcissique) il ne délivre que du CACA en retour.
+
+## Ego-narcissique
+Projette son Derche partout et tout le temps n'importe comment sur autrui.
+##
+
 ### Trame temporelle générationnelle
 
 * **Trame transparente = Le réel.**
