@@ -52,7 +52,7 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
 ### Les mots
 * Les mots sont avant tout du **son**, de l'acoustique. Nous les **percevons** grâce et par les zozores dès le plus jeune âge.
 * Les mots sont aussi du muscle. Muscles des poumons, muscles du larynx et muscles de la bouche. Nous les **apprenons** au fil des interactions.
-* Les mots sont une **fonction** qui porte un **fonction** (cf. principe d'[auto-réflexivité](https://www.amazon.fr/Une-carte-nest-pas-territoire/dp/2841620298).
+* Les mots sont une **fonction** qui porte un **fonction** (cf. principe d'[auto-réflexivité](https://www.amazon.fr/Une-carte-nest-pas-territoire/dp/2841620298)).
 ***
 # Truc en Vrac
 ### RÉDUCTION CONCEPTUELLE en progression.
