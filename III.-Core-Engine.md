@@ -92,15 +92,15 @@ Les Opérateurs de **Tampon** sont **union**, **inter**, **sans** et **Différen
 enum StreamOperator { union = -1, without = 0, inter = 1, differencial = 2 }
 ```
 ```
-Flux A, B, C
+Stream A, B, C; 
 
-C = new Flux(A, B, StreamOperator.union);    // (A + B) = (B + A)
-C = new Flux(A, B, StreamOperator.inter);    // (A - B) + (B - A)
-C = new Flux(A, B, StreamOperator.without);  // (A - B)
-C = new Flux(B, A, StreamOperator.without);  // (B - A)
+C = new Stream(A, B, StreamOperator.union);    // (A + B) = (B + A)
+C = new Stream(A, B, StreamOperator.inter);    // (A - B) + (B - A)
+C = new Stream(A, B, StreamOperator.without);  // (A - B)
+C = new Stream(B, A, StreamOperator.without);  // (B - A)
 
-C = new Flux(A, B, StreamOperator.differencial); // (A / B)
-C = new Flux(B, A, StreamOperator.differencial); // (B / A)
+C = new Stream(A, B, StreamOperator.differencial); // (A / B)
+C = new Stream(B, A, StreamOperator.differencial); // (B / A)
 ```
 ##
 # L'Espace des Champs
