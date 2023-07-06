@@ -167,7 +167,6 @@ Block
 
 # Les Configuration Polarisées
 > **Polarized Configurations**
-
 ## Types d'Interactions, Règles
 ### Attraction et Répulsion
 > **Attract and Repulse**
@@ -181,36 +180,46 @@ Block
 ### Classique
 > **Classic**
   
-**2 Configurations**
+**2 Configurations commutatives**
 <html>
   <table>
     <tr>
-      <th>1. Magnétisme</th>
-      <th>2. Similitude</th>
+      <th>1. Magnetism</th>
+      <th>  </th>
+      <th>2. Similarity</th>
     </tr>
     <tr>
-      <td>+ Attire -</td>
-      <td>+ Attire +</td>
+      <td>+ Attracts -</td>
+      <td>  </td>
+      <td>+ Attracts +</td>
     </tr>
     <tr>
-      <td>- Attire +</td>
-      <td>- Attire -</td>
+      <td>- Attracts  +</td>
+      <td>  </td>
+      <td>- Attracts -</td>
     </tr>
     <tr>
-      <td>+ Repousse +</td>
-      <td>+ Repousse  -</td>
+      <td>+ Repulses +</td>
+      <td>  </td>
+      <td>+ Repulses -</td>
     </tr>
     <tr>
-      <td>- Repousse  -</td>
-      <td>- Repousse  +</td>
+      <td>- Repulses -</td>
+      <td>  </td>
+      <td>- Repulses +</td>
+    </tr>
+      <td>  </td>
+      <td>  </td>
+      <td>  </td>
+    <tr>
+      <th>Generates<br>(+-/-+)<br><i>neutrality</i></th>
+      <td>  </td>
+      <th>Generates<br>(++)<br>&<br>(--)</th>
     </tr>
     <tr>
-      <th>Génére +- et -+</th>
-      <th>Génére ++ et --</th>
-    </tr>
-<tr>
-      <th>Dissocie ++ et --</th>
-      <th>Dissocie +- et -+</th>
+      <th>Dissociates<br>(++)<br>&<br>(--)</th>
+      <td>  </td>
+      <th>Dissociates<br>(+-/-+)<br><i>Random</i></th>
     </tr>
   </table>
 </html>
@@ -218,7 +227,7 @@ Block
 ### Run-away
 > **Run-away**
   
-**4 Configurations**
+**4 Configurations non-commutatives**
 <html>
   <table>
     <tr>
@@ -228,40 +237,46 @@ Block
       <th>d. Run-away</th>
     </tr>
     <tr>
-      <td>+ Attire +</td>
-      <td>- Attire -</td>
-      <td>- Attire +</td>
-      <td>- Attire -</td>
+      <td>+ Attracts +</td>
+      <td>- Attracts -</td>
+      <td>- Attracts +</td>
+      <td>- Attracts -</td>
     </tr>
 <tr>
-      <td>+ Attire -</td>
-      <td>+ Attire -</td>
-      <td>+ Attire +</td>
-      <td>- Attire +</td>
+      <td>+ Attracts -</td>
+      <td>+ Attracts -</td>
+      <td>+ Attracts +</td>
+      <td>- Attracts +</td>
     </tr>
 <tr>
-      <td>- Repousse  +</td>
-      <td>- Repousse  +</td>
-      <td>+ Repousse  -</td>
-      <td>+ Repousse  -</td>
+      <td>- Repulses +</td>
+      <td>- Repulses +</td>
+      <td>+ Repulses -</td>
+      <td>+ Repulses -</td>
     </tr>
     <tr>
-      <td>- Repousse  -</td>
-      <td>+ Repousse  +</td>
-      <td>- Repousse  -</td>
-      <td>+ Repousse  +</td>
+      <td>- Repulses -</td>
+      <td>+ Repulses +</td>
+      <td>- Repulses -</td>
+      <td>+ Repulses +</td>
     </tr>
     <tr>
-      <th>Génére ++ et +-</th>
-      <th>Génére -- et +-</th>
-      <th>Génére ++ et -+</th>
-      <th>Génére -- et -+</th>
+       <td> </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
     </tr>
-<tr>
-      <th>Dissocie -+ et --</th>
-      <th>Dissocie -+ et ++</th>
-      <th>Dissocie +- et -+-</th>
-      <th>Dissocie  +- et -+</th>
+    <tr>
+      <th>Generates<br>(++)<br>&<br>[#0:+, #1:-]</th>
+      <th>Generates<br>(--)<br>&<br>[#0:+, #1:-]</th>
+      <th>Generates<br>(++)<br>&<br>[#0:-, #1:+]</th>
+      <th>Generates<br>(--)<br>&<br>[#0:-, #1:+]</th>
+    </tr>
+   <tr>
+      <th>Dissociates<br>[#0:-, #1:+]<br>&<br>(--)</th>
+      <th>Dissociates<br>[#0:-, #1:+]<br>&<br>(++)</th>
+      <th>Dissociates<br>[#0:+, #1:-]<br>&<br>(--)</th>
+      <th>Dissociates<br>[#0:+, #1:-]<br>&<br>(++)</th>
     </tr>
   </table>
 </html>
