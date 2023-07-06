@@ -10,6 +10,8 @@
 ***
 # Les Configuration Polarisées
 > **Polarized Configurations**
+  
+[![laser_soap](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5e0dfb22-1457-464d-b5bb-eccbb1b1e35d)](https://youtu.be/56OfzHnkH6g)
 
 ## Types d'Interactions, Règles
 ### Attraction et Répulsion
