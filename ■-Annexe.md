@@ -29,42 +29,42 @@
 <html>
   <table>
     <tr>
-      <th>1. Magnétisme</th>
+      <th>1. Magnetism</th>
       <th>  </th>
-      <th>2. Similitude</th>
+      <th>2. Similarity</th>
     </tr>
     <tr>
-      <td>+ Attire -</td>
+      <td>+ Attracts -</td>
       <td>  </td>
-      <td>+ Attire +</td>
+      <td>+ Attracts +</td>
     </tr>
     <tr>
-      <td>- Attire +</td>
+      <td>- Attracts  +</td>
       <td>  </td>
-      <td>- Attire -</td>
+      <td>- Attracts -</td>
     </tr>
     <tr>
-      <td>+ Repousse +</td>
+      <td>+ Repulses +</td>
       <td>  </td>
-      <td>+ Repousse  -</td>
+      <td>+ Repulses -</td>
     </tr>
     <tr>
-      <td>- Repousse  -</td>
+      <td>- Repulses -</td>
       <td>  </td>
-      <td>- Repousse  +</td>
+      <td>- Repulses +</td>
     </tr>
       <td>  </td>
       <td>  </td>
       <td>  </td>
     <tr>
-      <th>Génére (+-) et (-+)</th>
+      <th>Generates<br>(+-/-+)<br><i>neutrality</i></th>
       <td>  </td>
-      <th>Génére (++) et (--)</th>
+      <th>Generates<br>(++) and (--)</th>
     </tr>
     <tr>
-      <th>Dissocie (++) et (--)</th>
+      <th>Dissociates<br>(++) et (--)</th>
       <td>  </td>
-      <th>Dissocie (+-) et (-+)</th>
+      <th></th>
     </tr>
   </table>
 </html>
@@ -82,28 +82,28 @@
       <th>d. Run-away</th>
     </tr>
     <tr>
-      <td>+ Attire +</td>
-      <td>- Attire -</td>
-      <td>- Attire +</td>
-      <td>- Attire -</td>
+      <td>+ Attracts +</td>
+      <td>- Attracts -</td>
+      <td>- Attracts +</td>
+      <td>- Attracts -</td>
     </tr>
 <tr>
-      <td>+ Attire -</td>
-      <td>+ Attire -</td>
-      <td>+ Attire +</td>
-      <td>- Attire +</td>
+      <td>+ Attracts -</td>
+      <td>+ Attracts -</td>
+      <td>+ Attracts +</td>
+      <td>- Attracts +</td>
     </tr>
 <tr>
-      <td>- Repousse  +</td>
-      <td>- Repousse  +</td>
-      <td>+ Repousse  -</td>
-      <td>+ Repousse  -</td>
+      <td>- Repulses +</td>
+      <td>- Repulses +</td>
+      <td>+ Repulses -</td>
+      <td>+ Repulses -</td>
     </tr>
     <tr>
-      <td>- Repousse  -</td>
-      <td>+ Repousse  +</td>
-      <td>- Repousse  -</td>
-      <td>+ Repousse  +</td>
+      <td>- Repulses -</td>
+      <td>+ Repulses +</td>
+      <td>- Repulses -</td>
+      <td>+ Repulses +</td>
     </tr>
     <tr>
        <td> </td>
@@ -112,16 +112,16 @@
       <td> </td>
     </tr>
     <tr>
-      <th>Génére ++ et +-</th>
-      <th>Génére -- et +-</th>
-      <th>Génére ++ et -+</th>
-      <th>Génére -- et -+</th>
+      <th>Generates<br>(++) and [#0:+, #1:-]</th>
+      <th>Generates<br>(--) and  [#0:+, #1:-]</th>
+      <th>Generates<br>(++) and  [#0:-, #1:+]</th>
+      <th>Generates<br>(--) and  [#0:-, #1:+]</th>
     </tr>
    <tr>
-      <th>Dissocie -+ et --</th>
-      <th>Dissocie -+ et ++</th>
-      <th>Dissocie +- et --</th>
-      <th>Dissocie  +- et -+</th>
+      <th>Dissociates<br>[#0:-, #1:+] et (--)</th>
+      <th>Dissociates<br>[#0:-, #1:+] et (++)</th>
+      <th>Dissociates<br>[#0:+, #1:-] et (--)</th>
+      <th>Dissociates<br>[#0:+, #1:-] et [#0:-, #1:+]</th>
     </tr>
   </table>
 </html>
@@ -144,6 +144,6 @@ _Mise en relation pouvant se représenter géométriquement autour d'un cercle. 
 ### Le Reste, _le Transparent_
 **Free Party**
   
-Porte d'entrée de l'Escape-Game
+[Porte d'entrée de l'Escape-Game](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki)
 
 ***
