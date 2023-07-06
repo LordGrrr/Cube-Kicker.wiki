@@ -25,7 +25,7 @@
 ### Classique
 > **Classic**
   
-**2 Configurations**
+**2 Configurations commutatives**
 <html>
   <table>
     <tr>
@@ -72,7 +72,7 @@
 ### Run-away
 > **Run-away**
   
-**4 Configurations**
+**4 Configurations non-commutatives**
 <html>
   <table>
     <tr>
