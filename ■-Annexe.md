@@ -58,12 +58,12 @@
     <tr>
       <th>Generates<br>(+-/-+)<br><i>neutrality</i></th>
       <td>  </td>
-      <th>Generates<br>(++) and (--)</th>
+      <th>Generates<br>(++)<br>&<br>(--)</th>
     </tr>
     <tr>
-      <th>Dissociates<br>(++) et (--)</th>
+      <th>Dissociates<br>(++)<br>&<br>(--)</th>
       <td>  </td>
-      <th></th>
+      <th>Dissociates<br>(+-/-+)<br><i>Random</i></th>
     </tr>
   </table>
 </html>
@@ -111,16 +111,16 @@
       <td> </td>
     </tr>
     <tr>
-      <th>Generates<br>(++) and [#0:+, #1:-]</th>
-      <th>Generates<br>(--) and  [#0:+, #1:-]</th>
-      <th>Generates<br>(++) and  [#0:-, #1:+]</th>
-      <th>Generates<br>(--) and  [#0:-, #1:+]</th>
+      <th>Generates<br>(++)<br>&<br>[#0:+, #1:-]</th>
+      <th>Generates<br>(--)<br>&<br>[#0:+, #1:-]</th>
+      <th>Generates<br>(++)<br>&<br>[#0:-, #1:+]</th>
+      <th>Generates<br>(--)<br>&<br>[#0:-, #1:+]</th>
     </tr>
    <tr>
-      <th>Dissociates<br>[#0:-, #1:+] et (--)</th>
-      <th>Dissociates<br>[#0:-, #1:+] et (++)</th>
-      <th>Dissociates<br>[#0:+, #1:-] et (--)</th>
-      <th>Dissociates<br>[#0:+, #1:-] et [#0:-, #1:+]</th>
+      <th>Dissociates<br>[#0:-, #1:+]<br>&<br>(--)</th>
+      <th>Dissociates<br>[#0:-, #1:+]<br>&<br>(++)</th>
+      <th>Dissociates<br>[#0:+, #1:-]<br>&<br>(--)</th>
+      <th>Dissociates<br>[#0:+, #1:-]<br>&<br>(++)</th>
     </tr>
   </table>
 </html>
