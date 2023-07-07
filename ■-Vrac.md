@@ -42,7 +42,7 @@ Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschi
 * Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
 ##
 ### No Big Bang
-Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il pas le même effet optique que si elles s'éloignaient les une de autres?
+Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il pas le même effet optique que si elles s'éloignaient les une de autres ou bien même rétrécir en s'éloignant?
 ***
 ### Dans la rubrique "_Il ne faut pas confondre_":
 >* _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).
