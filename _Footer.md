@@ -1,4 +1,4 @@
-### Tentative de psyché DIGITALE
+**Tentative de psyché DIGITALE**
 ```
 Seed (44)
   ├─ 2 + 2
