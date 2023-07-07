@@ -74,7 +74,7 @@
 </html>
 
 ### Run-away
-> **Run-away**
+> **Run-away** _merci mr Petit_
   
 **4 Configurations non-commutatives**
 <html>
