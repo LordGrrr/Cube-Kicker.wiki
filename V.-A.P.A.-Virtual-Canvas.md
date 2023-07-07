@@ -41,6 +41,13 @@ Associative Mode: 10 possible combinations for level 2:
 * 2 * 2 = 4 `semi-automatique`
 * 2 + 2 = 4 `manuel`
 * 2² = 4 `automatique`
+```
+Seed (44)
+  ├─ 2 + 2
+  ├─ 2 * 2
+  ├─ 2²
+  └─ 2!
+```
 
 ##
 Dissociative Mode: 4 possible combinations (relative to [ABCD]) for all levels:
