@@ -275,7 +275,7 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Act
 _**Boris-Alexandre Kolinka, Renaud HERICORD et son pote Greg**_
 > (100%( 
 
-### 7.Le Triangle maudit de Fille
+### 7.Le Triangle maudit de Fille [(Solitude)](https://www.google.com/search?q=solitude&tbm=isch)
 _Virginie Krief_, **Corentine Buron** et _Maud Siri_
 > (25% + **50%** + 25%) = 100%
 
