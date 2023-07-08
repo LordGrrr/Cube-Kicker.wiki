@@ -82,7 +82,37 @@ Contexte:
 * **[B]:** 0.5 * **II** => 2 things = 1
 * **[C]:** 0.25 * **IV** => 4 things = 1
 * **[D]:** 0.125 * **VIII** = > 8 things = 1
-
+```
+Division
+   ├─ [A] (1) = 1
+   │    └─  slot = 1
+   ├─ [B] (2) = 1
+   │    ├─ slot = 0.5
+   │    └─ slot = 0.5
+   ├─ [C] (22) = 1
+   │     ├─ slot = 0.5
+   │     │    ├─ slot = 0.25
+   │     │    └─ slot = 0.25
+   │     └─ slot = 0.5
+   │          ├─ slot = 0.25
+   │          └─ slot = 0.25
+   └─ [D] (22) = 1
+        ├─ slot = 0.5
+        │    ├─ slot = 0.25
+        │    │    ├─ slot = 0.125
+        │    │    └─ slot = 0.125
+        │    └─ slot = 0.25
+        │         ├─ slot = 0.125
+        │         └─ slot = 0.125
+        └─ slot = 0.5
+             ├─ slot = 0.25
+             │    ├─ slot = 0.125
+             │    └─ slot = 0.125
+             └─ slot = 0.25
+                  ├─ slot = 0.125
+                  └─ slot = 0.125
+       
+```
 ***
 # Référentiels & Configurations
 ## Référentiels
