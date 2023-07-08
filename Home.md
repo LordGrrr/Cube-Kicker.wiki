@@ -38,6 +38,12 @@ _**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatis�
 The A.P.A. is the interface between the Human and the computer.
   
 **The player builds his course manually and learns to manage his A.P.A.**
+## La Jonction de l'Inter
+L'A.P.A. représente la confluence de toutes les configurations statiques et dynamiques pouvant être manipulable. Càd Appréhendable par le manuel, par les mains.
+## Les Mains de l'Humain
+1 paire de 4 doigts (4 * 2) et 1 paire de 1 doigt (2 * 1), les pouces.
+    
+Avec Deux mains je peux _porter_ quelque chose et au bout j'ai deux petites pince avec lesquelles je peux faire de la _dentelle_.
 ##
 # Pedagogical organization
 ### A constant present in which there are all the movements
