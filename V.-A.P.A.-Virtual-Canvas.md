@@ -12,7 +12,7 @@
 
 **Canvas logical gates: `And NOT`, `Or NOT`, `Xand`**
 ###
-**Input logical gates: `Yand` `Yor` and `INV` (going to base n)**
+**Input/Output logical gates: `Yand` `Yor` and `INV` (going to base n)**
 
 ###
  Xand (`XnOR`) makes the bridge between CPU and GPU.
