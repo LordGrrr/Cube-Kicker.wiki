@@ -78,10 +78,6 @@ Contexte:
 * `non-thing`: Everything except `thing`. (Mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski))
 
 ### Natural divsion
-* **[A]:** 1 * **I** => 1 thing = 1
-* **[B]:** 0.5 * **II** => 2 things = 1
-* **[C]:** 0.25 * **IV** => 4 things = 1
-* **[D]:** 0.125 * **VIII** = > 8 things = 1
 ```
 Division
    ├─ [A] (1) = 1
