@@ -44,6 +44,10 @@ L'A.P.A. représente la confluence de toutes les configurations statiques et dyn
 1 paire de 4 doigts (4 * 2) et 1 paire de 1 doigt (2 * 1), les pouces.
     
 Avec Deux mains je peux _porter_ quelque chose et au bout j'ai deux petites pince avec lesquelles je peux faire de la _dentelle_.
+```
+
+```
+
 ##
 # Pedagogical organization
 ### A constant present in which there are all the movements
