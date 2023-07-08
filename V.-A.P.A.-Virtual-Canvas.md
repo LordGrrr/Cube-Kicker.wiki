@@ -20,7 +20,7 @@
 ### Function slots are:
 * Associative for integration to the Core-engine state.
 * Dissociative for analyzes (representation) and to be apply with the fitting function (Time-Binding).
-***
+##
 Associative Mode: 10 possible combinations for level 2:
 * `1 + 1 => 1 ` OneShot `XnOR Manual`
 * `1 + 1 => 2 ` Addition
@@ -32,10 +32,6 @@ Associative Mode: 10 possible combinations for level 2:
 * `2 + 2 => 2  ` Free
 * `2 + 2 => 3  ` Free
 * `2 + 2 => 4  ` Addition
-
-
-***
-
 
 ## Parallèle, Stream
 * 2 * 2 = 4 `semi-automatique`
@@ -74,9 +70,9 @@ Contexte:
 * `ONLY IF`: Quand une porteuse à été trouvé, un **filtre-actif** y est automatiquement généré. 
 * `WHAT EVER`: Quand une porteuse à été trouvé mais aucun filtre n'a été généré **(Warning: reaching `stack-overflow`)**. 
 * `MAGIC`: Un **filtre-actif** à été généré mais on ne sait pas pourquoi.
-***
+##
 * `non-thing`: Everything except `thing`. (Mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski))
-
+##
 ### Natural divsion
 ```
 Division
