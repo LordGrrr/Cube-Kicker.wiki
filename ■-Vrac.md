@@ -339,7 +339,7 @@ Combis
 > truc numéro #2: What he has to be.
   
 Exemple à ne pas suivre:
-_"Le monde ce divisant en deux catégorie, nous pouvons établir de façon strictement rigoureuse qu'il existe ceux qui ont un flingue et ceux qui ont pelle.
+_"Le monde ce divisant en deux catégorie, nous pouvons établir de façon strictement rigoureuse qu'il existe ceux qui ont un flingue et ceux qui ont une pelle.
   
 Toi, tu creuses."_
 
