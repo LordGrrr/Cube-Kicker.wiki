@@ -191,8 +191,8 @@ _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 ## _The final explanation of 42_
 **(Spoiler Alert) The answer is 42 = XY**
   
-**D2R2 version:**
 ```
+D2R2 version:
 > 4 are the maximum options aivalable.
 > 2 is the Choices and/or the Mix
 > 1 is the Resultant tchou-tchou le p'tit train 1+1=1 (22)
@@ -202,6 +202,8 @@ Seed (11)
        └─ 2 Choices
           └─ 1 Way direction (Causality)
 ```
+![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/163a3d5d-6a92-4cfd-8a33-9a0bf86c204a)
+
 ## THE  BIG TOP OF THE TOP TOP TOP REVELATION OF THE GIGA MEGA ULTRA WALLALALALAVALAMAPALATAHAJAQAMALALALALAH SECRET OF THE, AND NOT OFF, UNIVERS-(+1)
 Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh Magic! Elles se ferment d'elles même grâce au cheminement conscient ou tout simple par une "prise de conscience".
 >Parenthèse de l'Univers je vous aiiiiiiiiiiiiiime. (Ligne d'inspiration BEYSSONNIENNE)
