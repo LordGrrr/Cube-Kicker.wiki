@@ -1,11 +1,10 @@
 **WIKI UNDER CONSTRUCTION**
   
-Xand / Yand 
+Xand (22) / Yand (21)
   
-Xor / Yor
+Xor (22) / Yor (21)
  
-(12) / (21)
-  
+***
 Qui peut le plus peut le moins. Ni plus, ni moins.
   
 Who can more can less. No more, no less.
@@ -31,7 +30,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 * _(oops! dyslexia detected)_ [Bonus](https://youtu.be/J0objyJ6628)
 
 Consider creating avatar behaviors as if you were programming a robot as it moves through its environment.
-From the pov of the robot, space is moving as if it was static.
+From the pov of the robot, space is moving as if the robot was static.
 ### Concept Game
 * From Time of the Real (thinking) to Real-Time (automated).
 * No tutorial, no predetermination purpose.
