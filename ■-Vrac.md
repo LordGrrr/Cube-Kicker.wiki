@@ -10,6 +10,9 @@ Mummy is ALWAYS **right**.
 
 Daddy is NEVER **wrong**.
 ***
+### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
+### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
+***
  _Engendrer un gradient de Statique à Versatile._
 ***
 Les petites cervelles (alias les cervelles fondues) jugent plus qu'elles ne réfléchissent.
