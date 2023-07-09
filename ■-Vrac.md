@@ -201,6 +201,7 @@ _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 **(Spoiler Alert) The answer is 42 = XY**
   
 ```
+Xand = XnOR
 
 D2R2 version:
 > 4 are the maximum options aivalable.
@@ -212,15 +213,43 @@ Seed (11)
        └─ 2 Choices
           └─ 1 Way direction (Causality)
 
+Xor / Xand (22)
+  ├─ Xor
+  │    ├─ Output a
+  │    └─ Output b
+  └─ Xand
+       ├─ Output a
+       └─ Output b
+
 Input (41)
-  ├─ slot a (11)
-  │    └─ Yand (11)
-  │         └─ Yor (21)
-  │              ├─ Output a
-  │              └─ Output b
-  ├─ slot b
-  ├─ slot c
-  └─ slot d
+  ├─ Canvas slot A (22)
+  │    ├─ Yand
+  │    │    ├─ Output a
+  │    │    └─ Output b
+  │    └─ Yor
+  │         ├─ Output a
+  │         └─ Output b
+  ├─ Canvas slot B (22)
+  │    ├─ Yand
+  │    │    ├─ Output a
+  │    │    └─ Output b
+  │    └─ Yor
+  │         ├─ Output a
+  │         └─ Output b
+  ├─ Canvas slot C (22)
+  │    ├─ Yand
+  │    │    ├─ Output a
+  │    │    └─ Output b
+  │    └─ Yor
+  │         ├─ Output a
+  │         └─ Output b
+  └─ Canvas slot D (22)
+       ├─ Yand
+       │    ├─ Output a
+       │    └─ Output b
+       └─ Yor
+            ├─ Output a
+            └─ Output b
 ```
 ![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/163a3d5d-6a92-4cfd-8a33-9a0bf86c204a)
 
