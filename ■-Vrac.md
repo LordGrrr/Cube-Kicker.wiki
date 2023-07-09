@@ -190,6 +190,7 @@ Exemples:
 _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 ## _The final explanation of 42_
 **(Spoiler Alert) The answer is 42 = XY**
+  
 **D2R2 version:**
 ```
 * 4 are the maximum options aivalable.
