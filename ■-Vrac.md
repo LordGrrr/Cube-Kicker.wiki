@@ -193,9 +193,14 @@ _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
   
 **D2R2 version:**
 ```
-* 4 are the maximum options aivalable.
-* 2 is the Choice and/or the the Mix
-* 1 is the Resultant tchou-tchou le p'tit train 1+1=1 (22)
+> 4 are the maximum options aivalable.
+> 2 is the Choices and/or the Mix
+> 1 is the Resultant tchou-tchou le p'tit train 1+1=1 (22)
+
+Seed (11)
+  └─ 4 possibles
+       └─ 2 Choices
+          └─ 1 Way direction (Causality)
 ```
 ## THE  BIG TOP OF THE TOP TOP TOP REVELATION OF THE GIGA MEGA ULTRA WALLALALALAVALAMAPALATAHAJAQAMALALALALAH SECRET OF THE, AND NOT OFF, UNIVERS-(+1)
 Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh Magic! Elles se ferment d'elles même grâce au cheminement conscient ou tout simple par une "prise de conscience".
