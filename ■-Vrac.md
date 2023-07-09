@@ -2,7 +2,13 @@
 * **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 
 ***
+Maman à **toujours** RAISON.
+  
+Papa n'à **jamais** TORD.
 
+Mummy is ALWAYS **right**.
+
+Daddy is NEVER **wrong**.
 ***
  _Engendrer un gradient de Statique à Versatile._
 ***
@@ -192,6 +198,7 @@ _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 **(Spoiler Alert) The answer is 42 = XY**
   
 ```
+
 D2R2 version:
 > 4 are the maximum options aivalable.
 > 2 is the Choices and/or the Mix
