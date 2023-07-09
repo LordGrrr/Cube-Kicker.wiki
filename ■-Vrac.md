@@ -221,7 +221,7 @@ Xor / Xand (22)
        ├─ Output a
        └─ Output b
 
-Input (41)
+Input (42)
   ├─ Canvas slot A (22)
   │    ├─ Yand
   │    │    ├─ Output a
