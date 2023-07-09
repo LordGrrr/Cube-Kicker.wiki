@@ -1,8 +1,10 @@
 **WIKI UNDER CONSTRUCTION**
   
-Xand / Yand
+Xand / Yand 
   
 Xor / Yor
+ 
+(12) / (21)
 ***
 _"We operate on our invariants (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
