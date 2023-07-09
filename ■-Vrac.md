@@ -208,6 +208,16 @@ Seed (11)
   └─ 4 possibles
        └─ 2 Choices
           └─ 1 Way direction (Causality)
+
+Input (41)
+  ├─ slot a (11)
+  │    └─ Yand (11)
+  │         └─ Yor (21)
+  │              ├─ Output a
+  │              └─ Output b
+  ├─ slot b
+  ├─ slot c
+  └─ slot d
 ```
 ![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/163a3d5d-6a92-4cfd-8a33-9a0bf86c204a)
 
