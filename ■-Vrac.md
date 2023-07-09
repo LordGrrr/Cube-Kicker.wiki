@@ -4,7 +4,7 @@
 ***
 Maman _(alias la Chatte)_ a **toujours** RAISON.
   
-Papa _(alias la Teub)_ n'à **jamais** TORD.
+Papa _(alias la Teub)_ n'a **jamais** TORD.
 
 Mummy is ALWAYS **right**.
 
