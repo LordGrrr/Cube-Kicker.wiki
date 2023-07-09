@@ -5,6 +5,8 @@ Xand / Yand
 Xor / Yor
  
 (12) / (21)
+  
+Ki peut le plus peut le moins. Ni plus, ni moins.
 ***
 _"We operate on our invariants (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
