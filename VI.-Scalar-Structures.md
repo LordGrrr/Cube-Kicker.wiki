@@ -1,12 +1,13 @@
 ## Holographic Structures
 These structures can easily been applied to a circle or a sphere. Therefor an **angular parameter** can be added to it.
 ```
-11-12-13-14
+Dizaine
 ⚫ ▷ ⚪ (1)
 ⚫ ▷ ⚪⚪ or ⚫⚪(2)
 ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪(3)
 ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪(4)
 
+Unité
 ⚪ ▷ ⚫ (1)
 ⚪ ▷ ⚫⚪ or ⚪ ▷ ⚫⚫ (2)
 ⚪ ▷ ⚫⚪⚪ or ⚪ ▷ ⚫⚫⚪ or ⚪ ▷ ⚫⚫⚫ (3)
