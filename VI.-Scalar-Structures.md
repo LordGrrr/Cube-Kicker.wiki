@@ -1,6 +1,57 @@
 ## Holographic Structures
 These structures can easily been applied to a circle or a sphere. Therefor an **angular parameter** can be added to it.
 ```
+⚫ ▷ ⚪ (1)
+⚪ ▷ ⚫ (1)
+
+⚫ ▷ ⚪ (1)
+⚪ ▷ ⚫⚪ (2)
+
+⚫ ▷ ⚪ (1)
+⚪ ▷ ⚫⚪⚪ (3)
+
+⚫ ▷ ⚪ (1)
+⚪ ▷ ⚫⚪⚪⚪ (4)
+
+⚫ ▷ ⚪⚪ ou ⚫⚪(2)
+⚪ ▷ ⚫ (1)
+
+⚫ ▷ ⚪⚪ ou ⚫⚪(2)
+⚪ ▷ ⚫⚪ (2)
+
+⚫ ▷ ⚪⚪ ou ⚫⚪(2)
+⚪ ▷ ⚫⚪⚪ (3)
+
+⚫ ▷ ⚪⚪ ou ⚫⚪(2)
+⚪ ▷ ⚫⚪⚪⚪ (4)
+
+⚫ ▷ ⚪⚪⚪ ou ⚫⚪⚪ ou ⚫⚫⚪(3)
+⚪ ▷ ⚫ (1)
+
+⚫ ▷ ⚪⚪⚪ ou ⚫⚪⚪ ou ⚫⚫⚪(3)
+⚪ ▷ ⚫⚪ (2)
+
+⚫ ▷ ⚪⚪⚪ ou ⚫⚪⚪ ou ⚫⚫⚪(3)
+⚪ ▷ ⚫⚪⚪ (3)
+
+⚫ ▷ ⚪⚪⚪ ou ⚫⚪⚪ ou ⚫⚫⚪(3)
+⚪ ▷ ⚫⚪⚪⚪ (4)
+
+⚫ ▷ ⚪⚪⚪⚪ ou ⚫⚪⚪⚪ ou ⚫⚫⚪⚪ ou ⚫⚫⚫⚪(4)
+⚪ ▷ ⚫ (1)
+
+⚫ ▷ ⚪⚪⚪⚪ ou ⚫⚪⚪⚪ ou ⚫⚫⚪⚪ ou ⚫⚫⚫⚪(4)
+⚪ ▷ ⚫⚪ (2)
+
+⚫ ▷ ⚪⚪⚪⚪ ou ⚫⚪⚪⚪ ou ⚫⚫⚪⚪ ou ⚫⚫⚫⚪(4)
+⚪ ▷ ⚫⚪⚪ (3)
+
+⚫ ▷ ⚪⚪⚪⚪ ou ⚫⚪⚪⚪ ou ⚫⚫⚪⚪ ou ⚫⚫⚫⚪(4)
+⚪ ▷ ⚫⚪⚪⚪ (4)
+
+
+```
+```
 #: digit number
 (##):Iteration code
 
