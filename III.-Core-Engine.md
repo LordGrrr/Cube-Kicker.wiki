@@ -294,7 +294,7 @@ Field
 ## Field
 ### Processing Cell
 **[+] Field** Processing Cell, 1D, 2D or 3D 
-* **Fields** take Vectors in **Input** and distribute on neighbors as **Output**.
+* **Fields** take Vectors as **Input** and distribute them on neighbors as **Output**.
 * Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
 > **Semantic:** **Fields** are the **Context** when dealing with the Vectors.
 ## Vectors
