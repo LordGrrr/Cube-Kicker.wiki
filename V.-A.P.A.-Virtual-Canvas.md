@@ -11,6 +11,10 @@ Seed (44)
  └─ 2²
      └─ 4
 ```
+```
+Xor / Yor
+XnOr / Yand
+```
 ### Player level 1 to 4
 **(Warning: Any player can be downgraded and reach the OOPS level (zero))**
 ### Virtual Canvas is made of 5 Slots  only [ABCDE]
