@@ -1,6 +1,7 @@
 ## Holographic Structures
 These structures can easily been applied to a circle or a sphere. Therefor an **angular parameter** can be added to it.
 ```
+11-12-13-14
 ⚫ ▷ ⚪ (1)
 ⚪ ▷ ⚫ (1)
 
@@ -16,6 +17,7 @@ These structures can easily been applied to a circle or a sphere. Therefor an **
 ⚫ ▷ ⚪⚪ ou ⚫⚪(2)
 ⚪ ▷ ⚫ (1)
 
+21-22-23-24
 ⚫ ▷ ⚪⚪ ou ⚫⚪(2)
 ⚪ ▷ ⚫⚪ (2)
 
@@ -25,6 +27,7 @@ These structures can easily been applied to a circle or a sphere. Therefor an **
 ⚫ ▷ ⚪⚪ ou ⚫⚪(2)
 ⚪ ▷ ⚫⚪⚪⚪ (4)
 
+31-32-33-34
 ⚫ ▷ ⚪⚪⚪ ou ⚫⚪⚪ ou ⚫⚫⚪(3)
 ⚪ ▷ ⚫ (1)
 
@@ -37,6 +40,7 @@ These structures can easily been applied to a circle or a sphere. Therefor an **
 ⚫ ▷ ⚪⚪⚪ ou ⚫⚪⚪ ou ⚫⚫⚪(3)
 ⚪ ▷ ⚫⚪⚪⚪ (4)
 
+41-42-43-44
 ⚫ ▷ ⚪⚪⚪⚪ ou ⚫⚪⚪⚪ ou ⚫⚫⚪⚪ ou ⚫⚫⚫⚪(4)
 ⚪ ▷ ⚫ (1)
 
