@@ -145,15 +145,6 @@ Kinetic
    └─── Stack: <timeStamp, Vector3[]>
 ```
 ## Les Champs de Blocs, Blocks-Field
-### Les Champs
-> **Fields**
-```
-Field
-  ├─── uid: <uint>
-  ├─── Data: <Datagram>
-  ├─── Particles: <particle[]>
-  └─── Kinetics: <Kinetic[]>
-```
 ### Les Blocs
 > **Blocks**
 * Les Blocs contiennent des Champs qui contiennent des Particules, issues des Flux.
@@ -164,6 +155,16 @@ Block
    ├─── uid: <uint>
    ├─── Data: <Datagram>
    └─── Fields: <Field[]>
+```
+
+### Les Champs
+> **Fields**
+```
+Field
+  ├─── uid: <uint>
+  ├─── Data: <Datagram>
+  ├─── Particles: <particle[]>
+  └─── Kinetics: <Kinetic[]>
 ```
 
 # Les Configuration Polarisées
