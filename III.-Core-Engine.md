@@ -42,7 +42,7 @@ L'ensemble de **tous** les **Datagrammes** représentent l'état **Actuel** du S
 ## Flux
 > **Streams**
   
-Les **Flux** transportent les signaux d'**Entrée** vers la **Sortie** et non de valeur qu'à l'instant T.
+Les **Flux** transportent les signaux d'**Entrée** vers la **Sortie** et non de valeur qu'à l'instant T dans le Contexte C.
   
 Les flux possèdent une pile (Stack)
 ```
