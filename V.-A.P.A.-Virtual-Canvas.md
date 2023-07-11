@@ -1,6 +1,16 @@
 # _Draft page_
 ## Coder & Debugger (De 1 vers 2 et de 2 vers 1) 
-
+```
+Seed (44)
+ ├─ 2 + 2
+ │   └─ 4
+ ├─ 2 * 2
+ │   └─ 4
+ ├─ 2! 
+ │   └─ 4  
+ └─ 2²
+     └─ 4
+```
 ### Player level 1 to 4
 **(Warning: Any player can be downgraded and reach the OOPS level (zero))**
 ### Virtual Canvas is made of 5 Slots  only [ABCDE]
