@@ -5,13 +5,10 @@ These structures can easily been applied to a circle or a sphere. Therefor an **
 ⚫ ▷ ⚪ (1)
 ⚪ ▷ ⚫ (1)
 
-⚫ ▷ ⚪ (1)
 ⚪ ▷ ⚫⚪ (2)
 
-⚫ ▷ ⚪ (1)
 ⚪ ▷ ⚫⚪⚪ (3)
 
-⚫ ▷ ⚪ (1)
 ⚪ ▷ ⚫⚪⚪⚪ (4)
 ```
 ```
@@ -19,13 +16,10 @@ These structures can easily been applied to a circle or a sphere. Therefor an **
 ⚫ ▷ ⚪⚪ or ⚫⚪(2)
 ⚪ ▷ ⚫ (1)
 
-⚫ ▷ ⚪⚪ or ⚫⚪(2)
 ⚪ ▷ ⚫⚪ (2)
 
-⚫ ▷ ⚪⚪ or ⚫⚪(2)
 ⚪ ▷ ⚫⚪⚪ (3)
 
-⚫ ▷ ⚪⚪ or ⚫⚪(2)
 ⚪ ▷ ⚫⚪⚪⚪ (4)
 ```
 ```
@@ -33,13 +27,10 @@ These structures can easily been applied to a circle or a sphere. Therefor an **
 ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪(3)
 ⚪ ▷ ⚫ (1)
 
-⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪(3)
 ⚪ ▷ ⚫⚪ (2)
 
-⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪(3)
 ⚪ ▷ ⚫⚪⚪ (3)
 
-⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪(3)
 ⚪ ▷ ⚫⚪⚪⚪ (4)
 ```
 ```
@@ -47,13 +38,10 @@ These structures can easily been applied to a circle or a sphere. Therefor an **
 ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪(4)
 ⚪ ▷ ⚫ (1)
 
-⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪(4)
 ⚪ ▷ ⚫⚪ (2)
 
-⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪(4)
 ⚪ ▷ ⚫⚪⚪ (3)
 
-⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪(4)
 ⚪ ▷ ⚫⚪⚪⚪ (4)
 
 ```
