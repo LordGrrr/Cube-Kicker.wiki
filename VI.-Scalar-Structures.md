@@ -2,19 +2,18 @@
 These structures can easily been applied to a circle or a sphere. Therefor an **angular parameter** can be added to it.
 ```
 Dizaine
-⚫ ▷ ⚪ (1)
-⚫ ▷ ⚪⚪ or ⚫⚪(2)
-⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪(3)
-⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪(4)
+1# ⚫ ▷ ⚪ (1)
+2# ⚫ ▷ ⚪⚪ or ⚫⚪(2)
+3# ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪(3)
+4# ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪(4)
 
 Unité
-⚪ ▷ ⚫ (1)
-⚪ ▷ ⚫⚪ or ⚪ ▷ ⚫⚫ (2)
-⚪ ▷ ⚫⚪⚪ or ⚪ ▷ ⚫⚫⚪ or ⚪ ▷ ⚫⚫⚫ (3)
-⚪ ▷ ⚫⚪⚪⚪ or  ⚫⚫⚪⚪ or  ⚫⚫⚫⚪ or  ⚫⚫⚫⚫ (4)
+#1 ⚪ ▷ ⚫ (1)
+#2 ⚪ ▷ ⚫⚪ or ⚪ ▷ ⚫⚫ (2)
+#3 ⚪ ▷ ⚫⚪⚪ or ⚪ ▷ ⚫⚫⚪ or ⚪ ▷ ⚫⚫⚫ (3)
+#4 ⚪ ▷ ⚫⚪⚪⚪ or  ⚫⚫⚪⚪ or  ⚫⚫⚫⚪ or  ⚫⚫⚫⚫ (4)
 ```
 ```
-#: digit number
 (##):Iteration code
 
 ⚫ (11)
