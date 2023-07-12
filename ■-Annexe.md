@@ -130,7 +130,7 @@
   </table>
 </html>
 
-## Structures Coding
+# Structures Coding
 ```
 Dizaine
 1# ⚫ ▷ ⚪ (1)
@@ -144,7 +144,50 @@ Unité
 #3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫ (3)
 #4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫ (4)
 ```
+# Blocks
+```
+Block
+  ├─ Fields
+  │    ├─ Input Stream
+  │    ├─ Process Layer
+  │    │    ├─ Kinetics  
+  │    │    └─ Particles
+  │    └─ Output Stream  
+  └─ Fields
+       ├─ Input Stream
+       ├─ Process Layer
+       │    ├─ Kinetics  
+       │    └─ Particles
+       └─ Output Stream   
 
+Kinetic
+   ├─── uid
+   ├─── Data
+   ├─── Config
+   ├─── Particles
+   ├─── Positions
+   └─── Positions Stack
+
+Particle
+   ├─── uid
+   ├─── Datagram
+   └─── Polarity
+
+```
+## Nexus
+```
+Particle (22) 
+  ├─ (+1) Catalysis
+  │    ├─ Config A
+  │    │    └─ [+1] Vector
+  │    └─ Config B
+  │         └─ [+1] Vector
+  └─ (-1) Inhibit
+       ├─ Config A
+       │    └─ [-1] Vector
+       └─ Config B
+            └─ [-1] Vector
+```
 ***
 # Les Cercles Relationnels
 ![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
