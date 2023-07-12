@@ -1,8 +1,8 @@
 **WIKI UNDER CONSTRUCTION**
   
-Xand (22) / Yand (21)
+**Xand** (22) / **Yand** _inputs:(21); outputs:(12)_
   
-Xor (22) / Yor (21)
+**Xor** (22) / **Yor**  _inputs:(21); outputs:(12)_
  
 ***
 Qui peut le plus peut le moins. Ni plus, ni moins.
