@@ -130,6 +130,21 @@
   </table>
 </html>
 
+## Structures Coding
+```
+Dizaine
+1# ⚫ ▷ ⚪ (1)
+2# ⚫ ▷ ⚪⚪ or ⚫⚪(2)
+3# ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪(3)
+4# ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪(4)
+
+Unité
+#1 ⚪ ▷ ⚫ (1)
+#2 ⚪ ▷ ⚫⚪ or ⚫⚫ (2)
+#3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫ (3)
+#4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫ (4)
+```
+
 ***
 # Les Cercles Relationnels
 ![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
