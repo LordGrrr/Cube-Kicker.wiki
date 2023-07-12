@@ -214,10 +214,107 @@ Unité
 
 
 ```
-## Holomorphic Structures
-Structures combining several different holographic structures.
+**2 Configurations commutatives**
+<html>
+  <table>
+    <tr>
+      <th>1. Magnetism</th>
+      <th>  </th>
+      <th>2. Similarity</th>
+    </tr>
+    <tr>
+      <td>+ Attracts -</td>
+      <td>  </td>
+      <td>+ Attracts +</td>
+    </tr>
+    <tr>
+      <td>- Attracts  +</td>
+      <td>  </td>
+      <td>- Attracts -</td>
+    </tr>
+    <tr>
+      <td>+ Repulses +</td>
+      <td>  </td>
+      <td>+ Repulses -</td>
+    </tr>
+    <tr>
+      <td>- Repulses -</td>
+      <td>  </td>
+      <td>- Repulses +</td>
+    </tr>
+      <td>  </td>
+      <td>  </td>
+      <td>  </td>
+    <tr>
+      <th>Generates<br>(+-/-+)<br><i>neutrality</i></th>
+      <td>  </td>
+      <th>Generates<br>(++)<br>&<br>(--)</th>
+    </tr>
+    <tr>
+      <th>Dissociates<br>(++)<br>&<br>(--)</th>
+      <td>  </td>
+      <th>Dissociates<br>(+-/-+)<br><i>Random</i></th>
+    </tr>
+  </table>
+</html>
+
+### Run-away
+> **Run-away** _merci mr Petit_
   
-_hmmm, I see trees are green and red roses too._
+**4 Configurations non-commutatives**
+<html>
+  <table>
+    <tr>
+      <th>a. Run-away</th>
+      <th>b. Run-away</th>
+      <th>c. Run-away</th>
+      <th>d. Run-away</th>
+    </tr>
+    <tr>
+      <td>+ Attracts +</td>
+      <td>- Attracts -</td>
+      <td>- Attracts +</td>
+      <td>- Attracts -</td>
+    </tr>
+<tr>
+      <td>+ Attracts -</td>
+      <td>+ Attracts -</td>
+      <td>+ Attracts +</td>
+      <td>- Attracts +</td>
+    </tr>
+<tr>
+      <td>- Repulses +</td>
+      <td>- Repulses +</td>
+      <td>+ Repulses -</td>
+      <td>+ Repulses -</td>
+    </tr>
+    <tr>
+      <td>- Repulses -</td>
+      <td>+ Repulses +</td>
+      <td>- Repulses -</td>
+      <td>+ Repulses +</td>
+    </tr>
+    <tr>
+       <td> </td>
+      <td> </td>
+      <td> </td>
+      <td> </td>
+    </tr>
+    <tr>
+      <th>Generates<br>(++)<br>&<br>[#0:+, #1:-]</th>
+      <th>Generates<br>(--)<br>&<br>[#0:+, #1:-]</th>
+      <th>Generates<br>(++)<br>&<br>[#0:-, #1:+]</th>
+      <th>Generates<br>(--)<br>&<br>[#0:-, #1:+]</th>
+    </tr>
+   <tr>
+      <th>Dissociates<br>[#0:-, #1:+]<br>&<br>(--)</th>
+      <th>Dissociates<br>[#0:-, #1:+]<br>&<br>(++)</th>
+      <th>Dissociates<br>[#0:+, #1:-]<br>&<br>(--)</th>
+      <th>Dissociates<br>[#0:+, #1:-]<br>&<br>(++)</th>
+    </tr>
+  </table>
+</html>
+
 ## A.P.A.
 ```
 Seed (44)
