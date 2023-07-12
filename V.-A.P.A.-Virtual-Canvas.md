@@ -86,18 +86,18 @@ Contexte:
 ### Natural divsion
 ```
 Division
-   ├─ [A] (1) = 1
-   ├─ [B] (2) = 1
+   ├─ [A] = 1
+   ├─ [B] = 1
    │    ├─ slot = 0.5
    │    └─ slot = 0.5
-   ├─ [C] (22) = 1
+   ├─ [C] = 1
    │     ├─ slot = 0.5
    │     │    ├─ slot = 0.25
    │     │    └─ slot = 0.25
    │     └─ slot = 0.5
    │          ├─ slot = 0.25
    │          └─ slot = 0.25
-   └─ [D] (22) = 1
+   └─ [D] = 1
         ├─ slot = 0.5
         │    ├─ slot = 0.25
         │    │    ├─ slot = 0.125
