@@ -49,13 +49,6 @@ Associative Mode: 10 possible combinations for level 2:
 * 2 + 2 = 4 `manuel`
 * 2 * 2 = 4 `semi-automatique`
 * 2² = 4 `automatique`
-* 2! = 4 `flash` (Run-away)
-```
-Seed (44)
-  ├─ 2 + 2
-  ├─ 2 * 2
-  ├─ 2²
-  └─ 2!
 ```
 
 ##
