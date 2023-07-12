@@ -164,8 +164,6 @@ Kinetic
    ├─── uid
    ├─── Data
    ├─── Config
-   ├─── Particles
-   ├─── Positions
    └─── Positions Stack
 
 Particle
