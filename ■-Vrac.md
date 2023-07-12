@@ -376,3 +376,13 @@ _"Le monde ce divisant en deux catégorie, nous pouvons établir de façon stric
 _Toi, tu creuses."_
 
 [extrait](https://youtu.be/hCRZicO9Bhk)
+
+***
+Qui peut le plus peut le moins. Ni plus, ni moins.
+  
+Who can more can less. No more, no less.
+***
+_"We operate on our invariants (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
+
+**Laurent Beysson**
+***
