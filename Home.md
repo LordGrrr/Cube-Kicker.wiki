@@ -1,9 +1,4 @@
 **WIKI UNDER CONSTRUCTION**
-> Xand = XnOr
-  
-**Xand** (22) / **Yand** _inputs:(21); outputs:(12)_
-  
-**Xor** (22) / **Yor**  _inputs:(21); outputs:(12)_
  
 # Welcome to the Cube-Kicker wiki!
 Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
