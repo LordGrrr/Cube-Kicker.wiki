@@ -88,29 +88,29 @@ Contexte:
 Division
    ├─ [A] = 1
    ├─ [B] = 1
-   │    ├─ slot = 0.5
+   │  Ω ├─ slot = 0.5
    │    └─ slot = 0.5
    ├─ [C] = 1
    │     ├─ slot = 0.5
-   │     │    ├─ slot = 0.25
+   │   Ω │  Ω ├─ slot = 0.25
    │     │    └─ slot = 0.25
    │     └─ slot = 0.5
-   │          ├─ slot = 0.25
+   │        Ω ├─ slot = 0.25
    │          └─ slot = 0.25
    └─ [D] = 1
         ├─ slot = 0.5
         │    ├─ slot = 0.25
-        │    │    ├─ slot = 0.125
+      Ω │  Ω │  Ω ├─ slot = 0.125
         │    │    └─ slot = 0.125
         │    └─ slot = 0.25
-        │         ├─ slot = 0.125
+        │       Ω ├─ slot = 0.125
         │         └─ slot = 0.125
         └─ slot = 0.5
              ├─ slot = 0.25
-             │    ├─ slot = 0.125
+           Ω │  Ω ├─ slot = 0.125
              │    └─ slot = 0.125
              └─ slot = 0.25
-                  ├─ slot = 0.125
+                Ω ├─ slot = 0.125
                   └─ slot = 0.125
        
 ```
