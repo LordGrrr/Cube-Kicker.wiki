@@ -39,6 +39,9 @@ _**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatis�
 The A.P.A. is the interface between the Human, the computer and the Physics.
   
 **The player builds his course manually and learns to manage his A.P.A.**
+  
+![Decagon_small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fdf70018-49ab-4c96-854a-c4d28c76db48)
+
 ## La Jonction de l'Inter
 L'A.P.A. représente la confluence de toutes les configurations statiques et dynamiques pouvant être manipulable. Càd Appréhendable par le manuel, par les mains.
 ## Les Mains de l'Humain
