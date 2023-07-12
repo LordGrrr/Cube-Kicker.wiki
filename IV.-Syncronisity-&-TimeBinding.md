@@ -9,7 +9,7 @@ Distance
  │           └─ #3 Second event
  │               └─ #4 Active-filter
  └─ Spatial
-     └─ #1 First eventq
+     └─ #1 First event
          └─ #2 Second event
              └─ #3 Active-filter
 ```
