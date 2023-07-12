@@ -65,21 +65,7 @@ Avec Deux mains je peux _porter_ quelque chose et au bout j'ai deux petites pinc
 
 ```
 
-##
-# Pedagogical organization
-### A constant present in which there are all the movements
-_French zone_
-  
-[Lien vers le projet Escape-Game](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#postulat-ma%C3%AEtre)
-* La première marche c'est la physique (chimie [cf. Alain](https://fr.wikipedia.org/wiki/Alain_(philosophe)#:~:text=Le%20but%20de%20sa%20philosophie,m%C3%A9fier%20des%20id%C3%A9es%20toutes%20faites.), thermodynamique et [entropie](https://fr.wikipedia.org/wiki/Entropie)).
-* La deuxième c'est la biologie ([Division cellulaire](https://www.youtube.com/@NikonInstrumentsInc)).
-* La troisième est la physiologie (Médecine).
-* La quatrième marche est la psyché (Monde intérieur).
-> **[Sanity warning:](https://www.amazon.fr/Science-Sanity-Introduction-Non-Aristotelian-Semantics/dp/0937298018)** A partir de là, on arrête l'escalier !!!
-* Psyché **engendre** la pensée,
-* Qui **fait l'Amour** à la Psyché,
-* Qui **engendre** les idées,
-* Qui **nourrissent** la pensée.
+
 
 ## Inspiration
 * [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=isch)
