@@ -1,13 +1,11 @@
 # _Draft page_
 ## Coder & Debugger (De 1 vers 2 et de 2 vers 1) 
 ```
-Seed (44)
+Seed (34)
  ├─ 2 + 2
  │   └─ 4
  ├─ 2 * 2
- │   └─ 4
- ├─ 2! 
- │   └─ 4  
+ │   └─ 4 
  └─ 2²
      └─ 4
 ```
