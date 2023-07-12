@@ -44,7 +44,7 @@ From the pov of the robot, space is moving as if the robot was static.
 # A.P.A.
 _**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatisé_
   
-The A.P.A. is the interface between the Human and the computer.
+The A.P.A. is the interface between the Human, the computer and the Physics.
   
 **The player builds his course manually and learns to manage his A.P.A.**
 ## La Jonction de l'Inter
