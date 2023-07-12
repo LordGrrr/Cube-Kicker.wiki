@@ -9,10 +9,13 @@ Seed (34)
  └─ 2²
      └─ 4
 ```
-```
-Xor / Yor
-XnOr / Yand
-```
+##
+> Xand = XnOr
+  
+**Xand** (22) / **Yand** _inputs:(21); outputs:(12)_
+  
+**Xor** (22) / **Yor**  _inputs:(21); outputs:(12)_
+##
 ### Player level 1 to 4
 **(Warning: Any player can be downgraded and reach the OOPS level (zero))**
 ### Virtual Canvas is made of 5 Slots  only [ABCDE]
