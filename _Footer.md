@@ -1,10 +1,9 @@
 **Tentative de psyché DIGITALE**
 ```
-Seed (44)
+Seed (34)
   ├─ 2 + 2
   ├─ 2 * 2
-  ├─ 2²
-  └─ 2!
+  └─ 2²
 ```
 _**Psyché engendre la pensée,
 qui fait l'Amour à la Psyché,
