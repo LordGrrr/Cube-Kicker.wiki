@@ -46,15 +46,15 @@ The A.P.A. is the interface between the Human, the computer and the Physics.
 L'A.P.A. représente la confluence de toutes les configurations statiques et dynamiques pouvant être manipulable. Càd Appréhendable par le manuel, par les mains.
 
 ```
-Configurations
+Setup
   ├─ Topological
-  │   ├─ Magnetism 
-  │   └─ Similarity  
+  │   ├─ Magnetism  [x]
+  │   └─ Similarity [ ] 
   └─ Dynamic        
-      ├─ Run-away A  
-      ├─ Run-away B   
-      ├─ Run-away C   
-      └─ Run-away D     
+      ├─ Run-away A [ ]  
+      ├─ Run-away B [x]   
+      ├─ Run-away C [ ]  
+      └─ Run-away D [ ]     
 ```
 
 ## Les Mains de l'Humain
