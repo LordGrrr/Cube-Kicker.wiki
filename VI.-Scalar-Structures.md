@@ -214,6 +214,10 @@ Unité
 
 
 ```
+## Switches
+![Diagramme sans nom drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/118e7d38-d046-4b75-82de-3f8ae5c82de5)
+
+
 **2 Configurations commutatives**
 <html>
   <table>
@@ -317,13 +321,11 @@ Unité
 
 ## A.P.A.
 ```
-Seed (44)
+Seed (34)
  ├─ 2 + 2
  │   └─ 4
  ├─ 2 * 2
  │   └─ 4
- ├─ 2! 
- │   └─ 4  
  └─ 2²
      └─ 4
 ```
