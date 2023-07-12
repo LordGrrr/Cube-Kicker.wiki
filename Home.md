@@ -44,6 +44,19 @@ The A.P.A. is the interface between the Human, the computer and the Physics.
 
 ## La Jonction de l'Inter
 L'A.P.A. représente la confluence de toutes les configurations statiques et dynamiques pouvant être manipulable. Càd Appréhendable par le manuel, par les mains.
+
+```
+Configurations
+  ├─ Topological
+  │   ├─ Magnetism 
+  │   └─ Similarity  
+  └─ Dynamic        
+      ├─ Run-away A  
+      ├─ Run-away B   
+      ├─ Run-away C   
+      └─ Run-away D     
+```
+
 ## Les Mains de l'Humain
 1 paire de 4 doigts (4 * 2) et 1 paire de 1 doigt (2 * 1), les pouces.
     
