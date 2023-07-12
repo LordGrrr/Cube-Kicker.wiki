@@ -5,15 +5,6 @@
   
 **Xor** (22) / **Yor**  _inputs:(21); outputs:(12)_
  
-***
-Qui peut le plus peut le moins. Ni plus, ni moins.
-  
-Who can more can less. No more, no less.
-***
-_"We operate on our invariants (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
-
-**Laurent Beysson**
-***
 # Welcome to the Cube-Kicker wiki!
 Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
   
