@@ -1,4 +1,5 @@
 **WIKI UNDER CONSTRUCTION**
+> Xand = XnOr
   
 **Xand** (22) / **Yand** _inputs:(21); outputs:(12)_
   
