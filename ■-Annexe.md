@@ -179,10 +179,10 @@ Particle (22)
   │    ├─ Config A
   │    │    └─ [+1] Vector
   │    └─ Config B
-  │         └─ [+1] Vector
+  │         └─ [-1] Vector
   └─ (-1) Inhibit
        ├─ Config A
-       │    └─ [-1] Vector
+       │    └─ [+1] Vector
        └─ Config B
             └─ [-1] Vector
 ```
