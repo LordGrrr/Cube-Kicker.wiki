@@ -67,7 +67,7 @@ Avec Deux mains je peux _porter_ quelque chose et au bout j'ai deux petites pinc
 * [www.inter-zone.org](https://www.inter-zone.org/)
 * * [interzone-news.blogspot.com](https://interzone-news.blogspot.com/2023/02/alfred-korzybski-les-mathematiques-un.html)
 ##
-> _human knowledge of the world is limited both by the human nervous system and the languages humans have developed, and thus no one can have direct access to reality, given that the most we can know is that which is filtered through the brain's responses to reality_
+> _"human knowledge of the world is limited both by the human nervous system and the languages humans have developed, and thus no one can have direct access to reality, given that the most we can know is that which is filtered through the brain's responses to reality."_
 
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
 ##
@@ -77,7 +77,7 @@ Avec Deux mains je peux _porter_ quelque chose et au bout j'ai deux petites pinc
   
 [Antoine de Saint Exupéry](https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry)
 ##
-> (fr) _En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche._
+> (fr) _"En France, des chercheurs on en trouve mais [des trouveurs](https://www.jp-petit.org/humour_2014/humour_2014.htm) on en cherche."_
 >  
 > (en) _"In France, we find researchers but we are looking for finders."_
   
