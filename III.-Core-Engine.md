@@ -33,23 +33,64 @@ Datagram
                     ├── <Datagram.uid>
                     └── data channel
 ```
-## État Réel du Système
-> **Real-State**
+## Real-State
+> **État Réel du Système**
 
-L'ensemble de **tous** les **Datagrammes** représentent l'état **Actuel** du Système.
+The set of all Datagrams represent the Current state of the System.
+## Streams
+Streams carry input signals toward the output. A Partial Persistence belong to the Stream.
 
-# Flux et Tampons
-## Flux
-> **Streams**
-  
-Les **Flux** transportent les signaux d'**Entrée** vers la **Sortie** et non de valeur qu'à l'instant T dans le Contexte C.
-  
-Les flux possèdent une pile (Stack)
 ```
 Stream
   ├─── uid: <uint>
   ├─── data: <Datagram>
   └─── Stack: <Timestamp, Datagram[]>
+```
+## Blocks
+> **Les Blocs**
+
+* Blocks contain Fields.
+* Blocks Simulate Space with the Kinetic Layer
+
+```
+Block
+   ├─── uid: <uint>
+   ├─── Data: <Datagram>
+   ├─── Kinetics: <Kinetic[]>
+   └─── Fields: <Field[]>
+```
+
+## Fields
+> **Les Champs**
+  
+```
+Field
+  ├─── uid: <uint>
+  ├─── Data: <Datagram>
+  └─── Particles: <particle[]>
+```
+
+## Kinetics
+> La couche Kinetique.
+  
+The Kinetic Layer is the Resultant of all the Particles submitted to a Field.
+```
+Kinetic
+   ├─── uid: <uint>
+   ├─── Data: <Datagram>
+   ├─── Polarized Config
+   └─── Stack: <timeStamp, Vector3[]>
+```
+
+## Particle
+_a predetermined destiny_
+  
+A Particle born from a Stream and goes towards a another.
+```
+Particle
+   ├─── uid: <uint>
+   ├─── Data: <Datagram>
+   └─── Polarité: <polarity>
 ```
 ### Opérateurs de Flux
 > **Stream Operators**
@@ -61,18 +102,6 @@ Les Opérateurs de Flux sont l' **Addition [+]**, la **Soustraction [-]** et le 
 ### Commutatif et non-Commutatif
 * Commutatif: **A + B = B + A**
 * non-Commutatif: **A - B != B - A** et **A / B != B / A**
-
-Soit **A**, **B** deux **Flux** et **C** leur **Résultante**.
-```
-Stream A, B, C
-
-C = A + B
-
-C = A - B
-C = B - A
-C = A / B
-C = B / A
-```
 
 
 ## Tampons
@@ -88,84 +117,11 @@ Les Espaces A et B se superposent dans le **Temps** (Synchronicité).
 > **Booleans**
   
 Les Opérateurs de **Tampon** sont **union**, **inter**, **sans** et **Différenciel**.
-```
-enum StreamOperator { union = -1, without = 0, inter = 1, differencial = 2 }
-```
-```
-Stream A, B, C; 
 
-C = new Stream(A, B, StreamOperator.union);    // (A + B) = (B + A)
-C = new Stream(A, B, StreamOperator.inter);    // (A - B) + (B - A)
-C = new Stream(A, B, StreamOperator.without);  // (A - B)
-C = new Stream(B, A, StreamOperator.without);  // (B - A)
-
-C = new Stream(A, B, StreamOperator.differencial); // (A / B)
-C = new Stream(B, A, StreamOperator.differencial); // (B / A)
-```
 ##
-# L'Espace des Champs
-> **Space Fields**
-  
-**L'Espace des Champs** est un ensemble de **Buffers**.
-## Process-Zone
-* Les **Paramètres** d'Éntrées sont les **Particules**.
-* **Process** de **Transformation Vectoriel**.
-* La  **Résultante** de Sortie est la **Distribution aux Champs Connexes**.
-
 ### Transversale
 Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
-## La Particule
-_un destin Prédéterminé_
-  
-Un Particule née d'un Flux (-1) et se dirige vers un Flux (+1) .
 
-* Un identifiant unique **uid**
-* Vient avec une **Polarité (+)** ou **(-)**.
-* Un valeur **Charge**.
-* Et une **Configuration Polarisée**.
-
-```
-Particle
-   ├─── uid: <uint>
-   ├─── Data: <Datagram>
-   └─── Polarité: <polarity>
-```
-**Les Particules** n'acquièrent une Position et une Vitesse que dans **l'Espace** des **Blocks-Field**.
-## La Couche Kinétique
-> **The Kinetic Layer**
-  
-La Couche **Kinetic** est la Résultante d'un ensemble de Particules soumis à une Configuration Polarisées.
-```
-Kinetic
-   ├─── uid: <uint>
-   ├─── Data: <Datagram>
-   ├─── Config
-   └─── Stack: <timeStamp, Vector3[]>
-```
-## Les Champs de Blocs, Blocks-Field
-### Les Blocs
-> **Blocks**
-* Les Blocs contiennent des Champs qui contiennent des Particules, issues des Flux.
-* Les Blocs engendre des couches **Kinétiques** pour simuler les Particules dans un Espace.
-* Les Blocs Calculs le déplacement des Particules, leurs **Transformation**.
-
-```
-Block
-   ├─── uid: <uint>
-   ├─── Data: <Datagram>
-   ├─── Kinetics: <Kinetic[]>
-   └─── Fields: <Field[]>
-```
-
-### Les Champs
-> **Fields**
-```
-Field
-  ├─── uid: <uint>
-  ├─── Data: <Datagram>
-  └─── Particles: <particle[]>
-
-```
 
 # Les Configuration Polarisées
 > **Polarized Configurations**
