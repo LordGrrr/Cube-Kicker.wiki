@@ -216,8 +216,10 @@ Unité
 ```
 ##
 ![AlgoStream drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/77f18258-d2d3-4b72-8040-c0f23aa9ae38)
+![AlgoStream_2-1 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8275653f-2bd0-4798-8249-79b506fcf176)
 
 ## Switches
+### 2! + 2!
 ![Diagramme sans nom drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/118e7d38-d046-4b75-82de-3f8ae5c82de5)
 
 
@@ -326,11 +328,35 @@ Unité
 ```
 Root
  ├─ 2! + 2!
- │   └─ 4
+ │   ├─ ⚫⚪
+ │   ├─ ⚫⚫
+ │   ├─ ⚪⚫
+ │   └─ ⚪⚪
  ├─ 2 + 2
- │   └─ 4
+ │   ├─ ⚫⚪⚪⚪
+ │   │   ├─ ⚪⚫⚪⚪
+ │   │   ├─ ⚪⚪⚫⚪
+ │   │   └─ ⚪⚪⚪⚫
+ │   ├─ ⚫⚫⚪⚪
+ │   │   ├─ ⚫⚪⚫⚪
+ │   │   ├─ ⚫⚪⚪⚫
+ │   │   ├─ ⚪⚫⚫⚪
+ │   │   └─ ⚪⚪⚫⚫
+ │   ├─ ⚫⚫⚫⚪
+ │   │   ├─ ⚫⚫⚪⚫
+ │   │   ├─ ⚫⚪⚫⚫
+ │   │   └─ ⚪⚫⚫⚫
+ │   └─ ⚫⚫⚫⚫
  ├─ 2 * 2
- │   └─ 4
+ │  ├─ ⚪⚪⚫⚫
+ │  ├─ ⚪⚫⚪⚫
+ │  ├─ ⚫⚫⚪⚪
+ │  └─ ⚫⚪⚫⚪
  └─ 2²
-     └─ 4
+     ├─ ⚪⚫
+     │  ├─ ⚪⚪⚫⚫
+     │  └─ ⚪⚫⚪⚫
+     └─ ⚫⚪
+        ├─ ⚫⚫⚪⚪
+        └─ ⚫⚪⚫⚪
 ```
