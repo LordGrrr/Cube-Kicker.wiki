@@ -60,16 +60,6 @@ Block
    └─── Fields: <Field[]>
 ```
 
-## Fields
-> **Les Champs**
-  
-```
-Field
-  ├─── uid: <uint>
-  ├─── Data: <Datagram>
-  └─── Particles: <particle[]>
-```
-
 ## Kinetics
 > La couche Kinetique.
   
@@ -80,6 +70,15 @@ Kinetic
    ├─── Data: <Datagram>
    ├─── Polarized Config
    └─── Stack: <timeStamp, Vector3[]>
+```
+## Fields
+> **Les Champs**
+  
+```
+Field
+  ├─── uid: <uint>
+  ├─── Data: <Datagram>
+  └─── Particles: <particle[]>
 ```
 
 ## Particle
