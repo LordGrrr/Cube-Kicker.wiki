@@ -97,26 +97,29 @@ Particle
 ```
 Operator
   ├─── Commutative
-  │       └─ +
+  │       └─ A + B = B + A
   └─── non-Commutative
-          ├─ -
-          └─ /
+          ├─ A - B != B - A
+          └─ A / B != B / A
 
 ```
 
 ## Buffers
 > **Tampons**
   
-Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Blocks Field**.
+Buffers serve as a Vector Space for Streams. They store and manage Blocks Field.
   
 Soit **A** et **B**, deux ensembles d'**Espaces Blocks-Field**.
 
-Les Espaces A et B se superposent dans le **Temps** (Synchronicité).
+Les Espaces A et B peuvent se rapprocher dans le **Temps** (Synchronicité).
 
-### Opérateurs Booléens
-> **Booleans**
+## Booleans
+> **Opérateurs Booléens**
   
-Les Opérateurs de **Tampon** sont **union**, **inter**, **sans** et **Différenciel**.
+Boolean Operators are:
+*  **union A ∪ B**
+*  **inter A ∩ B** 
+* **without (A ∪ B) - (A ∩ B)**
 
 ##
 ### Transversale
