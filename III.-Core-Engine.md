@@ -91,20 +91,21 @@ Particle
    ├─── Data: <Datagram>
    └─── Polarité: <polarity>
 ```
-### Opérateurs de Flux
-> **Stream Operators**
-
-_Réduction de 2 Flux vers 1_
+## Stream Operators
+> **Opérateurs de Flux**
   
-Les Opérateurs de Flux sont l' **Addition [+]**, la **Soustraction [-]** et le **Différenciel [/]**.
+```
+Operator
+  ├─── Commutative
+  │       └─ +
+  └─── non-Commutative
+          ├─ -
+          └─ /
 
-### Commutatif et non-Commutatif
-* Commutatif: **A + B = B + A**
-* non-Commutatif: **A - B != B - A** et **A / B != B / A**
+```
 
-
-## Tampons
-> **Buffers**
+## Buffers
+> **Tampons**
   
 Les **Tampons** servent d'**Espace Vectoriel** aux **Flux**. Ils stockent et gèrent les **Blocks Field**.
   
