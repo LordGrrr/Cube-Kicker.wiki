@@ -53,7 +53,7 @@ Setup
 ```
 
 ## Les Mains de l'Humain
-1 paire de 4 doigts (4 * 2) et 1 paire de 1 doigt (2 * 1), les pouces.
+8 doigts et 2 pouces.
     
 ```
 Seed
