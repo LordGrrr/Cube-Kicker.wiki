@@ -139,9 +139,7 @@ La Couche **Kinetic** est la Résultante d'un ensemble de Particules soumis à u
 Kinetic
    ├─── uid: <uint>
    ├─── Data: <Datagram>
-   ├─── ConfigIndex: de (1 à 6)
-   ├─── Particles: <Particle[]>
-   ├─── Positions: <Vector3[]>
+   ├─── Config
    └─── Stack: <timeStamp, Vector3[]>
 ```
 ## Les Champs de Blocs, Blocks-Field
@@ -149,11 +147,13 @@ Kinetic
 > **Blocks**
 * Les Blocs contiennent des Champs qui contiennent des Particules, issues des Flux.
 * Les Blocs engendre des couches **Kinétiques** pour simuler les Particules dans un Espace.
-* Les Blocs Calcul le déplacement des Particules, leurs **Transformation**.
+* Les Blocs Calculs le déplacement des Particules, leurs **Transformation**.
+
 ```
 Block
    ├─── uid: <uint>
    ├─── Data: <Datagram>
+   ├─── Kinetics: <Kinetic[]>
    └─── Fields: <Field[]>
 ```
 
@@ -163,8 +163,8 @@ Block
 Field
   ├─── uid: <uint>
   ├─── Data: <Datagram>
-  ├─── Particles: <particle[]>
-  └─── Kinetics: <Kinetic[]>
+  └─── Particles: <particle[]>
+
 ```
 
 # Les Configuration Polarisées
