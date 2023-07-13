@@ -55,9 +55,22 @@ Setup
 ## Les Mains de l'Humain
 1 paire de 4 doigts (4 * 2) et 1 paire de 1 doigt (2 * 1), les pouces.
     
-Avec Deux mains je peux _porter_ quelque chose et au bout j'ai deux petites pince avec lesquelles je peux faire de la _dentelle_.
 ```
-
+Seed
+ ├─ Main D
+ │   ├─ Pouce
+ │   └─ Doigts
+ │       ├─ A
+ │       ├─ B
+ │       ├─ C
+ │       └─ D
+ └─ Main G
+     ├─ Pouce
+     └─ Doigts
+         ├─ A
+         ├─ B
+         ├─ C
+         └─ D
 ```
 
 
