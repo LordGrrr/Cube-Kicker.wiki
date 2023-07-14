@@ -1,4 +1,4 @@
-# _Draft page_
+# _Draft Page_
 ## Coder & Debugger (De 1 vers 2 et de 2 vers 1) 
 ```
 Seed (44)
