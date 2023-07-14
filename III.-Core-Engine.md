@@ -56,31 +56,46 @@ Stream
 Block
    ├─── uid: <uint>
    ├─── Data: <Datagram>
-   ├─── Kinetics: <Kinetic[]>
    └─── Fields: <Field[]>
 ```
 
+
+## Fields
+> **Les Champs**
+### Processing Cell
+**[+] Field** Processing Cell, 1D, 2D or 3D 
+* **Fields** take Vectors as **Input** and distribute them on neighbors as **Output**.
+* Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
+> **Semantic:** **Fields** are the **Context** when dealing with the Vectors.
+```
+Field
+   ├─── uid: <uint>
+   ├─── Data: <Datagram>
+   ├─── Kinetics: <Kinetic[]>
+   └─── Particles: <particle[]>
+```
 ## Kinetics
 > La couche Kinetique.
   
 The Kinetic Layer is the Resultant of all the Particles submitted to a Field.
+### Vectors
+**(+) Vector** is a **Momentum** in a **Field**
+* Vectors describe a Momentum with a **Acceleration** parameter .
+```
+Physics
+   ├─── uid: <uint>
+   ├─── Position
+   │      └─── Stack: <timeStamp, Vector3[]>
+   └─── Acceleration
+         └─── Stack: <timeStamp, Vector3[]>
+```
 ```
 Kinetic
    ├─── uid: <uint>
    ├─── Data: <Datagram>
    ├─── Polarized Config
-   └─── Stack: <timeStamp, Vector3[]>
+   └─── Physics
 ```
-## Fields
-> **Les Champs**
-  
-```
-Field
-  ├─── uid: <uint>
-  ├─── Data: <Datagram>
-  └─── Particles: <particle[]>
-```
-
 ## Particle
 _a predetermined destiny_
   
@@ -251,14 +266,8 @@ Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **
 ***
 # Domaine
 ## Field
-### Processing Cell
-**[+] Field** Processing Cell, 1D, 2D or 3D 
-* **Fields** take Vectors as **Input** and distribute them on neighbors as **Output**.
-* Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
-> **Semantic:** **Fields** are the **Context** when dealing with the Vectors.
-## Vectors
-**(+) Vector** is a **Momentum** in a **Field**
-* Vectors describe a Momentum with a **Acceleration Input** parameter and a **Drag Output** coefficient.
+
+
 
 ***
 (Fr)
