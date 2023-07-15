@@ -153,14 +153,38 @@ Block
   │    ├─ Input Stream
   │    ├─ Process Layer
   │    │    ├─ Kinetics  
+  │    │    │    ├─── uid
+  │    │    │    ├─── Data
+  │    │    │    ├─── Polarized Config
+  │    │    │    └─── Physics
+  │    │    │           ├─ uid
+  │    │    │           ├─ Position
+  │    │    │           │    └─ Stack
+  │    │    │           └─ Acceleration
+  │    │    │                └─ Stack
   │    │    └─ Particles
+  │    │         ├─── uid
+  │    │         ├─── Datagram
+  │    │         └─── Polarity
   │    └─ Output Stream  
   └─ Fields
        ├─ uid
        ├─ Input Stream
        ├─ Process Layer
        │    ├─ Kinetics  
+       │    │    ├─── uid
+       │    │    ├─── Data
+       │    │    ├─── Polarized Config
+       │    │    └─── Physics
+       │    │           ├─ uid
+       │    │           ├─ Position
+       │    │           │    └─ Stack
+       │    │           └─ Acceleration
+       │    │                └─ Stack
        │    └─ Particles
+       │         ├─── uid
+       │         ├─── Datagram
+       │         └─── Polarity
        └─ Output Stream   
 
 Physics
@@ -175,6 +199,11 @@ Kinetic
    ├─── Data
    ├─── Polarized Config
    └─── Physics
+          ├─ uid
+          ├─ Position
+          │    └─ Stack
+          └─ Acceleration
+               └─ Stack
 
 Particle
    ├─── uid
