@@ -147,24 +147,34 @@ Unité
 # Blocks
 ```
 Block
+  ├─ uid
   ├─ Fields
+  │    ├─ uid
   │    ├─ Input Stream
   │    ├─ Process Layer
   │    │    ├─ Kinetics  
   │    │    └─ Particles
   │    └─ Output Stream  
   └─ Fields
+       ├─ uid
        ├─ Input Stream
        ├─ Process Layer
        │    ├─ Kinetics  
        │    └─ Particles
        └─ Output Stream   
 
+Physics
+   ├─ uid
+   ├─ Position
+   │    └─ Stack
+   └─ Acceleration
+        └─ Stack
+
 Kinetic
    ├─── uid
    ├─── Data
-   ├─── Config
-   └─── Positions Stack
+   ├─── Polarized Config
+   └─── Physics
 
 Particle
    ├─── uid
