@@ -99,7 +99,7 @@ Kinetic
 ## Particle
 _a predetermined destiny_
   
-A Particle born from a Stream and goes towards a another.
+A Particle born from a Stream and goes towards another.
 ```
 Particle
    ├─── uid: <uint>
