@@ -164,9 +164,13 @@ Block
        │    │    │           └─ Acceleration
        │    │    │                └─ Stack
        │    │    └─ Particles
-       │    │         ├─── uid
-       │    │         ├─── Datagram
-       │    │         └─── Polarity
+       │    │         ├─── Particle
+       │    │         │      ├─── uid
+       │    │         │      ├─── Datagram
+       │    │         │      └─── Polarity
+       │    │         ├─── Particle
+       │    │         └─── Particle
+       │    │         └─── ...
        │    └─ Output Stream  
        └─ Field #2
             ├─ uid
