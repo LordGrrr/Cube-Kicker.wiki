@@ -148,32 +148,33 @@ Unité
 ```
 Block
   ├─ uid
-  ├─ Field
-  │    ├─ uid
-  │    ├─ Input Stream
-  │    ├─ Process Layer
-  │    │    ├─ Kinetics  
-  │    │    │    ├─── uid
-  │    │    │    ├─── Data
-  │    │    │    ├─── Polarized Config
-  │    │    │    └─── Physics
-  │    │    │           ├─ uid
-  │    │    │           ├─ Position
-  │    │    │           │    └─ Stack
-  │    │    │           └─ Acceleration
-  │    │    │                └─ Stack
-  │    │    └─ Particles
-  │    │         ├─── uid
-  │    │         ├─── Datagram
-  │    │         └─── Polarity
-  │    └─ Output Stream  
-  └─ Field
-       ├─ uid
-       ├─ Input Stream
-       ├─ Process Layer
-       │    ├─ Kinetics  
-       │    └─ Particles
-       └─ Output Stream   
+  └─ Fields
+       ├─ Field #1
+       │    ├─ uid
+       │    ├─ Input Stream
+       │    ├─ Process Layer
+       │    │    ├─ Kinetics  
+       │    │    │    ├─── uid
+       │    │    │    ├─── Data
+       │    │    │    ├─── Polarized Config
+       │    │    │    └─── Physics
+       │    │    │           ├─ uid
+       │    │    │           ├─ Position
+       │    │    │           │    └─ Stack
+       │    │    │           └─ Acceleration
+       │    │    │                └─ Stack
+       │    │    └─ Particles
+       │    │         ├─── uid
+       │    │         ├─── Datagram
+       │    │         └─── Polarity
+       │    └─ Output Stream  
+       └─ Field #2
+            ├─ uid
+            ├─ Input Stream
+            ├─ Process Layer
+            │    ├─ Kinetics  
+            │    └─ Particles
+            └─ Output Stream   
 
 Physics
    ├─ uid
