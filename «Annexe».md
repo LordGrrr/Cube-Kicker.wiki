@@ -1,5 +1,6 @@
 
-![rosas drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/92d40030-7fb8-4773-bdba-a9f0b13d76fc)
+![rosas drawio (2)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/e1fc4cb3-dab9-44b6-bd4b-79366546b945)
+
 
 ## Decagon (2D coding)
 
