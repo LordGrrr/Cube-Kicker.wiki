@@ -220,7 +220,8 @@ Unité
 
 ## Switches
 ### 2! + 2!
-![Diagramme sans nom drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/118e7d38-d046-4b75-82de-3f8ae5c82de5)
+
+![switches](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/9405c040-7a95-4f7d-92fb-5aa36b50fab0)
 
 
 **2 Configurations commutatives**
@@ -335,18 +336,18 @@ Root
  ├─ 2 + 2
  │   ├─ ⚪⚪⚪⚪
  │   ├─ ⚫⚪⚪⚪
- │   │   ├─ ⚪⚫⚪⚪
- │   │   ├─ ⚪⚪⚫⚪
- │   │   └─ ⚪⚪⚪⚫
+ │   ├─ ⚪⚫⚪⚪
+ │   ├─ ⚪⚪⚫⚪
+ │   ├─ ⚪⚪⚪⚫
  │   ├─ ⚫⚫⚪⚪
- │   │   ├─ ⚫⚪⚫⚪
- │   │   ├─ ⚫⚪⚪⚫
- │   │   ├─ ⚪⚫⚫⚪
- │   │   └─ ⚪⚪⚫⚫
+ │   ├─ ⚫⚪⚫⚪
+ │   ├─ ⚫⚪⚪⚫
+ │   ├─ ⚪⚫⚫⚪
+ │   ├─ ⚪⚪⚫⚫
  │   ├─ ⚫⚫⚫⚪
- │   │   ├─ ⚫⚫⚪⚫
- │   │   ├─ ⚫⚪⚫⚫
- │   │   └─ ⚪⚫⚫⚫
+ │   ├─ ⚫⚫⚪⚫
+ │   ├─ ⚫⚪⚫⚫
+ │   ├─ ⚪⚫⚫⚫
  │   └─ ⚫⚫⚫⚫
  ├─ 2 * 2
  │  ├─ ⚪⚪⚫⚫
