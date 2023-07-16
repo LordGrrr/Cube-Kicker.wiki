@@ -30,48 +30,16 @@
 > **Classic**
   
 **2 Configurations commutatives**
-<html>
-  <table>
-    <tr>
-      <th>1. Magnetism</th>
-      <th>  </th>
-      <th>2. Similarity</th>
-    </tr>
-    <tr>
-      <td>+ Attracts -</td>
-      <td>  </td>
-      <td>+ Attracts +</td>
-    </tr>
-    <tr>
-      <td>- Attracts  +</td>
-      <td>  </td>
-      <td>- Attracts -</td>
-    </tr>
-    <tr>
-      <td>+ Repulses +</td>
-      <td>  </td>
-      <td>+ Repulses -</td>
-    </tr>
-    <tr>
-      <td>- Repulses -</td>
-      <td>  </td>
-      <td>- Repulses +</td>
-    </tr>
-      <td>  </td>
-      <td>  </td>
-      <td>  </td>
-    <tr>
-      <th>Generates<br>(+-/-+)<br><i>neutrality</i></th>
-      <td>  </td>
-      <th>Generates<br>(++)<br>&<br>(--)</th>
-    </tr>
-    <tr>
-      <th>Dissociates<br>(++)<br>&<br>(--)</th>
-      <td>  </td>
-      <th>Dissociates<br>(+-/-+)<br><i>Random</i></th>
-    </tr>
-  </table>
-</html>
+
+| 1. Magnetism | | 2. Similarity |
+| :---: | :---: | :---: |
+| + Attracts - | | + Attracts + |
+| - Attracts  + | | - Attracts - |
+| + Repulses + | | + Repulses - |
+| - Repulses - | | - Repulses + |
+|  | |  |
+| **Generates<br>(+-/-+)<br><i>neutrality</i>** | | **Generates<br>(++)<br>&<br>(--)** |
+| **Dissociates<br>(++)<br>&<br>(--)** | | **Dissociates<br>(+-/-+)<br><i>Random</i>** |
 
 ### Run-away
 > **Run-away** _merci mr Petit_
