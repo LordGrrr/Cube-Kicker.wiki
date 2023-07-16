@@ -45,58 +45,16 @@
 > **Run-away** _merci mr Petit_
   
 **4 Configurations non-commutatives**
-<html>
-  <table>
-    <tr>
-      <th>a. Run-away</th>
-      <th>b. Run-away</th>
-      <th>c. Run-away</th>
-      <th>d. Run-away</th>
-    </tr>
-    <tr>
-      <td>+ Attracts +</td>
-      <td>- Attracts -</td>
-      <td>- Attracts +</td>
-      <td>- Attracts -</td>
-    </tr>
-<tr>
-      <td>+ Attracts -</td>
-      <td>+ Attracts -</td>
-      <td>+ Attracts +</td>
-      <td>- Attracts +</td>
-    </tr>
-<tr>
-      <td>- Repulses +</td>
-      <td>- Repulses +</td>
-      <td>+ Repulses -</td>
-      <td>+ Repulses -</td>
-    </tr>
-    <tr>
-      <td>- Repulses -</td>
-      <td>+ Repulses +</td>
-      <td>- Repulses -</td>
-      <td>+ Repulses +</td>
-    </tr>
-    <tr>
-       <td> </td>
-      <td> </td>
-      <td> </td>
-      <td> </td>
-    </tr>
-    <tr>
-      <th>Generates<br>(++)<br>&<br>[#0:+, #1:-]</th>
-      <th>Generates<br>(--)<br>&<br>[#0:+, #1:-]</th>
-      <th>Generates<br>(++)<br>&<br>[#0:-, #1:+]</th>
-      <th>Generates<br>(--)<br>&<br>[#0:-, #1:+]</th>
-    </tr>
-   <tr>
-      <th>Dissociates<br>[#0:-, #1:+]<br>&<br>(--)</th>
-      <th>Dissociates<br>[#0:-, #1:+]<br>&<br>(++)</th>
-      <th>Dissociates<br>[#0:+, #1:-]<br>&<br>(--)</th>
-      <th>Dissociates<br>[#0:+, #1:-]<br>&<br>(++)</th>
-    </tr>
-  </table>
-</html>
+| a. Run-away | b. Run-away |c. Run-away |d. Run-away|
+| :---: | :---: | :---: | :---: |
+| + Attracts + | - Attracts - | - Attracts + | - Attracts - | 
+| + Attracts - | + Attracts - | + Attracts + | - Attracts + | 
+| - Repulses + | - Repulses + | + Repulses - | + Repulses - | 
+| - Repulses - | + Repulses + | - Repulses - | + Repulses + | 
+| | | | |
+| **Generates<br>(++)<br>&<br>[#0:+, #1:-]** | **Generates<br>(--)<br>&<br>[#0:+, #1:-]** | **Generates<br>(++)<br>&<br>[#0:-, #1:+]** | **Generates<br>(--)<br>&<br>[#0:-, #1:+]** | 
+| **Dissociates<br>[#0:-, #1:+]<br>&<br>(--)** | **Dissociates<br>[#0:-, #1:+]<br>&<br>(++)** | **Dissociates<br>[#0:+, #1:-]<br>&<br>(--)** | **Dissociates<br>[#0:+, #1:-]<br>&<br>(++)** | 
+
 
 # Structures Coding
 ```
