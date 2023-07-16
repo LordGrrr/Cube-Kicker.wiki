@@ -364,23 +364,23 @@ Root
 ##
 ```
 Seed
- └─ Binary
-    │ ├─ true
-    │ └─ false
-    └─ Primary logic
-       │ ├─ And
-       │ └─ Or
-       └─ Polarity
-          │ ├─ (+)
-          │ └─ (-)
-          └─ Charge
-             │ ├─ (+- / -+) neutral
-             │ ├─ (++)
-             │ └─ (--)
-             └─ Run-away
-                  ├─ [+-[, [++], ]--[
-                  ├─ [+-[, [--], ]++[
-                  ├─ [-+[, [++], ]--[
-                  └─ [-+[, [--], ]++[
+  └─ Binary
+   │   ├─ true
+   │   └─ false
+   └─ Primary logic
+     │  ├─ And
+     │  └─ Or
+     └─ Polarity (Magnetism)
+       │  ├─ (+)
+       │  └─ (-)
+       └─ Charge (Similarity) 
+         │  ├─ (+-/-+)
+         │  ├─ (++), )+-/-+(
+         │  └─ (--), )+-/-+(
+         └─ Run-away (Run-away)
+              ├─ [+-[, [++], ]--[
+              ├─ [+-[, [--], ]++[
+              ├─ [-+[, [++], ]--[
+              └─ [-+[, [--], ]++[
 
 ```
