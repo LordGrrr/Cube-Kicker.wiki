@@ -2,9 +2,9 @@
 * **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 
 ***
-Maman _(alias la Chatte)_ a **toujours** RAISON.
+Maman a **toujours** RAISON.
   
-Papa _(alias la Teub)_ n'a **jamais** TORD.
+Papa n'a **jamais** TORD.
 
 Mummy is ALWAYS **right**.
 
