@@ -1,4 +1,6 @@
 
+![rosas drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/92d40030-7fb8-4773-bdba-a9f0b13d76fc)
+
 ## Decagon (2D coding)
 
 ![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
