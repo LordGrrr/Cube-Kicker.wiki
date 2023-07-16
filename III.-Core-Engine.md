@@ -134,7 +134,7 @@ Les Espaces A et B peuvent se rapprocher dans le **Temps** (Synchronicité).
 Boolean Operators are:
 *  **union A ∪ B**
 *  **inter A ∩ B** 
-* **without (A ∪ B) - (A ∩ B)**
+* **difference (A ∪ B) - (A ∩ B)**
 ```
 float intersectSDF(float distA, float distB) {
     return max(distA, distB);
