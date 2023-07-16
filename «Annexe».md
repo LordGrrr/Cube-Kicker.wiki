@@ -1,5 +1,18 @@
+# Structures Coding
+```
+Dizaine
+1# ⚫ ▷ ⚪
+2# ⚫ ▷ ⚪⚪ or ⚫⚪
+3# ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪
+4# ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪
 
-![rosas drawio (3)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/df355f59-9774-42cb-8b29-312d8bd25115)
+Unité
+#1 ⚪ ▷ ⚫
+#2 ⚪ ▷ ⚫⚪ or ⚫⚫
+#3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
+#4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫
+```
+![rosas drawio (5)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/da538247-1ff6-43c8-8ebc-0700874237e7)
 
 
 ## Decagon (2D coding)
@@ -71,21 +84,6 @@
 | **Dissociates<br>(++)<br>&<br>(--)** | **Dissociates<br>(+-/-+)<br><i>Random</i>** || **Dissociates<br>[#0:-, #1:+]<br>&<br>(--)** | **Dissociates<br>[#0:-, #1:+]<br>&<br>(++)** | **Dissociates<br>[#0:+, #1:-]<br>&<br>(--)** | **Dissociates<br>[#0:+, #1:-]<br>&<br>(++)** | 
 
 
-
-# Structures Coding
-```
-Dizaine
-1# ⚫ ▷ ⚪
-2# ⚫ ▷ ⚪⚪ or ⚫⚪
-3# ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪
-4# ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪
-
-Unité
-#1 ⚪ ▷ ⚫
-#2 ⚪ ▷ ⚫⚪ or ⚫⚫
-#3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
-#4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫
-```
 # Blocks
 ```
 Block
