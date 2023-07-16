@@ -44,7 +44,7 @@ Streams carry input signals toward the output. A Partial Persistence belong to t
 Stream
   ├─── uid: <uint>
   ├─── data: <Datagram>
-  └─── Stack: <Timestamp, Datagram[]>
+  └─── Buffer: <Timestamp, Datagram[]>
 ```
 ## Blocks
 > **Les Blocs**
