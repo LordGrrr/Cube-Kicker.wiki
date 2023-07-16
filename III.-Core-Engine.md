@@ -135,7 +135,19 @@ Boolean Operators are:
 *  **union A ∪ B**
 *  **inter A ∩ B** 
 * **without (A ∪ B) - (A ∩ B)**
+```
+float intersectSDF(float distA, float distB) {
+    return max(distA, distB);
+}
 
+float unionSDF(float distA, float distB) {
+    return min(distA, distB);
+}
+
+float differenceSDF(float distA, float distB) {
+    return max(distA, -distB);
+}
+```
 ##
 ### Transversale
 Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
