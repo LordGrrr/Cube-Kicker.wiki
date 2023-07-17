@@ -178,7 +178,7 @@ Unité
               └─ ⚪
 ```
 ##
-![rosas drawio (5)_up](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/319d75cc-8a49-478b-b773-05574625b792)
+![rosas drawio (5)_up](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/44c56616-8579-4f68-9fc1-9331bcba55df)
 ![rosas drawio (5)_dwn](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/2ef6f653-ac6a-4e3d-8d3b-ae813e243259)
 
 ## Switches
