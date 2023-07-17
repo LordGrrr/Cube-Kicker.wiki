@@ -1,12 +1,12 @@
 **WIKI UNDER CONSTRUCTION**
  
 # Welcome to the Cube-Kicker wiki!
-Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
+Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers (ℕ)** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
   
-> * _**"What is a Natural Number?"**_
-> * A Natural Number is a indivisible quantity and/or value.
+> * _**"What is a Natural Number (ℕ) ?"**_
+> * A Natural Number (ℕ) is a non-divisible quantity and/or value.
   
-> * _**"Why dealing only with Natural Numbers?"**_
+> * _**"Why dealing only with Natural Numbers (ℕ) ?"**_
 > * Because the interface wants to be as WYSIWYG as intuitive into complexity constructions.
 ### Unity preview of boot interface type
 
