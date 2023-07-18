@@ -12,7 +12,8 @@ Unité
 #3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
 #4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫
 ```
-![rosas drawio (5)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/3e6d25bc-96f5-4705-ad27-a215cba92998)
+![rosas drawio _f](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b2ad41a0-93d8-4c66-a206-0861e7316925)
+
 
 
 ## Decagon (2D coding)
