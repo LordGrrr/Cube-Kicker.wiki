@@ -233,28 +233,45 @@ Stream Root
 ##
 ```
 Seed
-  └─ Binary
-   │   ├─ Inputs [-1]
-   │   └─ Outputs [+1]
-   └─ Primary logic
-     │  ├─ operator Equals
-     │  └─ operator Invert
-     └─ Secondary logic
-          │  ├─ gate Or (Selection)
-          │  └─ gate And (Mix)
-          └─ Polarity (Magnetism)
-               │  ├─ (+)
-               │  └─ (-)
-               └─ Charge (Similarity) 
-                    │  ├─ (0)
-                    │  ├─ (+1)
-                    │  └─ (-1)
-                    └─ Run-away (Run-away)
-                         ├─ [+-[, [++], ]--[
-                         ├─ [+-[, [--], ]++[
-                         ├─ [-+[, [++], ]--[
-                         └─ [-+[, [--], ]++[
-
+  ├─ Binary
+  │    ├─ ⚪ true
+  │    └─ ⚫ false
+  ├─ Logic Generator
+  │    ├─ function Invert
+  │    │    ├─ ⚪ produce ⚫
+  │    │    └─ ⚫ produce ⚪
+  │    └─ function Equals
+  │         ├─ ⚪ produce ⚪
+  │         └─ ⚫ produce ⚫
+  ├─ Secondary logic (structure)
+  │    ├─ Associative
+  │    │    ├─ ⚪ and ⚪ produce ⚪⚪
+  │    │    ├─ ⚪ and ⚫ produce ⚪⚫
+  │    │    ├─ ⚫ and ⚪ produce ⚫⚪
+  │    │    └─ ⚫ and ⚫ produce ⚫⚫
+  │    └─ Dissociative
+  │         ├─ ⚪⚪ produce ⚪ and ⚪
+  │         ├─ ⚪⚫ produce ⚪ and ⚫
+  │         ├─ ⚫⚪ produce ⚫ and ⚪
+  │         └─ ⚫⚫ produce ⚫ and ⚫
+  └─ Linked
+     ├─ ⚪⚪ ⚪⚪
+     ├─ ⚪⚪ ⚪⚫
+     ├─ ⚪⚪ ⚫⚪
+     ├─ ⚪⚪ ⚫⚫
+     ├─ ⚪⚫ ⚪⚪
+     ├─ ⚪⚫ ⚪⚫
+     ├─ ⚪⚫ ⚫⚪
+     ├─ ⚪⚫ ⚫⚫
+     ├─ ⚫⚪ ⚪⚪
+     ├─ ⚫⚪ ⚪⚫
+     ├─ ⚫⚪ ⚫⚪
+     ├─ ⚫⚪ ⚫⚫
+     ├─ ⚫⚫ ⚪⚪
+     ├─ ⚫⚫ ⚪⚫
+     ├─ ⚫⚫ ⚫⚪
+     └─ ⚫⚫ ⚫⚫
+  
 ```
 ##
 ```
