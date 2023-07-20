@@ -177,7 +177,7 @@ Unité
               ├─ ⚫
               └─ ⚪
 ```
-## _Rosas_, Asymetric on Sumetric
+## _Rosas_, Asymetric on Symetric
 ![rosas drawio _f](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/2e1e74e3-ce5b-475e-a573-b40b9b71d195)
 
 ## Diagram of factorial 4
