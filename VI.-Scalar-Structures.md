@@ -234,23 +234,26 @@ Stream Root
 ```
 Seed
   └─ Binary
-   │   ├─ true
-   │   └─ false
+   │   ├─ Inputs [-1]
+   │   └─ Outputs [+1]
    └─ Primary logic
-     │  ├─ And
-     │  └─ Or
-     └─ Polarity (Magnetism)
-       │  ├─ (+)
-       │  └─ (-)
-       └─ Charge (Similarity) 
-         │  ├─ (+-/-+)
-         │  ├─ (++), )+-/-+(
-         │  └─ (--), )+-/-+(
-         └─ Run-away (Run-away)
-              ├─ [+-[, [++], ]--[
-              ├─ [+-[, [--], ]++[
-              ├─ [-+[, [++], ]--[
-              └─ [-+[, [--], ]++[
+     │  ├─ operator Equals
+     │  └─ operator Invert
+     └─ Secondary logic
+          │  ├─ gate Or (Selection)
+          │  └─ gate And (Mix)
+          └─ Polarity (Magnetism)
+               │  ├─ (+)
+               │  └─ (-)
+               └─ Charge (Similarity) 
+                    │  ├─ (0)
+                    │  ├─ (+1)
+                    │  └─ (-1)
+                    └─ Run-away (Run-away)
+                         ├─ [+-[, [++], ]--[
+                         ├─ [+-[, [--], ]++[
+                         ├─ [-+[, [++], ]--[
+                         └─ [-+[, [--], ]++[
 
 ```
 ##
