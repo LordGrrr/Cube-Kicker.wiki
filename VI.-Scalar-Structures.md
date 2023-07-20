@@ -177,9 +177,11 @@ Unité
               ├─ ⚫
               └─ ⚪
 ```
-##
+## _Rosas_
 ![rosas drawio _f](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/2e1e74e3-ce5b-475e-a573-b40b9b71d195)
 
+## Diagram of factorial 4
+![Diagramme factoriel 4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/bebe6f19-f323-4ca2-8dc3-ca55e93ac59c)
 
 ## Switches
 ### 2! + 2!
