@@ -180,7 +180,7 @@ Unité
 ## _Rosas_, Asymetric on Symetric
 ![rosas drawio _f](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/2e1e74e3-ce5b-475e-a573-b40b9b71d195)
 
-## Diagram of factorial 4
+## Diagrams of factorial 4
 ### 1-2-3-4 & 1-3-2-4
 ![Diagramme1-2-3-4 et 1-3-2-4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/39359d13-91a9-4ac9-8fb7-79688e69b35b)
 
