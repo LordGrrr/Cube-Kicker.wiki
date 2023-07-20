@@ -197,7 +197,7 @@ Unité
 ## A.P.A.
 ```
 Stream Root
- ├─ 2 + 2 (non-commutative therefor sequential)
+ ├─ 2 + 2
  │   ├─ ⚪⚪ = ⚪⚪
  │   ├─ ⚫⚪   ⚪⚪ a
  │   ├─ ⚪⚫   ⚪⚪ b
