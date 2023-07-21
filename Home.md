@@ -7,7 +7,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 > * A Natural Number (ℕ) is a non-divisible quantity and/or value.
   
 > * _**"Why dealing only with Natural Numbers (ℕ) ?"**_
-> * Because the interface wants to be as WYSIWYG as intuitive into complexity constructions.
+> * Because the interface wants to be as WYSIWYG as intuitive into constructions of complexity.
 ### Unity preview of boot interface type
 
 ![preview](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/42f2eb4c-39a4-43d5-86ee-c75560d74754)
