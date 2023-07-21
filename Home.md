@@ -32,6 +32,8 @@ It does the same thing when the player deals with a lvl 2 type cube, it split in
   
 > 1 cube lvl 2 > 8 cubes lvl 3
 
+from lvl 2 to 4, cubes moves towards bigger ones by gravitation effect.
+
 (en) _**Cube Kicker is intended to be an educational tool for learning to dissociate the notion of memory and context through algorithmie. To dissociate Chrono-Sphere from Holo-Sphere.**_
   
 (fr) _**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**_
