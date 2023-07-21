@@ -183,6 +183,9 @@ Unité
 * Symmetric Coding (units = tens) generates Central Symmetry Space.
 * Central Symmetry Space is also Parallel when units coding is even.
   
+> First coding generate data structures
+  
+> Second Coding generate data dispatching
 ![rosas drawio _f4](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5c93cf41-3094-4ea6-8f8a-0f4dc330dab2)
 
 
