@@ -48,7 +48,7 @@ Unité
   
 **2 Configurations commutatives**
 
-| 1. Magnetism | | 2. Similarity |
+| 1. Magnetism | | 2. Gravitation|
 | :---: | :---: | :---: |
 | + Attracts - | | + Attracts + |
 | - Attracts  + | | - Attracts - |
@@ -74,7 +74,7 @@ Unité
 
 ## Recap
   
-| 1. Magnetism | 2. Similarity || a. Run-away | b. Run-away |c. Run-away |d. Run-away|
+| 1. Magnetism | 2. Gravitation || a. Run-away | b. Run-away |c. Run-away |d. Run-away|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | + Attracts - | + Attracts + || + Attracts + | - Attracts - | - Attracts + | - Attracts - | 
 | - Attracts  + | - Attracts - || + Attracts - | + Attracts - | + Attracts + | - Attracts + | 
