@@ -24,7 +24,7 @@ From the pov of the robot, space is moving as if the robot was static.
 * A learning by the heart (understand by Curiosity). Learn while having fun alone and with others (active-filters sharing). From the heart, flavor aggregator.
 
 The player start in an static field of Cubes bigger than her. It's called an orderly space, mainly because nothing is moving into that space.
-At first, the only interaction the player as with the cubes is to kick them and split it in 8 smaller Cubes each hit.
+At first, the only interaction the player as with the cubes is to kick a cube and split it in 8 smaller Cubes.
   
 > 1 cube lvl 1 > 8 cubes lvl 2
   
