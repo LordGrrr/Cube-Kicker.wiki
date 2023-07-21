@@ -13,6 +13,15 @@ Seed (44)
      └─ 4
 ```
 ## ⊕⊖⊗⊘⊙⊚⊛
+⚪ time translation ⚫
+  
+⚪ time division ⚪⚪
+  
+## Domaine de Psyché
+distance spatiale & distance temporelle
+## Domaine de Conscience
+non-distance spatiale & non-distance temporelle
+
 ## ○● ◉⊚⊙◯⬤◯☢
 ## ⊲⊳⊶⊷αβΩγδ∞☠☮♾
 ## ⭕🟤🔴🔵🟠🟡🟢🟣⚪⚫
