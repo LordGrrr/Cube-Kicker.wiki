@@ -54,13 +54,13 @@ L'A.P.A. représente la confluence de toutes les configurations statiques et dyn
 ```
 Setup
   ├─ Topological
-  │   ├─ Magnetism  [x]
-  │   └─ Similarity [ ] 
+  │   ├─ Magnetism   [x]
+  │   └─ Gravitation [ ] 
   └─ Dynamic        
-      ├─ Run-away A [ ]  
-      ├─ Run-away B [x]   
-      ├─ Run-away C [ ]  
-      └─ Run-away D [ ]     
+      ├─ Run-away A  [ ]  
+      ├─ Run-away B  [x]   
+      ├─ Run-away C  [ ]  
+      └─ Run-away D  [ ]     
 ```
 
 ## Les Mains de l'Humain
