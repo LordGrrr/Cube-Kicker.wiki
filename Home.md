@@ -25,8 +25,11 @@ From the pov of the robot, space is moving as if the robot was static.
 
 The player start in an static field of Cubes bigger than her. It's called an orderly space, mainly because nothing is moving into that space.
 At first, the only interaction the player as with the cubes is to kick them and split it in 8 smaller Cubes each hit.
+  
 > 1 cube lvl 1 > 8 cubes lvl 2
+  
 It does the same thing when the player deals with a lvl 2 type cube, it split in 8 smaller cubes.
+  
 > 1 cube lvl 2 > 8 cubes lvl 3
 
 (en) _**Cube Kicker is intended to be an educational tool for learning to dissociate the notion of memory and context through algorithmie. To dissociate Chrono-Sphere from Holo-Sphere.**_
