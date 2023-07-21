@@ -1,5 +1,7 @@
 ## Holographic Structures
 These structures can easily been applied to a circle or a sphere. Therefor an **angular parameter** can be added to it.
+  
+A black seed must generate at least one white seed and a white seed must at least generate a black seed.
 ```
 Dizaine
 1# ⚫ ▷ ⚪ (1)
