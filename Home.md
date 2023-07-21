@@ -1,7 +1,7 @@
 **WIKI UNDER CONSTRUCTION**
  
 # Welcome to the Cube-Kicker wiki!
-Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers (ℕ)** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression).
+Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers (ℕ)** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression) and wants to be as _Natural Coding_ as possible.
   
 > * _**"What is a Natural Number (ℕ) ?"**_
 > * A Natural Number (ℕ) is a non-divisible quantity and/or value.
