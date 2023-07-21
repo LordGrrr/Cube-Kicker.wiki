@@ -192,7 +192,8 @@ Unité
 
 ## Diagrams of factorial 4
 ### 1-2-3-4 & 1-3-2-4
-![rosas manquantes drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f9a06434-8cbe-4001-9bc6-ac5547604c34)
+![Diagramme1-2-3-4 et 1-3-2-4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/803c1af1-97af-4597-afe2-ffe92071d231)
+
 
 ## Switches
 ### 2! + 2!
