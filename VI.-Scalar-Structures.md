@@ -187,7 +187,7 @@ Unité
   
 > Second Coding generate data dispatching
   
-![rosas drawio _f5](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/7f5f256d-b0ff-41fc-88a2-4bc95e451f4b)
+![rosas drawio _f6](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8f4fcaac-8481-4ba9-9ffa-1d6c5da870bf)
 
 
 ## Diagrams of factorial 4
