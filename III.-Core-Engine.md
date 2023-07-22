@@ -296,7 +296,7 @@ Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **
 * (x, y)
 * Functions f(x) and g(x)
 * y = ( ( f(x) + f(-x) ), ( g(x) + g(-x) ) )
-## 212, the Fitting Function
+## 21-12, the Fitting Function
 * (x, y)
 * (x, f(x) + f(-x) ) _// polarized (180°)_
 
@@ -356,6 +356,9 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * **_Vecteur:_**
 * _Vers Dehors (+1)_
 * _Vers Dedans (-1)_
+* **Iterations**
+* Construire (##)
+* Deconstruire )##(
 
 
 ### Pair Level
