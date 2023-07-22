@@ -34,7 +34,7 @@ It does the same thing when the player deals with a lvl 2 type cube, it split in
 
 From lvl 2 to 4, cubes moves towards bigger ones by gravitation effect.
 ```
-lvl 1 < lv 2 
+lvl 1 < lvl 2 
 lvl 2 < lvl 3
 lvl 3 < lvl 4
 ```
