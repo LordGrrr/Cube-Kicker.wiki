@@ -160,7 +160,7 @@ Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **
 > **Attract and Repulse**
   
 **Attraction** et **Répulsion** sont les deux actions possibles sur une **Particule** dans son Champs (ensemble de **Block-Field**).
-* **Classique**: _Magnétisme ou Similitude_
+* **Classique**: _Magnétisme ou Gravitation_
    
 **OU**
   
@@ -174,7 +174,7 @@ Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **
     <tr>
       <th>1. Magnetism</th>
       <th>  </th>
-      <th>2. Similarity</th>
+      <th>2. Gravity</th>
     </tr>
     <tr>
       <td>+ Attracts -</td>
