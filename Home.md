@@ -26,13 +26,13 @@ From the pov of the robot, space is moving as if the robot was static.
 The player start in an static field of Cubes bigger than her. It's called an orderly space, mainly because nothing is moving into that space.
 At first, the only interaction the player as with the cubes is to kick a cube and split it in 8 smaller Cubes.
   
-> 1 cube lvl 1 > 8 cubes lvl 2
+> 1 cube level 1 > 8 cubes level 2
   
-It does the same thing when the player deals with a lvl 2 type cube, it split in 8 smaller cubes.
+It does the same thing when the player deals with a level 2 type cube, it split in 8 smaller cubes.
   
-> 1 cube lvl 2 > 8 cubes lvl 3
+> 1 cube level 2 > 8 cubes level 3
 
-From lvl 2 to 4, cubes moves towards bigger ones by gravitation effect.
+From level 2 to 4, cubes moves towards bigger ones by gravitation effect.
 ```
 lvl 1 < lvl 2 
 lvl 2 < lvl 3
