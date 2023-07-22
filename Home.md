@@ -33,6 +33,11 @@ It does the same thing when the player deals with a lvl 2 type cube, it split in
 > 1 cube lvl 2 > 8 cubes lvl 3
 
 From lvl 2 to 4, cubes moves towards bigger ones by gravitation effect.
+```
+lvl 1 < lv 2 
+lvl 2 < lvl 3
+lvl 3 < lvl 4
+```
   
 Inside Cubes of lvl 3, physics is lead by Magnetism and offer an other interface to the player. A mush more abstract and kinetic interface. Those Cubes becomes blocks and have the ability to interact with its external space as well as internal space of other blocks.
   
