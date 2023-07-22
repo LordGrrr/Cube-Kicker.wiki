@@ -32,7 +32,7 @@ It does the same thing when the player deals with a level 2 type cube, it split 
   
 > 1 cube level 2 > 8 cubes level 3
 
-From level 2 to 4, cubes moves towards bigger ones by gravitation effect.
+From level 2 to 4, cubes moves towards bigger ones by gravitation effect (1/sqrDistance).
 ```
 lvl 4 towards lvl 3
 lvl 3 towards lvl 2
