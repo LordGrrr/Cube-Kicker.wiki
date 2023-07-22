@@ -353,10 +353,10 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * **Fonction:**
 * Défend (+)
 * Attaque(-)
-* **_Vecteur:_**
+* **Vecteur:**
 * _Vers Dehors (+1)_
 * _Vers Dedans (-1)_
-* **Iterations**
+* **Iteration:**
 * Construire (##)
 * Deconstruire )##(
 
