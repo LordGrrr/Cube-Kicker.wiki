@@ -28,9 +28,11 @@ At first, the only interaction the player as with the cubes is to kick a cube an
   
 > 1 cube level 1 > 8 cubes level 2
   
-It does the same thing when the player deals with a level 2 type cube, it split in 8 smaller cubes.
+It does the same thing when the player deals with a cube level 2 and level 3, it split in 8 smaller cubes.
   
 > 1 cube level 2 > 8 cubes level 3
+>  
+> 1 cube level 3 > 8 cubes level 4
 
 From level 2 to 4, cubes moves towards bigger ones by gravitation effect (1/sqrDistance).
 ```
