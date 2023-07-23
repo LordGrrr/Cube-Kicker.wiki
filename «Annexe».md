@@ -12,7 +12,7 @@ Unité
 #3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
 #4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫
 ```
-## Time _Topology_ from Sequence of Events
+## Time _Topology_ from Sequences of Events
 ```
 ▷ Action
 => Reaction
