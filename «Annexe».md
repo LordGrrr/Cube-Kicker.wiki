@@ -37,6 +37,28 @@ o⚪⚫⚫⚫ #3a
        ├─ o⚫⚫⚪⚫
        └─ o⚫⚫⚫⚪
 ```
+```
+#0     #1     #1a      #2     #2a         #3     #3a
+o⚪ ▷ ⚫ => o⚪⚫ ▷ ⚪ => o⚪⚫⚪ ▷ ⚫ => o⚪⚫⚪⚫
+
+o⚪⚫ #1a
+  └─ Commutative
+       ├─ o⚪⚫
+       └─ o⚫⚪
+o⚪⚫⚪ #2a
+  └─ Commutative
+       ├─ o⚪⚫⚪
+       ├─ o⚪⚪⚫
+       └─ o⚫⚪⚪
+
+o⚪⚫⚪⚫ #3a
+  └─Commutative
+       ├─ o⚪⚫⚪⚫
+       ├─ o⚫⚪⚫⚪
+       ├─ o⚫⚪⚪⚫
+       └─ o⚪⚫⚫⚪
+```
+
 ##
 ![rosas drawio _f9](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/a6c15a7c-478a-4bd6-af6d-6fc690596f07)
 
