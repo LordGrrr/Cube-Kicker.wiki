@@ -18,6 +18,11 @@ Unité
 ```
 (##):Iteration code
 ```
+
+
+<details>
+<summary>(11)</summary>
+  
 ```
 1# ⚫ ▷ ⚪
 #1 ⚪ ▷ ⚫
@@ -28,6 +33,11 @@ Unité
          └─ ⚪ 
              └─ ⚫
 ```
+</details>
+  
+<details>
+<summary>(12)</summary>
+  
 ``` 
 1# ⚫ ▷ ⚪
 #2 ⚪ ▷ ⚫⚪
@@ -45,10 +55,16 @@ Unité
              ├─ ⚫ 
              └─ ⚪ 
 ```
+  
+</details>
+  
+<details>
+<summary>(13)</summary>
+  
 ```
 1# ⚫ ▷ ⚪
 #3 ⚪ ▷ ⚫⚪⚪
-
+ 
 ⚫ (13)
  └─ ⚪
      ├─ ⚫
@@ -79,10 +95,15 @@ Unité
              ├─ ⚪
              └─ ⚪
 ```
+</details>
+  
+<details>
+<summary>(22)</summary>
+  
 ```
 2# ⚫ ▷ ⚪⚫
 #2 ⚪ ▷ ⚫⚪
-
+ 
 ⚫ (22) 
  ├─ ⚪
  │   ├─ ⚫
@@ -116,10 +137,16 @@ Unité
              └─ ⚫
 
 ```
+
+</details>
+  
+<details>
+<summary>(32)</summary>
+  
 ```
 3# ⚫ ▷ ⚪⚪⚪
 #2 ⚪ ▷ ⚫⚪
-
+ 
 ⚫ (32) 
  ├─ ⚪
  │   ├─ ⚫
@@ -179,6 +206,9 @@ Unité
               ├─ ⚫
               └─ ⚪
 ```
+
+</details>
+
 ## _Rosas_, Asymmetric Coding on Symmetric Coding
 * Symmetric Coding (units = tens) generates Central Symmetry Space.
 * Central Symmetry Space is also Parallel when units coding is even.
