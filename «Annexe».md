@@ -12,8 +12,11 @@ Unité
 #3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
 #4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫
 ```
-## Time from Sequences
+## Time _Topology_ from Sequences
 ```
+▷ Action
+=> Reaction
+
 #0     #1     #1a      #2     #2a         #3     #3a
 o⚪ ▷ ⚫ => o⚪⚫ ▷ ⚫ => o⚪⚫⚫ ▷ ⚫ => o⚪⚫⚫⚫
 
