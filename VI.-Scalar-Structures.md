@@ -215,7 +215,7 @@ Unité
   
 > First Coding generate data structures
   
-> Second Coding generate data dispatching
+> Second Coding generate data coding itself
   
 ![rosas drawio _f9](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b19c8b31-d4db-4fd4-ac18-bd8c0fcdc91c)
 
