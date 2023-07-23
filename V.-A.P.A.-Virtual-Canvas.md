@@ -102,6 +102,7 @@ Associative Mode: 10 possible combinations for level 2:
 * `2 + 2 => 4  ` Addition
 
 ## Parallèle, Stream
+* 2! + 2! = 4 `switch`
 * 2 + 2 = 4 `manuel`
 * 2 * 2 = 4 `semi-automatique`
 * 2² = 4 `automatique`
