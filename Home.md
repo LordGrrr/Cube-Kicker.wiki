@@ -39,7 +39,7 @@ lvl 3 towards lvl 2
 lvl 2 towards lvl 1
 ```
   
-Inside Cubes of lvl 3, physics is lead by Magnetism and offer an other interface to the player. A mush more abstract and kinetic interface. Those Cubes becomes blocks and have the ability to interact with its external space as well as internal space of other blocks.
+Inside Cubes of lvl 3, physics is lead by Magnetism interaction type, and offer an other interface to the player. A mush more abstract and kinetic interface. Those Cubes becomes blocks and have the ability to interact with its external space as well as internal space of other blocks.
   
 (en) _**Cube Kicker is intended to be an educational tool for learning to dissociate the notion of memory and context through _"algorithmie"_. To dissociate Chrono-Sphere from Holo-Sphere.**_
   
