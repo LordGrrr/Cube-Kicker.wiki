@@ -68,6 +68,7 @@ o⚪⚫⚪⚫ #3a
        └─ o⚪⚫⚫⚪
 ```
 </details>
+
 ##
 ![rosas drawio _f9](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/a6c15a7c-478a-4bd6-af6d-6fc690596f07)
 
