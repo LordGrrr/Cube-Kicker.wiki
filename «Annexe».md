@@ -129,17 +129,40 @@ o⚪⚫⚪⚫ #3a
 | **Dissociates<br>[#0:-, #1:+]<br>&<br>(--)** | **Dissociates<br>[#0:-, #1:+]<br>&<br>(++)** | **Dissociates<br>[#0:+, #1:-]<br>&<br>(--)** | **Dissociates<br>[#0:+, #1:-]<br>&<br>(++)** | 
 
 ## Recap
-  
-| 1. Magnetism | 2. Gravitation || a. Run-away | b. Run-away |c. Run-away |d. Run-away|
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| + Attracts - | + Attracts + || + Attracts + | - Attracts - | - Attracts + | - Attracts - | 
-| - Attracts  + | - Attracts - || + Attracts - | + Attracts - | + Attracts + | - Attracts + | 
-| + Repulses + | + Repulses - || - Repulses + | - Repulses + | + Repulses - | + Repulses - | 
-| - Repulses - | - Repulses + || - Repulses - | + Repulses + | - Repulses - | + Repulses + | 
-|  |  || | | | |
-| **Generates<br>(+-/-+)<br><i>neutrality</i>** | **Generates<br>(++)<br>&<br>(--)** || **Generates<br>(++)<br>&<br>[#0:+, #1:-]** | **Generates<br>(--)<br>&<br>[#0:+, #1:-]** | **Generates<br>(++)<br>&<br>[#0:-, #1:+]** | **Generates<br>(--)<br>&<br>[#0:-, #1:+]** | 
-| **Dissociates<br>(++)<br>&<br>(--)** | **Dissociates<br>(+-/-+)<br><i>Random</i>** || **Dissociates<br>[#0:-, #1:+]<br>&<br>(--)** | **Dissociates<br>[#0:-, #1:+]<br>&<br>(++)** | **Dissociates<br>[#0:+, #1:-]<br>&<br>(--)** | **Dissociates<br>[#0:+, #1:-]<br>&<br>(++)** | 
-
+```
+Topologies
+  ├─ Magnetism
+  │    ├─ ⚪▷◁⚫
+  │    ├─ ⚫▷◁⚪
+  │    ├─ ⚪◁▷⚪
+  │    └─ ⚫◁▷⚫
+  ├─ Gravity
+  │    ├─ ⚪◁▷⚫
+  │    ├─ ⚫◁▷⚪
+  │    ├─ ⚪▷◁⚪
+  │    └─ ⚫▷◁⚫
+  └─ Run-away
+       ├─ a.
+       │  ├─ ⚪▷▷⚫
+       │  ├─ ⚫◁◁⚪
+       │  ├─ ⚪▷◁⚪
+       │  └─ ⚫◁▷⚫
+       ├─ b.
+       │  ├─ ⚪▷▷⚫
+       │  ├─ ⚫◁◁⚪
+       │  ├─ ⚪◁▷⚪
+       │  └─ ⚫▷◁⚫
+       ├─ c.
+       │  ├─ ⚪◁◁⚫
+       │  ├─ ⚫▷▷⚪
+       │  ├─ ⚪▷◁⚪
+       │  └─ ⚫◁▷⚫
+       └─ d.
+          ├─ ⚪◁◁⚫
+          ├─ ⚫▷▷⚪
+          ├─ ⚪◁▷⚪
+          └─ ⚫▷◁⚫
+```
 
 # Blocks
 ```
