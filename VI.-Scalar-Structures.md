@@ -286,23 +286,23 @@ Seed
   │    ├─ ▷ (A to B)
   │    └─ ◁ (A from B)
   ├─ Logic Generator
-  │    ├─ function Invert (inv)
+  │    ├─ Invert (inv)
   │    │    ├─ ⚪ ▷ ⚫
   │    │    └─ ⚫ ▷ ⚪
-  │    └─ function Equals (=)
+  │    └─ Equals (=)
   │         ├─ ⚪ ▷ ⚪
   │         └─ ⚫ ▷ ⚫
   ├─ Secondary logic (structure)
   │    ├─ Associative
-  │    │    ├─ ⚪ and ⚪ ▷ ⚪⚪
-  │    │    ├─ ⚪ and ⚫ ▷ ⚪⚫
-  │    │    ├─ ⚫ and ⚪ ▷ ⚫⚪
-  │    │    └─ ⚫ and ⚫ ▷ ⚫⚫
+  │    │    ├─ ⚪ + ⚪ ▷ ⚪⚪
+  │    │    ├─ ⚪ + ⚫ ▷ ⚪⚫
+  │    │    ├─ ⚫ + ⚪ ▷ ⚫⚪
+  │    │    └─ ⚫ + ⚫ ▷ ⚫⚫
   │    └─ Dissociative
-  │         ├─ ⚪⚪ ▷ ⚪ and ⚪
-  │         ├─ ⚪⚫ ▷ ⚪ and ⚫
-  │         ├─ ⚫⚪ ▷ ⚫ and ⚪
-  │         └─ ⚫⚫ ▷ ⚫ and ⚫
+  │         ├─ ⚪⚪ ▷ ⚪ + ⚪
+  │         ├─ ⚪⚫ ▷ ⚪ + ⚫
+  │         ├─ ⚫⚪ ▷ ⚫ + ⚪
+  │         └─ ⚫⚫ ▷ ⚫ + ⚫
   └─ Linked
      ├─ ⚪⚪ ⚪⚪
      ├─ ⚪⚪ ⚪⚫
