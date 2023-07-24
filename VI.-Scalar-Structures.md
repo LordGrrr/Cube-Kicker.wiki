@@ -283,13 +283,13 @@ Seed
   │    ├─ ⚪ A
   │    └─ ⚫ B
   ├─ towards 
-  │    ├─  ⚪ ▷ ⚫ (A to B)
-  │    └─  ⚪ ◁ ⚫ (A from B)
+  │    ├─ ▷ (A to B)
+  │    └─ ◁ (A from B)
   ├─ Logic Generator
-  │    ├─ function Invert
+  │    ├─ function Invert (inv)
   │    │    ├─ ⚪ ▷ ⚫
   │    │    └─ ⚫ ▷ ⚪
-  │    └─ function Equals
+  │    └─ function Equals (=)
   │         ├─ ⚪ ▷ ⚪
   │         └─ ⚫ ▷ ⚫
   ├─ Secondary logic (structure)
