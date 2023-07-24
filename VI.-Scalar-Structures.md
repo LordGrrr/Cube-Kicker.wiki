@@ -280,26 +280,29 @@ Stream Root
 ```
 Seed
   ├─ Binary
-  │    ├─ ⚪ true
-  │    └─ ⚫ false
+  │    ├─ ⚪ A
+  │    └─ ⚫ B
+  ├─ towards 
+  │    ├─  ⚪ ▷ ⚫ (A to B)
+  │    └─  ⚪ ◁ ⚫ (A from B)
   ├─ Logic Generator
   │    ├─ function Invert
-  │    │    ├─ ⚪ produce ⚫
-  │    │    └─ ⚫ produce ⚪
+  │    │    ├─ ⚪ ▷ ⚫
+  │    │    └─ ⚫ ▷ ⚪
   │    └─ function Equals
-  │         ├─ ⚪ produce ⚪
-  │         └─ ⚫ produce ⚫
+  │         ├─ ⚪ ▷ ⚪
+  │         └─ ⚫ ▷ ⚫
   ├─ Secondary logic (structure)
   │    ├─ Associative
-  │    │    ├─ ⚪ and ⚪ produce ⚪⚪
-  │    │    ├─ ⚪ and ⚫ produce ⚪⚫
-  │    │    ├─ ⚫ and ⚪ produce ⚫⚪
-  │    │    └─ ⚫ and ⚫ produce ⚫⚫
+  │    │    ├─ ⚪ and ⚪ ▷ ⚪⚪
+  │    │    ├─ ⚪ and ⚫ ▷ ⚪⚫
+  │    │    ├─ ⚫ and ⚪ ▷ ⚫⚪
+  │    │    └─ ⚫ and ⚫ ▷ ⚫⚫
   │    └─ Dissociative
-  │         ├─ ⚪⚪ produce ⚪ and ⚪
-  │         ├─ ⚪⚫ produce ⚪ and ⚫
-  │         ├─ ⚫⚪ produce ⚫ and ⚪
-  │         └─ ⚫⚫ produce ⚫ and ⚫
+  │         ├─ ⚪⚪ ▷ ⚪ and ⚪
+  │         ├─ ⚪⚫ ▷ ⚪ and ⚫
+  │         ├─ ⚫⚪ ▷ ⚫ and ⚪
+  │         └─ ⚫⚫ ▷ ⚫ and ⚫
   └─ Linked
      ├─ ⚪⚪ ⚪⚪
      ├─ ⚪⚪ ⚪⚫
