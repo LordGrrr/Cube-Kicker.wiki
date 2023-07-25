@@ -259,3 +259,16 @@ _Mise en relation pouvant se représenter géométriquement autour d'un cercle. 
 [Porte d'entrée de l'Escape-Game](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki)
 
 ***
+```
+2 + 2 = 2 * 2 = 2! + 2! = 2² = 4
+
+Seed (22)
+  ├─ I ⚪▷
+  │   ├─ 1 ⚪◁
+  │   └─ 2 ⚫◁
+  └─ II ⚫▷
+      ├─ 1 ⚫◁
+      └─ 2 ⚪◁
+I⚪1⚪ - I⚪2⚫ - II⚫1⚫ - II⚫2⚪
+
+```
