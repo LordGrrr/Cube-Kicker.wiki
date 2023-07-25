@@ -55,6 +55,18 @@ The A.P.A. is the interface between the Human, the computer and the Physics. It 
   
 **The player builds his course manually and learns to manage his A.P.A.**
   
+The A.P.A. Deal **22**:
+```
+2 + 2 = 2 * 2 = 2! + 2! = 2² = 4
+
+Seed (22)
+  ├─ ⚪▷
+  │   ├─ ⚪◁
+  │   └─ ⚫◁
+  └─ ⚫▷
+      ├─ ⚫◁
+      └─ ⚪◁
+```
 ![Decagon_small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fdf70018-49ab-4c96-854a-c4d28c76db48)
 
 ## La Jonction de l'Inter
