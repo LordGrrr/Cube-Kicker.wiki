@@ -55,7 +55,7 @@ The A.P.A. is the interface between the Human, the computer and the Physics. It 
   
 **The player builds his course manually and learns to manage his A.P.A.**
   
-The A.P.A. Deal **22**:
+The A.P.A. Deal with the seed **22**:
 ```
 2 + 2 = 2 * 2 = 2! + 2! = 2² = 4
 
