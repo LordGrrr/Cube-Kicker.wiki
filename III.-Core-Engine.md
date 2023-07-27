@@ -242,6 +242,9 @@ Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/Lo
 * **Itération:**
 * Associer (##)
 * Dissocier )##(
+* **Passe:**
+* Catalyser <o>
+* Inhiber >o<
 
 
 ### Pair Level
