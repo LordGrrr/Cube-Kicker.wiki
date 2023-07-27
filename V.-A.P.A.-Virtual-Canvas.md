@@ -48,8 +48,8 @@ Thread (11)
 ```
   Pass A (Ignition)        Pass B (First Shot)       Pass C (Second Shot)     Pass D (Automated)
         a   b   c   d            a   b   c   d            a   b   c   d            a   b   c   d
-Ite 1: [x]>[ ] [ ] [ ]   Ite 1: [x]>[_]>[.] [o]   Ite 1: [x]>[o]>[x]>[_]   Ite 1: [x]>[_]>[.]>[o]> 
-Ite 2: [o]>[x]>[ ] [ ]   Ite 2: [o]>[x]>[_]>[.]   Ite 2: [o]>[x]>[_]>[.]>  Ite 2: [o]>[x]>[_]>[.]> 
+Ite 1: [x]>[ ] [ ] [ ]   Ite 1: [x]>[_]>[.]>[o]>  Ite 1: [x]>[o]>[x]>[_]   Ite 1: [x]>[_]>[.]>[o]> 
+Ite 2: [o]>[x]>[ ] [ ]   Ite 2: [o]>[x]>[_]>[.]>  Ite 2: [o]>[x]>[_]>[.]>  Ite 2: [o]>[x]>[_]>[.]> 
 Ite 3: [.]>[o]>[x]>[ ]   Ite 3: [.]>[o]>[x]>[_]>  Ite 3: [.]>[o]>[x]>[_]>  Ite 3: [.]>[o]>[x]>[_]>
 Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>
 ```
