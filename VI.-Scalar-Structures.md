@@ -227,19 +227,19 @@ Unité
 ## Switches
 ### 2! + 2!
 a   A  B     b   B A  
-A   a  B     B   b A
+A   a  B     B   b A  
 ⚪(⚪⚫) + ⚫(⚫⚪)
   
 a   B  A     b   B A  
-A   b  a     B   b a
+A   b  a     B   b a  
 ⚪(⚫⚪) + ⚫(⚫⚪)
   
 a   A  B     b   A B  
-A   a  b     A   a b
+A   a  b     A   a b  
 ⚪(⚪⚫) + ⚫(⚪⚫)
   
 a   B  A     b   A B 
-A   b  a     A   a b
+A   b  a     A   a b  
 ⚪(⚫⚪) + ⚫(⚪⚫)
   
 ![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/e29eb5c6-8597-4efe-a507-a686006478d3)
