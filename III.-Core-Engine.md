@@ -357,8 +357,8 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * _Vers Dehors (+1)_
 * _Vers Dedans (-1)_
 * **Iteration:**
-* Construire (##)
-* Deconstruire )##(
+* Associer (##)
+* Dissocier )##(
 
 
 ### Pair Level
