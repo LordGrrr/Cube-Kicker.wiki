@@ -2,8 +2,49 @@
 ## Coder & Debugger
 
 ## CANVAS
-Sequencial Matrice 4x4
+Sequencial Matrice 4x4  
+4 Slots per Pass:
+```
+a:[ ], b:[ ], c:[ ], d:[ ]
+```
+4 Process: 
+```
+#1:[x]
+#2:[o]
+#3:[.]
+#4:[_]
 
+
+```
+<details>
+  
+<summary> 1 sequence </summary>
+  
+```
+Thread (11)
+  └─ Pass A
+     └─ Ite 1 
+        └─ Ite 2 
+           └─ Ite 3 
+              └─ Ite 4 
+                 └─ Pass B
+                    └─ Ite 1
+                       └─ Ite 2
+                          └─ Ite 3
+                             └─ Ite 4
+                                └─ Pass C
+                                  └─ Ite 1
+                                     └─ Ite 2
+                                        └─ Ite 3
+                                           └─ Ite 4
+                                              └─ Pass D
+                                                 └─ Ite 1
+                                                    └─ Ite 2
+                                                       └─ Ite 3
+                                                          └─ Ite 4
+```
+</details>
+  
 ```
   Pass A (Ignition)        Pass B (First Shot)       Pass C (Second Shot)     Pass D (Automated)
         a   b   c   d            a   b   c   d            a   b   c   d            a   b   c   d
