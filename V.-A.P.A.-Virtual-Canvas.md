@@ -176,13 +176,12 @@ Division
 * **Trois:** Suivre
 ***
 **CANVAS:**
-* A: `carrier_wave_index`
-* B: `firstShot`
-* C: `mainShot`
-* D: `secondShot`
-* E: `active-filter`
-* If (E is null) _meaning without active-filter_
-* * a command is thrown and E become the canvas it self. The Limit occurs when stack overflow is reached.
-***
+```
+Passe A (Ignition)      Passe B (First Shot)    Passe C (Second Shot)   Passe D (Automated)
+Ite 1: [x]>[ ] [ ] [ ]  Ite 1: [o]>[x]>[ ] [ ]  Ite 1: [.]>[o]>[x]>[ ]  Ite 1: [_]>[.]>[o]>[x]  
+Ite 2: [x]>[x]>[ ] [ ]  Ite 2: [o]>[o]>[x]>[ ]  Ite 2: [.]>[.]>[o]>[x]  Ite 2: [_]>[_]>[.]>[o]  
+Ite 3: [x]>[x]>[x]>[ ]  Ite 3: [o]>[o]>[o]>[x]  Ite 3: [.]>[.]>[.]>[x]  Ite 3: [_]>[_]>[_]>[.]  
+Ite 4: [x]>[x]>[x]>[x]  Ite 4: [o]>[o]>[o]>[o]  Ite 4: [.]>[.]>[.]>[.]  Ite 4: [_]>[_]>[_]>[_]  
+```
 
 
