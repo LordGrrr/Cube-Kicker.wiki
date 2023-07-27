@@ -2,6 +2,7 @@
 ## Coder & Debugger
 
 ## CANVAS
+
 ```
   Pass A (Ignition)        Pass B (First Shot)       Pass C (Second Shot)     Pass D (Automated)
         a   b   c   d            a   b   c   d            a   b   c   d            a   b   c   d
@@ -13,7 +14,9 @@ Ite 4: [x]>[x]>[x]>[x]>  Ite 4: [o]>[o]>[o]>[o]>  Ite 4: [.]>[.]>[.]>[.]>  Ite 4
 Note:
 
 ## Switches
-### 2! + 2!
+
+<details>
+<summary>**2! + 2!**</summary>
 ```
 a   A  B     b   B A  
 A   a  B     B   b A  
@@ -31,6 +34,7 @@ a   B  A     b   A B
 A   b  a     A   a b  
 ⚪(⚫⚪) + ⚫(⚪⚫)
 ```
+</details>  
 ![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/e29eb5c6-8597-4efe-a507-a686006478d3)
 
 
