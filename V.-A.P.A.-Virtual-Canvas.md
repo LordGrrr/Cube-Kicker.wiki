@@ -11,12 +11,13 @@ Ite 2: [x]>[x]>[ ] [ ]   Ite 2: [o]>[o]>[x]>[ ]   Ite 2: [.]>[.]>[o]>[x]>  Ite 2
 Ite 3: [x]>[x]>[x]>[ ]   Ite 3: [o]>[o]>[o]>[x]>  Ite 3: [.]>[.]>[.]>[x]>  Ite 3: [_]>[_]>[_]>[.]> 
 Ite 4: [x]>[x]>[x]>[x]>  Ite 4: [o]>[o]>[o]>[o]>  Ite 4: [.]>[.]>[.]>[.]>  Ite 4: [_]>[_]>[_]>[_]> 
 ```
-Note:
+> Note: On Pass D, Ite 1abcd = a:Ite 1d,  b:Ite 2d, c:Ite 3d & Ite 4d
 
 ## Switches
 
 <details>
-<summary>**2! + 2!**</summary>
+<summary> **2! + 2!** </summary>
+  
 ```
 a   A  B     b   B A  
 A   a  B     B   b A  
@@ -34,9 +35,10 @@ a   B  A     b   A B
 A   b  a     A   a b  
 ⚪(⚫⚪) + ⚫(⚪⚫)
 ```
+  
 </details>  
-![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/e29eb5c6-8597-4efe-a507-a686006478d3)
 
+![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/20880856-98a3-42f9-b509-84993a754129)
 
 # ☯
 ```
