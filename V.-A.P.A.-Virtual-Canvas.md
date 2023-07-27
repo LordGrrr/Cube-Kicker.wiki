@@ -2,7 +2,7 @@
 ## Coder & Debugger
 
 ## CANVAS
-Sequencial Matrice 4x4  
+Sequencial Matrice 4x4x4x4  
 
 </details>
 
