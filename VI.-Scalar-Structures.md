@@ -1,7 +1,15 @@
 ## Holographic Structures
-These structures can easily been applied to a circle or a sphere. Therefor an **angular parameter** can be added to it.
+### Black Seed First
+
+All Geo-structure starts with a Black Seed.
+
+### Transposition
+These structures can easily been transposed to a circle or a sphere. Therefor an **angular parameter** can be added to it.
   
+### Exception 
 A black seed must generate at least one white seed and a white seed must at least generate a black seed.
+
+
 ```
 Dizaine
 1# ⚫ ▷ ⚪ (1)
@@ -221,7 +229,7 @@ Unité
 
 ## Diagrams of factorial 4
 ### 1-2-3-4 & 1-3-2-4
-![Diagramme1-2-3-4 et 1-3-2-4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/803c1af1-97af-4597-afe2-ffe92071d231)
+![factorial 4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/d88be9ca-f089-4104-be5c-95fa8ead477c)
 
 
 ## Switches
@@ -344,6 +352,12 @@ Secondary logic (structure)
             ├─ ⚪⚫ ▷ ⚪ + ⚫
             ├─ ⚫⚪ ▷ ⚫ + ⚪
             └─ ⚫⚫ ▷ ⚫ + ⚫
+Function
+  ├─ GeoMorphe
+  │    ├─ ⚫ ▷ ⚫ + ⚪ (1#)
+       └─ ⚪ ▷ ⚫ + ⚫ (#2)
+  ├─ ⚪⚫ - ⚫
+
 Linked
   ├─ ⚪⚪ ⚪⚪
   ├─ ⚪⚪ ⚪⚫
