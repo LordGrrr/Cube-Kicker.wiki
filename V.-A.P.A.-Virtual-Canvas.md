@@ -44,6 +44,7 @@ Ite 3: [.]>[o]>[x]>[ ]   Ite 3: [.]>[o]>[x]>[_]>  Ite 3: [.]>[o]>[x]>[_]>  Ite 3
 Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>
 ```
 
+After 64 Iterations, all slots are feeded and the matrice can be read every n steps.
 ## Switches (22)
 
 <details>
@@ -51,16 +52,16 @@ Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4
   
 ```
 a  (A  B)    b  (A  B) 
-⚪(⚪⚫) + ⚫(⚫⚪)
+⚪(⚫⚪) + ⚫(⚪⚫)
   
 a  (A  B)    b  (A  B) 
 ⚪(⚫⚪) + ⚫(⚫⚪)
   
 a  (A  B)    b  (A  B) 
-⚪(⚪⚫) + ⚫(⚪⚫)
+⚪(⚪⚫) + ⚫(⚫⚪)
   
 a  (A  B)    b  (A  B) 
-⚪(⚪⚫) + ⚫(⚫⚪)
+⚪(⚪⚫) + ⚫(⚪⚫)
 ```
   
 </details>  
