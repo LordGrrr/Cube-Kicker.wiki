@@ -7,12 +7,11 @@ Sequencial Matrice 4x4
 ```
   Pass A (Ignition)        Pass B (First Shot)       Pass C (Second Shot)     Pass D (Automated)
         a   b   c   d            a   b   c   d            a   b   c   d            a   b   c   d
-Ite 1: [x]>[ ] [ ] [ ]   Ite 1: [o]>[x]>[ ] [ ]   Ite 1: [.]>[o]>[x]>[x]   Ite 1: [_]>[.]>[o]>[x]> 
-Ite 2: [x]>[x]>[ ] [ ]   Ite 2: [o]>[o]>[x]>[ ]   Ite 2: [.]>[.]>[o]>[x]>  Ite 2: [_]>[_]>[.]>[o]> 
-Ite 3: [x]>[x]>[x]>[ ]   Ite 3: [o]>[o]>[o]>[x]>  Ite 3: [.]>[.]>[.]>[x]>  Ite 3: [_]>[_]>[_]>[.]> 
-Ite 4: [x]>[x]>[x]>[x]>  Ite 4: [o]>[o]>[o]>[o]>  Ite 4: [.]>[.]>[.]>[.]>  Ite 4: [_]>[_]>[_]>[_]> 
+Ite 1: [x]>[ ] [ ] [ ]   Ite 1: [x]>[_]>[.] [o]   Ite 1: [x]>[o]>[x]>[_]   Ite 1: [x]>[_]>[.]>[o]> 
+Ite 2: [o]>[x]>[ ] [ ]   Ite 2: [o]>[x]>[_]>[.]   Ite 2: [o]>[x]>[_]>[.]>  Ite 2: [o]>[x]>[_]>[.]> 
+Ite 3: [.]>[o]>[x]>[ ]   Ite 3: [.]>[o]>[x]>[_]>  Ite 3: [.]>[o]>[x]>[_]>  Ite 3: [.]>[o]>[x]>[_]>
+Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>
 ```
-> Note: On Pass D, Ite 1abcd = a:Ite 1d,  b:Ite 2d, c:Ite 3d, d:Ite 4d
 
 ## Switches (22)
 
