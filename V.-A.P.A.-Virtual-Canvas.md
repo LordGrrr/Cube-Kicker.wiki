@@ -14,10 +14,10 @@ Ite 4: [x]>[x]>[x]>[x]>  Ite 4: [o]>[o]>[o]>[o]>  Ite 4: [.]>[.]>[.]>[.]>  Ite 4
 ```
 > Note: On Pass D, Ite 1abcd = a:Ite 1d,  b:Ite 2d, c:Ite 3d, d:Ite 4d
 
-## Switches
+## Switches (22)
 
 <details>
-<summary> **2! + 2!** </summary>
+<summary> <b>2! + 2!</b> </summary>
   
 ```
 a   A  B     b   B A  
