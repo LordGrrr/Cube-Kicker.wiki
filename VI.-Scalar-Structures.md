@@ -235,8 +235,7 @@ Unité
   
 ⚪(⚫⚪) + ⚫(⚪⚫)
   
-
-![switches](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/9405c040-7a95-4f7d-92fb-5aa36b50fab0)
+![Switches drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/3a511881-68be-45e5-a0d3-979df9b40597)
 
 
 
