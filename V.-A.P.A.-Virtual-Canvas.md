@@ -51,19 +51,15 @@ Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4
   
 ```
 a  (A  B)    b  (A  B) 
-A  (a  b)    B  (a  b) 
 ⚪(⚪⚫) + ⚫(⚫⚪)
   
 a  (A  B)    b  (A  B) 
-A  (a  b)    B  (a  b) 
 ⚪(⚫⚪) + ⚫(⚫⚪)
   
 a  (A  B)    b  (A  B) 
-A  (a  b)    B  (a  b) 
 ⚪(⚪⚫) + ⚫(⚪⚫)
   
 a  (A  B)    b  (A  B) 
-A  (a  b)    B  (a  b) 
 ⚪(⚪⚫) + ⚫(⚫⚪)
 ```
   
