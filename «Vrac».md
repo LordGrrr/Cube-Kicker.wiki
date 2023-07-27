@@ -392,4 +392,4 @@ _"We operate on our invariants (unconscious and/or acquired) which present thems
 ##
 # DigiCraft
 ## Inter-Zones Builder
-###Inside Physical World
+### Inside Physical World
