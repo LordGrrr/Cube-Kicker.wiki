@@ -1,5 +1,17 @@
 # _Draft Page_
-## Coder & Debugger (De 1 vers 2 et de 2 vers 1) 
+## Coder & Debugger
+
+## CANVAS
+```
+  Pass A (Ignition)        Pass B (First Shot)       Pass C (Second Shot)     Pass D (Automated)
+        a   b   c   d            a   b   c   d            a   b   c   d            a   b   c   d
+Ite 1: [x]>[ ] [ ] [ ]   Ite 1: [o]>[x]>[ ] [ ]   Ite 1: [.]>[o]>[x]>[ ]   Ite 1: [_]>[.]>[o]>[x]> 
+Ite 2: [x]>[x]>[ ] [ ]   Ite 2: [o]>[o]>[x]>[ ]   Ite 2: [.]>[.]>[o]>[x]>  Ite 2: [_]>[_]>[.]>[o]> 
+Ite 3: [x]>[x]>[x]>[ ]   Ite 3: [o]>[o]>[o]>[x]>  Ite 3: [.]>[.]>[.]>[x]>  Ite 3: [_]>[_]>[_]>[.]> 
+Ite 4: [x]>[x]>[x]>[x]>  Ite 4: [o]>[o]>[o]>[o]>  Ite 4: [.]>[.]>[.]>[.]>  Ite 4: [_]>[_]>[_]>[_]> 
+```
+Note:
+
 # ☯
 ```
 1! = 1
@@ -175,13 +187,5 @@ Division
 * **Deux:** Reconnaitre
 * **Trois:** Suivre
 ***
-**CANVAS:**
-```
-Pass A (Ignition)       Pass B (First Shot)     Pass C (Second Shot)    Pass D (Automated)
-Ite 1: [x]>[ ] [ ] [ ]   Ite 1: [o]>[x]>[ ] [ ]   Ite 1: [.]>[o]>[x]>[ ]   Ite 1: [_]>[.]>[o]>[x]> 
-Ite 2: [x]>[x]>[ ] [ ]   Ite 2: [o]>[o]>[x]>[ ]   Ite 2: [.]>[.]>[o]>[x]>  Ite 2: [_]>[_]>[.]>[o]> 
-Ite 3: [x]>[x]>[x]>[ ]   Ite 3: [o]>[o]>[o]>[x]>  Ite 3: [.]>[.]>[.]>[x]>  Ite 3: [_]>[_]>[_]>[.]> 
-Ite 4: [x]>[x]>[x]>[x]>  Ite 4: [o]>[o]>[o]>[o]>  Ite 4: [.]>[.]>[.]>[.]>  Ite 4: [_]>[_]>[_]>[_]> 
-```
 
 
