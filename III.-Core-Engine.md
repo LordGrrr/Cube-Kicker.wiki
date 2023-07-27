@@ -239,15 +239,15 @@ Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/Lo
 * **Fonction:**
 * Propagatrice (+)
 * Récursive (-)
-* **Itération:**
+* **Itération:** 
 * Associer (##)
 * Dissocier )##(
-* **Passe:**
+* **Passe:** 
 * Catalyser <o>
 * Inhiber >o<
 
 
-### Pair Level
+### Pair Level 
 * **
 Table des vecteurs.
 * ID
