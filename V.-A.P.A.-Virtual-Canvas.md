@@ -40,6 +40,13 @@ A  (a  b)    B  (b A)
 
 ![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/20880856-98a3-42f9-b509-84993a754129)
 
+## Domaine de Psyché
+**Relation** entre distance spatiale & distance temporelle
+## Domaine de Conscience
+**Relation** non-distance spatiale & non-distance temporelle
+## Auto-Réflexivité
+Les Domaines de Conscience et de Psyché sont inter-changeables.
+
 # ☯
 ```
 1! = 1
@@ -72,10 +79,7 @@ Seed (44)
   
 ⚪ time division ⚪⚪
   
-## Domaine de Psyché
-**Relation** entre distance spatiale & distance temporelle
-## Domaine de Conscience
-non-distance spatiale & non-distance temporelle
+
 
 ## ○● ◉⊚⊙◯⬤◯☢
 ## ⊲⊳⊶⊷αβΩγδ∞☠☮♾
