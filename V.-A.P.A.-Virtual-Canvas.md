@@ -3,19 +3,9 @@
 
 ## CANVAS
 Sequencial Matrice 4x4  
-4 Slots per Pass:
-```
-a:[ ], b:[ ], c:[ ], d:[ ]
-```
-4 Process: 
-```
-#1:[x]
-#2:[o]
-#3:[.]
-#4:[_]
 
+</details>
 
-```
 <details>
   
 <summary> 1 sequence </summary>
