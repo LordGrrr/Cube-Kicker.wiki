@@ -19,20 +19,20 @@ Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4
 <summary> <b>2! + 2!</b> </summary>
   
 ```
-a   A  B     b   B A  
-A   a  B     B   b A  
+a  (A  B)    b  (B A) 
+A  (a  b)    B  (b A) 
 ⚪(⚪⚫) + ⚫(⚫⚪)
   
-a   B  A     b   B A  
-A   b  a     B   b a  
+a  (A  B)    b  (B A) 
+A  (a  b)    B  (b A) 
 ⚪(⚫⚪) + ⚫(⚫⚪)
   
-a   A  B     b   A B  
-A   a  b     A   a b  
+a  (A  B)    b  (B A) 
+A  (a  b)    B  (b A) 
 ⚪(⚪⚫) + ⚫(⚪⚫)
   
-a   B  A     b   A B 
-A   b  a     A   a b  
+a  (A  B)    b  (B A) 
+A  (a  b)    B  (b A) 
 ⚪(⚫⚪) + ⚫(⚪⚫)
 ```
   
