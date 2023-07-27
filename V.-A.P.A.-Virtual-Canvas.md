@@ -73,7 +73,7 @@ Seed (44)
 ⚪ time division ⚪⚪
   
 ## Domaine de Psyché
-distance spatiale & distance temporelle
+**Relation** entre distance spatiale & distance temporelle
 ## Domaine de Conscience
 non-distance spatiale & non-distance temporelle
 
