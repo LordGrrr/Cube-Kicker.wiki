@@ -318,6 +318,8 @@ a = amplitude and q = frequency
 [![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/xds75orkdp)
 
 ***
+## The Strips
+> **Les Rubans**
 ## **Contexte topologique séquentiel:**
 * **(** AB **)** ligne droite, contexte linéaire.
 * **]** AB **[** segment **ouvert** in/out, début/fin
