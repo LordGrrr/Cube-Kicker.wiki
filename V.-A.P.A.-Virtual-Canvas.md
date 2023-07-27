@@ -177,7 +177,7 @@ Division
 ***
 **CANVAS:**
 ```
-Passe A (Ignition)       Passe B (First Shot)     Passe C (Second Shot)    Passe D (Automated)
+Pass A (Ignition)       Pass B (First Shot)     Pass C (Second Shot)    Pass D (Automated)
 Ite 1: [x]>[ ] [ ] [ ]   Ite 1: [o]>[x]>[ ] [ ]   Ite 1: [.]>[o]>[x]>[ ]   Ite 1: [_]>[.]>[o]>[x]> 
 Ite 2: [x]>[x]>[ ] [ ]   Ite 2: [o]>[o]>[x]>[ ]   Ite 2: [.]>[.]>[o]>[x]>  Ite 2: [_]>[_]>[.]>[o]> 
 Ite 3: [x]>[x]>[x]>[ ]   Ite 3: [o]>[o]>[o]>[x]>  Ite 3: [.]>[.]>[.]>[x]>  Ite 3: [_]>[_]>[_]>[.]> 
