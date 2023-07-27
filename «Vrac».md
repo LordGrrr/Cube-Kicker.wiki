@@ -108,7 +108,7 @@ Le sac A merde est agaçant alors que le sac De merde est rempli de merde.
 > Le sac De merde peut-être également nommé **Connard-Sphérique** car quelque soit l'angle d'approche qu'on lui porte, (sous entendu vers son centre ego-narcissique) il ne délivre que du CACA en retour.
 
 ## Ego-narcissique
-Projette son Derche partout et tout le temps n'importe comment sur autrui.
+Projette son Derche partout et tout le temps n'importe comment sur autrui. Tel Narcisse ne reconnaissant pas le reflet de son propre visage venant de la surface de l'eau, l'ego-narcissisme ne reconnait en autrui les reflets de son propre égo. 
 ##
 
 ### Trame temporelle générationnelle
