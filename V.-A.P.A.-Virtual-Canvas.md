@@ -2,6 +2,7 @@
 ## Coder & Debugger
 
 ## CANVAS
+Sequencial Matrice 4x4
 
 ```
   Pass A (Ignition)        Pass B (First Shot)       Pass C (Second Shot)     Pass D (Automated)
@@ -11,7 +12,7 @@ Ite 2: [x]>[x]>[ ] [ ]   Ite 2: [o]>[o]>[x]>[ ]   Ite 2: [.]>[.]>[o]>[x]>  Ite 2
 Ite 3: [x]>[x]>[x]>[ ]   Ite 3: [o]>[o]>[o]>[x]>  Ite 3: [.]>[.]>[.]>[x]>  Ite 3: [_]>[_]>[_]>[.]> 
 Ite 4: [x]>[x]>[x]>[x]>  Ite 4: [o]>[o]>[o]>[o]>  Ite 4: [.]>[.]>[.]>[.]>  Ite 4: [_]>[_]>[_]>[_]> 
 ```
-> Note: On Pass D, Ite 1abcd = a:Ite 1d,  b:Ite 2d, c:Ite 3d & Ite 4d
+> Note: On Pass D, Ite 1abcd = a:Ite 1d,  b:Ite 2d, c:Ite 3d, d:Ite 4d
 
 ## Switches
 
