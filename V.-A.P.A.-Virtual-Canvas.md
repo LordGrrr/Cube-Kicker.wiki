@@ -50,21 +50,21 @@ Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4
 <summary> <b>2! + 2!</b> </summary>
   
 ```
-a  (A  B)    b  (B  A) 
+a  (A  B)    b  (A  B) 
 A  (a  b)    B  (b  A) 
 ⚪(⚪⚫) + ⚫(⚫⚪)
   
-a  (B  A)    b  (B  A) 
-A  (b  a)    B  (b  A) 
+a  (A  B)    b  (A  B) 
+A  (a  b)    B  (a  b) 
 ⚪(⚫⚪) + ⚫(⚫⚪)
   
 a  (A  B)    b  (A  B) 
 A  (a  b)    B  (a  b) 
 ⚪(⚪⚫) + ⚫(⚪⚫)
   
-a  (B  A)    b  (A  B) 
-A  (b  A)    B  (a  b) 
-⚪(⚫⚪) + ⚫(⚪⚫)
+a  (A  B)    b  (A  B) 
+A  (a  b)    B  (a  b) 
+⚪(⚪⚫) + ⚫(⚫⚪)
 ```
   
 </details>  
