@@ -335,8 +335,8 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 
 ## Main Strip and Secondary Branch
 
-Overall, there is only one Strip Growing (cf. [BitChain](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABVrac%C2%BB#la-fonction-r%C3%A9cursive-la-fonction-imbriqu%C3%A9)).
-
+Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABVrac%C2%BB#la-fonction-r%C3%A9cursive-la-fonction-imbriqu%C3%A9)).
+***
 ### Géométrie Relationnelle et Spatiale
 * **Zéro:** 0 - Point Nodal.
 * **Un:** +1 - Premier cercle, Triangle.
