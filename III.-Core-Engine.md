@@ -350,13 +350,13 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 * **Force:**
 * Attire [+]
 * Repousse [-]
-* **Fonction:**
-* Défend (+)
-* Attaque(-)
 * **Vecteur:**
 * _Vers Dehors (+1)_
 * _Vers Dedans (-1)_
-* **Iteration:**
+* **Fonction:**
+* Propagatrice (+)
+* Récursive (-)
+* **Itération:**
 * Associer (##)
 * Dissocier )##(
 
