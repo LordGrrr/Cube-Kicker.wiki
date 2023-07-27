@@ -311,7 +311,7 @@ Soit **[A, B, C, D]**
 * * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
 * * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
 * * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
-
+>_absence de savoir-vivre_ qui peut-être défini comme un déni de conscience d'autrui.
 ***
 # Décagone de Trigramme Relationnel
 ### 1.Le triangle Familiale 
