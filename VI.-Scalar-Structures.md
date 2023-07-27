@@ -229,7 +229,7 @@ Unité
 
 ## Diagrams of factorial 4
 ### 1-2-3-4 & 1-3-2-4
-![factorial 4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/d88be9ca-f089-4104-be5c-95fa8ead477c)
+![factorial 4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/84e864ef-10d1-48a5-9aac-21b193a55518)
 
 
 ## Switches
