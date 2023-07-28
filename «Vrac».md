@@ -1,7 +1,7 @@
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
 * **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 
-***
+# Truc en Vrac
 Maman a **toujours** RAISON.
   
 Papa n'a **jamais** TORD.
@@ -9,14 +9,14 @@ Papa n'a **jamais** TORD.
 Mummy is ALWAYS **right**.
 
 Daddy is NEVER **wrong**.
-***
+##
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
 ### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
-***
+##
  _Engendrer un gradient de Statique à Versatile et réciproquement._
-***
+##
 Les petites cervelles (alias les cervelles fondues) jugent plus qu'elles ne réfléchissent.
-***
+
 # La chaîne de Bit-Å-Q
 ## La fonction récursive (la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
 ### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction opératoire
@@ -29,8 +29,9 @@ _Blockchain_
 * [base n](https://fr.wikipedia.org/wiki/Base_(arithm%C3%A9tique)).
 * [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/VI.-Scalar-Structures).
 
-***
-## Pour en finir avec les trous noirs hyper massifs (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
+
+## Pour en finir avec les trous noirs hyper massifs
+### (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
 
 ### [Contexte:](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.)
 > * Je suis super génial, donc je peux me jeter dans un trou noir hyper-massif. Avant cela, je suis prudent et je jette [_une pierre_](https://de.wikipedia.org/wiki/Albert_Einstein) à laquelle j'attache une montre à cadran et/ou atomique.
@@ -44,30 +45,33 @@ _Blockchain_
 * Réponse: Je n'en sais rien mais cela doit être parce que je suis au [r.s.a.](https://fr.wikipedia.org/wiki/Revenu_de_solidarit%C3%A9_active) et pas lui.
 
 Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référenciel est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
-##
-### Contexte: Au sujet de l'anti-gravité
+
+## Contexte: Au sujet de l'anti-gravité
 * Question: "_Qu'est-ce la gravité_?"
 * Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
 * Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
 ##
-### No Big Bang
+## No Big Bang
 Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il pas le même effet optique que si elles s'éloignaient les une de autres ou bien même rétrécir en s'éloignant?
-***
-### Dans la rubrique "_Il ne faut pas confondre_":
-> _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).  
-> _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).  
-> _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
-> _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
-> _Mettre dehors dedans alors que dedans est un autre dehors._
-***
-***
-### Les mots
+
+## "_Il ne faut pas confondre_":
+ _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).  
+ _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).  
+ _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
+ _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
+ _Mettre dehors dedans alors que dedans est un autre dehors._
+
+## Monde Intérieur
+_Si tu mets l'extérieur à l'intérieur, l'intérieur devient un autre extérieur._
+
+
+## Les mots
 * Les mots sont avant tout du **son**, de l'acoustique. Nous les **percevons** grâce et par les zozores dès le plus jeune âge.
 * Les mots sont aussi du muscle. Muscles des poumons, muscles du larynx et muscles de la bouche. Nous les **apprenons** au fil des interactions.
 * Les mots sont une **fonction** qui porte un **fonction** (cf. principe d'[auto-réflexivité](https://www.amazon.fr/Une-carte-nest-pas-territoire/dp/2841620298)).
-***
-# Truc en Vrac
-### RÉDUCTION CONCEPTUELLE en progression.
+
+
+## RÉDUCTION CONCEPTUELLE en progression.
 **NEW COMBINAISONS ON THE WAY. Quantitative easing is NOT for events.**
 > * Quantitative easing => Domaine de gestion financière.
 > * Events => Domaine d'un petit chaos (c.a.d. imprédictible) qui nous fait du bien, qui nous émerveille.
@@ -111,13 +115,13 @@ Le sac A merde est agaçant alors que le sac De merde est rempli de merde.
 Projette son Derche partout et tout le temps n'importe comment sur autrui. Tel Narcisse ne reconnaissant pas le reflet de son propre visage venant de la surface de l'eau, l'ego-narcissisme ne reconnait en autrui les reflets de son propre égo. 
 ##
 
-### Trame temporelle générationnelle
+## Trame temporelle générationnelle
 
 * **Trame transparente = Le réel.**
 * **Trame noire = le privé.**
 * **Trame blanche = Les structures du réel.**
 
-  
+## 
 ![Pentothal_vintage_package_-_truth_serum](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/98834f6a-eeba-4a2c-bf04-bd2eadc757c5)
 ## _Psyché vous punis de ne pas savoir ce que vous faites là ou **elle-même/elle m'aime** est face à l'inconnu (cf. [amphétamine](https://fr.wikipedia.org/wiki/S%C3%A9rum_de_v%C3%A9rit%C3%A9))_
 ***
