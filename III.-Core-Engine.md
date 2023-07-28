@@ -7,9 +7,10 @@ Psyche takes care of the linking.
  
 ***
 # Murphy before Turing
+> Security First!
 ## Murphy's principle
 ### User side
-### Conceptor side
+### Designer side
 
 ## Turing Strip
 ### Order from Random
