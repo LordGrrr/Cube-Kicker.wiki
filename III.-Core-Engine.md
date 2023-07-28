@@ -4,8 +4,15 @@ _**“Consciousness is an interface for the Universe because it originated from 
 Psyche takes care of the linking.
   
 > Without randomness, there is no life.
-  
+ 
 ***
+# Murphy before Turing
+## Principe de Murphy
+### User side
+### Conceptor side
+
+## Turing Strip
+### Order from Random
 
 # Datagramme d'un Flux
 > **Streamed Datagram**
