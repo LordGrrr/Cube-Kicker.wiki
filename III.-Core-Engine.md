@@ -91,6 +91,7 @@ The Kinetic Layer is the Resultant of all the Particles submitted to a Field.
 ```
 Physics
    ├─── uid: <uint>
+   ├───  Data: <Datagram>
    ├─── Position
    │      └─── Stack: <timeStamp, Vector3[]>
    └─── Acceleration
