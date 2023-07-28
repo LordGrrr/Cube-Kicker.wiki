@@ -7,7 +7,7 @@ Psyche takes care of the linking.
  
 ***
 # Murphy before Turing
-## Principe de Murphy
+## Murphy's principle
 ### User side
 ### Conceptor side
 
