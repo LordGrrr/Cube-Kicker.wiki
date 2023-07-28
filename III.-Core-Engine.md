@@ -11,8 +11,8 @@ Psyche takes care of the linking.
 
 The **security** status of **critical systems** is the fastest thing we need to read on any Critical-System.  
 
-> [Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
-> [Edward A. Murphy Jr (1916-1990)](https://en.wikipedia.org/wiki/Edward_A._Murphy_Jr)  
+[Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
+[Edward A. Murphy Jr (1916-1990)](https://en.wikipedia.org/wiki/Edward_A._Murphy_Jr)  
 > [Safety on Critical Systems](https://en.wikipedia.org/wiki/Life-critical_system)  
 
 
