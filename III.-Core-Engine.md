@@ -3,7 +3,7 @@ _**“Consciousness is an interface for the Universe because it originated from 
   
 Psyche takes care of the linking.
   
-> Without randomness, there is no life.
+> Without [randomness](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard), there is no life.
  
 ***
 # Murphy before Turing
