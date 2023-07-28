@@ -152,6 +152,7 @@ Boolean Operators are:
 *  **union A ∪ B**
 *  **inter A ∩ B** 
 * **difference (A ∪ B) − (A ∩ B)**
+
 ```ruby
 float intersectSDF(float distA, float distB) {
     return max(distA, distB);
