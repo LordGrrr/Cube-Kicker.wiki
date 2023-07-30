@@ -174,10 +174,6 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 * Mr Connard jr: "_Tu m'casses les couilles avec **tes** auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
  
-## Usurpation d'identité, locution "Je suis":
-* A: "Je **suis** monsieur Bidule."
-* B: "Je **suis** du verbe **être** ou bien du verbe **suivre**?" 
-
 # René Descartes
 * A: Conscience **suit** sensation
 * B: Conscience **est** Sensation
@@ -187,7 +183,7 @@ Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
   
 [![260px-Frans_Hals_-_Portret_van_René_Descartes](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/d84ad4b9-3ebe-499a-8834-4542f27dbe01)](https://nl.wikipedia.org/wiki/Frans_Hals)
 
-## Séquences labiales endogène hyper-agaçantes
+## Séquences labiales endogène hyper-agaçantes a force de les vivre dans l'exogène:
 * Oui mais ceci-cela. _Contre-mesure: "Non mais oui."_
 * Pourquoi ceci-cela? _Contre-mesure: "Parce que."_
 * J'aimerais comprendre ceci-cela. _Contre-mesure: "Ok."_
