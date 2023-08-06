@@ -1,9 +1,13 @@
 # _Draft Page_
 Face à un problème du Vivant, il est Impossible de prendre en compte l'ensemble des paramètres. Il convient de considérer les Éléments les plus fondamentaux à prendre en compte, à se les représentés a plat (2D) afin de pouvoir opérer une transformation relationnelle (3D)(Passe) sans enlever un seul des éléments à chaque instants (itérations).
 
-
+### XOR
 Les **distances** `spatiales` _augmentes_ et les **distances** temporelles _diminuées_.  
 Les **distances** `spatiales` _diminuées_ et les **distances** temporelles _augmentes_.  
+### XAND
+Les **distances** `spatiales` _augmentes_ et les **distances** temporelles _augmentes_.  
+Les **distances** `spatiales` _diminuées_ et les **distances** temporelles _diminuées_.  
+
 ## Terminologie
 Process Nodal.  
 Process Déporté.  
