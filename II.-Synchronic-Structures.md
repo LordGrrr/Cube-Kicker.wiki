@@ -37,8 +37,9 @@ Distance
      ├─ #3 Second event      ⚫⚪     │
      └─ #4 Active-filter     ⚪⚪  ───┘
 ```
-## Time-Linking et Time-Binding, 
-
+## Time-Linking & Time-Binding, 
+A Time-Linking goes towards its threshold effect.
+When it's done, it's Bound.
 ```
 
 
