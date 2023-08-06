@@ -1,13 +1,13 @@
 # _Draft Page_
-Les **distances** `spatiales` _augmentes_ et les **distances** temporelles _diminuées_.
-Les **distances** `spatiales` _diminuées_ et les **distances** temporelles _augmentes_.
-Terminologie:
-Process Nodal.
-Process Déporté.
-Process Synchrone, Asynchrone & non-Synchrone.
-Process Périphérique.
-Modules en attente, en cours d'intégration, en cours de transformation, Intégré.
-Commutatif, non-Commutatif & Mixte
+Les **distances** `spatiales` _augmentes_ et les **distances** temporelles _diminuées_.  
+Les **distances** `spatiales` _diminuées_ et les **distances** temporelles _augmentes_.  
+Terminologie:  
+Process Nodal.  
+Process Déporté.  
+Process Synchrone, Asynchrone & non-Synchrone.  
+Process Périphérique.  
+Modules en attente, en cours d'intégration, en cours de transformation, Intégré.  
+Commutatif, non-Commutatif & Mixte  
 
 Niveau d'Ordination.
 
