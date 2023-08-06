@@ -1,7 +1,7 @@
 # _Draft Page_
 Les **distances** `spatiales` _augmentes_ et les **distances** temporelles _diminuées_.  
 Les **distances** `spatiales` _diminuées_ et les **distances** temporelles _augmentes_.  
-Terminologie:  
+## Terminologie
 Process Nodal.  
 Process Déporté.  
 Process Synchrone, Asynchrone & non-Synchrone.  
