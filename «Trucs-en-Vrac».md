@@ -57,7 +57,6 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
  _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).  
  _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).  
  _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
- _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
  _Mettre dehors dedans alors que dedans est un autre dehors._
 
 ## Monde Intérieur
