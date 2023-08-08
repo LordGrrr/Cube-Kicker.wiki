@@ -3,6 +3,10 @@
 Face à un problème du Vivant, il est Impossible de prendre en compte l'ensemble des paramètres. Il convient de considérer les Éléments les plus fondamentaux à prendre en compte, à se les représentés a plat (2D) afin de pouvoir opérer une transformation relationnelle (3D)(Passe) sans enlever un seul des éléments à chaque instants (itérations), afin de pouvoir visualiser un contexte sous le plus de _coutures_ possibles et 
 ainsi dans déterminer la relation avec une autre représentation. Le bénéfice étant une inter-représentation des deux situations engrammer l'une dans l'autre et offrant un partage contextuel aux deux représentations sources.
 
+##
+_C'est la Nature qui fait le mouvement et Nous, Nous Vivons dedans._
+##
+
 ### XOR
 Les **distances** `spatiales` _augmentes_ et les **distances** `temporelles` _diminuées_.  
 Les **distances** `spatiales` _diminuées_ et les **distances** `temporelles` _augmentes_.  
