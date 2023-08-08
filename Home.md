@@ -112,6 +112,12 @@ Seed
 * [www.inter-zone.org](https://www.inter-zone.org/)
 * * [interzone-news.blogspot.com](https://interzone-news.blogspot.com/2023/02/alfred-korzybski-les-mathematiques-un.html)
 ##
+> (fr) _"La complexité évolue avec l'extension du champs/chant relationnel."_ 
+>  
+> (en) _"The complexity evolves with the extension of the relational field."_  
+> [JPP](https://www.jp-petit.org/humour/humour.htm)
+
+##
 > _"human knowledge of the world is limited both by the human nervous system and the languages humans have developed, and thus no one can have direct access to reality, given that the most we can know is that which is filtered through the brain's responses to reality."_
 
 [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski)
