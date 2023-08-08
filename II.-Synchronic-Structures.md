@@ -38,8 +38,7 @@ Distance
      └─ #4 Active-filter     ⚪⚪  ───┘
 ```
 ## Time-Linking & Time-Binding, 
-A Time-Linking goes towards its threshold effect.  
-When it's done, Binding process begins.
+
 ```
 
 
