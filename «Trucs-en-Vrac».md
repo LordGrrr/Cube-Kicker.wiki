@@ -126,7 +126,7 @@ Projette son Derche partout et tout le temps n'importe comment sur autrui. Tel N
 ## Je veux et j'exige
 ### [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
 >* 1- Endogène (en moi-même) => Par moi-même, avec mon temps propre.
->* 2- Exogène (par moi-même) => Par mimétisme et avec mon temps propre.
+>* 2- Exogène (par moi-même) => Par mimétisme et avec le temps **collectif**.
   
 **Ici, cas de figure 1:**
 * A: Je t'en l'oreille, j'écoute.
