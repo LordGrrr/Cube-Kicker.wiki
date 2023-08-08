@@ -1,6 +1,5 @@
 # _Draft Page_
 
-##
 _C'est la Nature qui fait le mouvement et Nous, Nous Vivons dedans._
 ##
 
