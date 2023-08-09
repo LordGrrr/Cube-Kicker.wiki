@@ -286,7 +286,9 @@ Thank you for reading bleeders.
 (oh boy)
 
 ## _Mise en relation de et par Psyché._
-Une espèce animale se défini par sa compatibilité sexuelle **(EROS)** et par l'affecte qui lui est rattaché **(PATHOS)**.
+Une espèce animale se défini par sa compatibilité sexuelle **(EROS)** et par l'affecte qui lui est rattaché **(PATHOS)**.  
+_L'Univers nous éparpille et Psyché nous rassemble._  
+
 > **Psyché** en est l'interface.
   
 Soit **[A, B, C, D]**
