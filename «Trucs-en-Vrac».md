@@ -277,7 +277,7 @@ Vive les parenthèses. Elles s'ouvrent consciemment, ou délibérément, et oh M
 * Third: **Kill the verb 2Kill**
 
 ### How do you do to find how the imagination works:
-**Well, use your imagination to find out.**
+**Well, use your imagination to find out.** (big scoop)
   
 Thank you for reading bleeders.
   
