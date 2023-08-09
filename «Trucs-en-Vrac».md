@@ -144,7 +144,7 @@ Projette son Derche partout et tout le temps n'importe comment sur autrui. Tel N
 **45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale et que dire _avec les pieds_.**
 > * La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?
 
-(**Comprendre**, sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp).
+(**Comprendre**, sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp). Big up Paula & Fede.)
   
 ### Conclusion: **La Confiance**, c'est comme plier un parachute. Ce n'est pas celui qui le pli qui s'en sert.
 ***
@@ -205,12 +205,12 @@ _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 ## _The final explanation of 42_
 **(Spoiler Alert) The answer is 42 = XY**
   
-```
+```ruby
 Xand = XnOR
 
 D2R2 version:
 > 4 are the maximum options aivalable.
-> 2 is the Choices and/or the Mix
+> 2 are the Choices and/or the Mix
 > 1 is the Resultant tchou-tchou le p'tit train 1+1=1 (22)
 
 Seed (11)
