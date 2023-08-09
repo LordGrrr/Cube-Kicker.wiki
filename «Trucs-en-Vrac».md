@@ -211,7 +211,7 @@ Xand = XnOR
 D2R2 version:
 > 4 are the maximum options aivalable.
 > 2 are the Choices and/or the Mix
-> 1 is the Resultant tchou-tchou le p'tit train 1+1=1 (22)
+> 1 is the Resultant tchou-tchou le p'tit train 1+1=>1 (22)
 
 Seed (11)
   └─ 4 possibles
