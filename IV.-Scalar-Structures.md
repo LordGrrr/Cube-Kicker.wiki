@@ -1,12 +1,15 @@
 # A XOR and XAND Fields
 
+Xor > Inversion  (ex: Switch) like Paula-Fede
+Xand > parallèle (ex: Slider) like Fede-Paula
+
 ## Tempo
 Tchou-Tchou 1 + 1 = 1 where 1 if free will.  
+Tu te dois d'être toujours pour le moment d'après.
 +1 et -1  
 Endo/Exo  
   
-Xor > Inversion  
-Xand > parallèle
+
 
 ### 
 
