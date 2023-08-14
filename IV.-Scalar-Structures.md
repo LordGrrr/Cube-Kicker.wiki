@@ -1,7 +1,7 @@
 # A XOR and XAND Fields
 
 ## Tempo
-Tchou-Tchou 1 + 1 = 1 where 1 if free will.
+Tchou-Tchou 1 + 1 = 1 where 1 if free will.  
 +1 et -1
 Endo/Exo
 
