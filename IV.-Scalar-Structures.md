@@ -2,11 +2,11 @@
 
 ## Tempo
 Tchou-Tchou 1 + 1 = 1 where 1 if free will.  
-+1 et -1
-Endo/Exo
-
-Xor > Inversion
-Xand > parallèle.
++1 et -1  
+Endo/Exo  
+  
+Xor > Inversion  
+Xand > parallèle
 
 ### 
 
