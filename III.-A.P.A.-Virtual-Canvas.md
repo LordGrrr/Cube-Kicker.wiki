@@ -1,5 +1,6 @@
 # _Draft Page_
 
+
 # Xand
 ```ruby
 1 +> 1 => 1
@@ -11,6 +12,18 @@ Xor && Xor = Xand (Plane)
 Xor && Xand = Xor
 Xand && Xor = Xor
 Xand && Xand = Xand (Vector3)
+```
+# Géométrie Temporelle
+## OneShot Concept
+
+```ruby
+*0 #0: Allumage
+*1 #1: Un: Départ
+*2 #2: Deux: Reconnaitre 
+*3 #2.5: (Xand) {autre_chose}
+*4 #2.51: => OneShot Trigger
+*5 #3: Trois: Suivre {autre_chose}
+*6 #3.5: (Xand) {autre_chose}
 ```
 
 ## Coder & Debugger
@@ -81,6 +94,38 @@ a  (A  B)    b  (A  B)
 </details>  
 
 ![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/20880856-98a3-42f9-b509-84993a754129)
+
+## Natural divsion
+```
+Division
+   ├─ [A] = 1
+   ├─ [B] = 1
+   │  Ω ├─ slot = 0.5 ½
+   │    └─ slot = 0.5 ½
+   ├─ [C] = 1
+   │     ├─ slot = 0.5 ½
+   │   Ω │  Ω ├─ slot = 0.25 ¼
+   │     │    └─ slot = 0.25 ¼
+   │     └─ slot = 0.5 ½
+   │        Ω ├─ slot = 0.25 ¼
+   │          └─ slot = 0.25 ¼
+   └─ [D] = 1
+        ├─ slot = 0.5 ½
+        │    ├─ slot = 0.25 ¼
+      Ω │  Ω │  Ω ├─ slot = 0.125 ⅛
+        │    │    └─ slot = 0.125 ⅛
+        │    └─ slot = 0.25 ¼
+        │       Ω ├─ slot = 0.125 ⅛
+        │         └─ slot = 0.125 ⅛
+        └─ slot = 0.5
+             ├─ slot = 0.25 ¼
+           Ω │  Ω ├─ slot = 0.125
+             │    └─ slot = 0.125
+             └─ slot = 0.25 ¼
+                Ω ├─ slot = 0.125
+                  └─ slot = 0.125
+       
+```
 
 ## Domaine de Psyché
 **Relation** entre distance spatiale & distance temporelle
@@ -221,49 +266,7 @@ Contexte:
 ##
 * `non-thing`: Everything except `thing`. (Mise en avant par [Alfred Korzybski](https://en.wikipedia.org/wiki/Alfred_Korzybski))
 ##
-### Natural divsion
-```
-Division
-   ├─ [A] = 1
-   ├─ [B] = 1
-   │  Ω ├─ slot = 0.5 ½
-   │    └─ slot = 0.5 ½
-   ├─ [C] = 1
-   │     ├─ slot = 0.5 ½
-   │   Ω │  Ω ├─ slot = 0.25 ¼
-   │     │    └─ slot = 0.25 ¼
-   │     └─ slot = 0.5 ½
-   │        Ω ├─ slot = 0.25 ¼
-   │          └─ slot = 0.25 ¼
-   └─ [D] = 1
-        ├─ slot = 0.5 ½
-        │    ├─ slot = 0.25 ¼
-      Ω │  Ω │  Ω ├─ slot = 0.125 ⅛
-        │    │    └─ slot = 0.125 ⅛
-        │    └─ slot = 0.25 ¼
-        │       Ω ├─ slot = 0.125 ⅛
-        │         └─ slot = 0.125 ⅛
-        └─ slot = 0.5
-             ├─ slot = 0.25 ¼
-           Ω │  Ω ├─ slot = 0.125
-             │    └─ slot = 0.125
-             └─ slot = 0.25 ¼
-                Ω ├─ slot = 0.125
-                  └─ slot = 0.125
-       
-```
-***
-# Géométrie Temporelle
-## OneShot Concept
 
-```ruby
-*0 #0: Allumage
-*1 #1: Un: Départ
-*2 #2: Deux: Reconnaitre 
-*3 #2.5: (Xand) {autre_chose}
-*4 #2.51: => OneShot Trigger
-*5 #3: Trois: Suivre {autre_chose}
-*6 #3.5: (Xand) {autre_chose}
-```
+***
 
 
