@@ -15,7 +15,7 @@ Xand && Xand = Xand (Vector3)
 
 ## Coder & Debugger
 
-## CANVAS
+## CANVAS 2² => 2^n
 Sequencial Matrice 
 
 </details>
