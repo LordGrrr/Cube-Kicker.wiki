@@ -4,7 +4,7 @@ Xor > Inversion  (ex: Switch) like Paula-Fede building Xand
 Xand > parallèle (ex: Slider) like Fede-Paula building Xor  
 **2 Wires for 2 functions** 
 One boy for Operating Vectors _(thumb x2 = thumbs because One _you dicks_)_.  
-Sync is need by space distance immediatly as like as soon as possible regarding right NOW Moser FUCKER...  
+Sync is needed by space distance immediatly as like as soon as possible regarding right NOW Moser FUCKER...  
 
 ## Tempo
 Tchou-Tchou 1 + 1 = 1 where 1 if free will.  
