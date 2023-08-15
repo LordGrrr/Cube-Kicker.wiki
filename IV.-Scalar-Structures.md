@@ -7,7 +7,7 @@ One boy for Operating Vectors _(thumb x2 = thumbs because One _you dicks_)_.
 Sync is needed by space distance immediatly as like as soon as possible regarding right NOW Moser FUCKER...  
 
 ## Tempo
-Tchou-Tchou 1 + 1 = 1 where 1 if free will.  
+Tchou-Tchou 1 + 1 = 1 where 1 is free will.  
 Tu te dois d'être toujours pour le moment d'après.  
 +1 et -1  
 Endo/Exo  
