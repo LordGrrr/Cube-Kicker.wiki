@@ -257,12 +257,12 @@ Division
 ## OneShot Concept
 
 ```ruby
-#0: Allumage
-#1: Un: Départ
-#2: Deux: Reconnaitre 
-#2.5: (Xand) {autre_chose}
-#2.51: => OneShot Trigger
-#3: Trois: Suivre {autre_chose}
+*0 #0: Allumage
+*1 #1: Un: Départ
+*2 #2: Deux: Reconnaitre 
+*3 #2.5: (Xand) {autre_chose}
+*4 #2.51: => OneShot Trigger
+*5 #3: Trois: Suivre {autre_chose}
 ```
 
 
