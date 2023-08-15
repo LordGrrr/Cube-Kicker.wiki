@@ -269,4 +269,20 @@ Contexte:
 
 ***
 
+## Géométrie Relationnelle et Spatiale
+### StarGate
+```ruby
+#0 Zéro:..0 - Point Nodal.
+#1 Un:.....+1 - Premier cercle, Triangle.
+#2 Deux:.....+2 - Second cercle, Carré
+#3 Trois:......+3 - Troisième cercle, l'Espace.
 
+```
+## Géométrie Dimensionnelle Spatio-Temporelle
+### D2R2 (Alias Robby)
+```ruby
+#0 Zéro: Origin - Référenciel -, Time-Stamp.
+#1 Un: 1D - Axe (Invariant), segment (Vecteur), **fil temporel**.
+#2 Deux: 2D - Plan.
+#3 Trois: 3D - Volume.
+```
