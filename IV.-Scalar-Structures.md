@@ -26,6 +26,7 @@ These structures can easily been transposed to a circle or a sphere. Therefor an
 By Transposing, we bring **Inertia** into the System.  
 Having **Inertia** to a growing wire, it brings **Holomorphia**.
   
+##
 ### Exception 
 A black seed must generate at least one white seed and a white seed must at least generate a black seed.
 
