@@ -5,7 +5,7 @@
 1 +> 1 => 1
 1 -> 1 => 0
 
-Xor && Xor = Xand (Plan)
+Xor && Xor = Xand (Plane)
 Xor && Xand = Xor
 Xand && Xor = Xor
 Xand && Xand = Xand (Vector3)
