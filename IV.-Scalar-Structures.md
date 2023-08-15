@@ -22,7 +22,8 @@ Endo/Exo
 All Geo-structure starts with a Black Seed.
 
 ### Transposition
-These structures can easily been transposed to a circle or a sphere. Therefor an **angular parameter** can be added to it.
+These structures can easily been transposed to a circle or a sphere. Therefor an **angular parameter** can be added to it.  
+By Transposing, we bring Inertia into the System.
   
 ### Exception 
 A black seed must generate at least one white seed and a white seed must at least generate a black seed.
