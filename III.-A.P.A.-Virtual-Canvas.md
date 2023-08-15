@@ -263,6 +263,7 @@ Division
 *3 #2.5: (Xand) {autre_chose}
 *4 #2.51: => OneShot Trigger
 *5 #3: Trois: Suivre {autre_chose}
+*6 #3.5: (Xand) {autre_chose}
 ```
 
 
