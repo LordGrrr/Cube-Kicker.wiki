@@ -5,10 +5,10 @@
 1 +> 1 => 1
 1 -> 1 => 0
 
-Xor && Xor = Xand
+Xor && Xor = Xand (Plan)
 Xor && Xand = Xor
 Xand && Xor = Xor
-Xand && Xand = Xand
+Xand && Xand = Xand (Vector3)
 ```
 
 ## Coder & Debugger
