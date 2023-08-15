@@ -253,13 +253,16 @@ Division
        
 ```
 ***
-# Référentiels & Configurations
-## Référentiels
-### Géométrie Temporelle:
-* **Zéro:** Allumage
-* **Un:** Départ
-* **Deux:** Reconnaitre
-* **Trois:** Suivre
-***
+# Géométrie Temporelle
+## OneShot Concept
+
+```ruby
+#0: Allumage
+#1: Un: Départ
+#2: Deux: Reconnaitre 
+#2.5: (Xand) {autre_chose}
+#2.51: => OneShot Trigger
+#3: Trois: Suivre {autre_chose}
+```
 
 
