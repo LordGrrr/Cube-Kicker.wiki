@@ -1,4 +1,16 @@
 # _Draft Page_
+
+# Xand
+```ruby
+1 +> 1 => 1
+1 -> 1 => 0
+
+Xor && Xor = Xand
+Xor && Xand = Xor
+Xand && Xor = Xor
+Xand && Xand = Xand
+```
+
 ## Coder & Debugger
 
 ## CANVAS
