@@ -71,7 +71,7 @@ War-Head Seed (22)
   │    └─ Détruire (*(-1))
   └─ Détruire (/2)
        ├─ Aimer  (*(-1))
-       └─ Détruire (+(/2))
+       └─ Détruire (*2)
 
 Tool Set (24)
   ├─ Functions
