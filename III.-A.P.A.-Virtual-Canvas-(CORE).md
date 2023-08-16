@@ -21,9 +21,9 @@ Xand && Xand => Xand (Vector3)
 {une_chose}
 *0 #0: Zéro: Allumage
 Delta
-*1 #1: Un: Départ
+<1> 1: Un: Départ
 Delta
-<2> 2: Deux: Reconnaitre 
+*2 #2: Deux: Reconnaitre 
 *3 #2.5: (Xand)
 *4 #2.51: => OneShot Trigger
 Delta
