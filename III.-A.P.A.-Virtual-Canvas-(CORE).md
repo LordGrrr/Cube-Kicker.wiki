@@ -7,7 +7,7 @@
 1 +> 1 => 1
 1 -> 1 => 0
 
-Xand = XnOr = ~(Xor && Xor)
+Xand = XnOr = ~(Xor & Xor)
 
 Xor && Xor => Xand (Plane)
 Xor && Xand => Xor
