@@ -1,7 +1,7 @@
 # A XOR and XAND Fields
 
-Xor > Inversion  (ex: Switch) like Paula-Fede building Xand   
-Xand > parallèle (ex: Slider) like Fede-Paula building Xor  
+Xor > Inversion  (ex: Switch or Slider) like Paula-Fede building Xand   
+Xand > parallèle (ex: Slider or Switch) like Fede-Paula building Xor  
 **2 Wires for 2 functions** 
 
 
