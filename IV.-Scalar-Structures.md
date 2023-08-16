@@ -7,11 +7,21 @@ Xand > parallèle (ex: Slider or Switch) like Fede-Paula building Xor
 
 
 ## Tempo
-Tchou-Tchou 1 + 1 = 1 where 1 is free will.  
-Tu te dois d'être toujours pour le moment d'après.  
-+1 et -1  
-Endo/Exo  
-  
+### Tchou-Tchou 1 + 1 = 1 where 1 is free will.  
+_Tu te dois d'être toujours pour le moment d'après._  
+```ruby
+Input: [+1; -1[
+Endo => Exo  
+
+Input: [+1; -1]
+Endo <=> Exo  
+
+Input: ]+1; -1]
+Endo <= Exo  
+
+Input: ]+1; -1[
+Endo = Exo  
+```
 
 
 ### 
