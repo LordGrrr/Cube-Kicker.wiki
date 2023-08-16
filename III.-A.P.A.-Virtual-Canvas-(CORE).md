@@ -59,7 +59,7 @@ War-Head Seed (22)
        └─ Détruire (+(/2))
 
 Tool Set (24)
-  ├─ Fonction
+  ├─ Fonctions
   │    ├─ Echo
   │    ├─ Filtre
   │    ├─ Support
