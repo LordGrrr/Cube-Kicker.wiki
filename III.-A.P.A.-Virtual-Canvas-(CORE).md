@@ -18,6 +18,7 @@ Xand && Xand => Xand (Vector3)
 ## OneShot Concept
 ### Thread:1 Ite:1 
 ```ruby
+{une_chose}
 *0 #0: Zéro: Allumage
 *1 #1: Un: Départ
 <2> 2: Deux: Reconnaitre 
@@ -29,6 +30,7 @@ Xand && Xand => Xand (Vector3)
 ```
 ### Thread:1 Ite:2
 ```ruby
+{une_chose}
 *0 #0: Zéro: Allumage
 *1 #1: Un: Départ
 *2 #2: Deux: Reconnaitre 
@@ -40,6 +42,7 @@ Xand && Xand => Xand (Vector3)
 ```
 ### Thread:2 Ite:1 
 ```ruby
+{une_chose}
 <0> 0: Zéro: Allumage
 *1 #1: Un: Départ
 *2 #2: Deux: Reconnaitre 
