@@ -59,9 +59,9 @@ War-Head Seed (22)
        └─ Détruire (+(/2))
 
 Tool Set (24)
-  ├─ Fonctions
+  ├─ Functions
   │    ├─ Echo
-  │    ├─ Filtre
+  │    ├─ Filter
   │    ├─ Support
   │    └─ Vector
   └─ Input
@@ -86,11 +86,11 @@ Time sequence: [0][1][2]~[3]
 ```
 ```ruby
 If [0]:(Echo) {
-   A = Filtre
+   A = Filter
    B = Support
 } [1] = (A Xor B or A Xand B)
 
-If [1]:(Filtre) {
+If [1]:(Filter) {
    A = null
    B = null
 } [2] = ???
