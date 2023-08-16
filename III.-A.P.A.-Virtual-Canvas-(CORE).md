@@ -47,8 +47,8 @@ Xand && Xand => Xand (Vector3)
 *6 #3.5: (Xand) {autre_chose}
 ```
 
-# Coder & Debugger
-## Conditional  
+## Coder & Debugger
+### Conditional  
 ```
 War-Head Seed (22)
   ├─ Aimer (*2)
