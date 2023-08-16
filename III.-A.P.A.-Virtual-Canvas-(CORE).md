@@ -86,7 +86,7 @@ If [1]:(Support) {
 
 ```ruby
 Sequential.
-GPU Matrice X:4x * Y:4y * Z:4x
+GPU Matrice X:4x * Y:4x * Z:4x
 ```
 </details>
 
