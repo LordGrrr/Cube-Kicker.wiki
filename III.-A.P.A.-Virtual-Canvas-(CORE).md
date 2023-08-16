@@ -24,7 +24,8 @@ Xand && Xand => Xand (Vector3)
 *3 #2.5: (Xand)
 *4 #2.51: => OneShot Trigger
 *5 #3: Trois: Suivre
-*6 #3.5: (Xand) {autre_chose}
+*6 #3.5: (Xand)
+*7 #3.51 => {autre_chose}
 ```
 ### Thread:1 Ite:2
 ```ruby
@@ -34,7 +35,8 @@ Xand && Xand => Xand (Vector3)
 <3> 2.5: (Xand)
 <4> 2.51: => OneShot Trigger
 *5 #3: Trois: Suivre
-*6 #3.5: (Xand) {autre_chose}
+*6 #3.5: (Xand)
+*7 #3.51 => {autre_chose}
 ```
 ### Thread:2 Ite:1 
 ```ruby
@@ -44,7 +46,8 @@ Xand && Xand => Xand (Vector3)
 *3 #2.5: (Xand)
 *4 #2.51: => OneShot Trigger
 *5 #3: Trois: Suivre 
-*6 #3.5: (Xand) {autre_chose}
+*6 #3.5: (Xand)
+*7 #3.51 => {autre_chose}
 ```
 
 ## Coder & Debugger
