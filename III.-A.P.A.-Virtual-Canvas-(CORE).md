@@ -20,10 +20,13 @@ Xand && Xand => Xand (Vector3)
 ```ruby
 {une_chose}
 *0 #0: Zéro: Allumage
+Delta
 *1 #1: Un: Départ
+Delta
 <2> 2: Deux: Reconnaitre 
 *3 #2.5: (Xand)
 *4 #2.51: => OneShot Trigger
+Delta
 *5 #3: Trois: Suivre
 *6 #3.5: (Xand)
 *7 #3.51 => {autre_chose}
@@ -32,10 +35,13 @@ Xand && Xand => Xand (Vector3)
 ```ruby
 {une_chose}
 *0 #0: Zéro: Allumage
+Delta
 *1 #1: Un: Départ
+Delta
 *2 #2: Deux: Reconnaitre 
 <3> 2.5: (Xand)
 <4> 2.51: => OneShot Trigger
+Delta
 *5 #3: Trois: Suivre
 *6 #3.5: (Xand)
 *7 #3.51 => {autre_chose}
@@ -44,10 +50,13 @@ Xand && Xand => Xand (Vector3)
 ```ruby
 {une_chose}
 <0> 0: Zéro: Allumage
+Delta
 *1 #1: Un: Départ
+Delta
 *2 #2: Deux: Reconnaitre 
 *3 #2.5: (Xand)
 *4 #2.51: => OneShot Trigger
+Delta
 *5 #3: Trois: Suivre 
 *6 #3.5: (Xand)
 *7 #3.51 => {autre_chose}
