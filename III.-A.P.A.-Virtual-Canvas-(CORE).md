@@ -82,7 +82,7 @@ If [1]:(Support) {
 
 ```
 ## CANVAS 2² => 2^n
-Sequential Matrice 4x * 4*y * 4x
+Sequential Matrice X:4x * Y:4y * Z:4x
 
 </details>
 
