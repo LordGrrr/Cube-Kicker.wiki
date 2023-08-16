@@ -7,12 +7,12 @@
 1 +> 1 => 1
 1 -> 1 => 0
 
-Xand = XnOr = Xor && Xor
+Xand = XnOr = ~(Xor && Xor)
 
-Xor && Xor = Xand (Plane)
-Xor && Xand = Xor
-Xand && Xor = Xor
-Xand && Xand = Xand (Vector3)
+Xor && Xor => Xand (Plane)
+Xor && Xand => Xor
+Xand && Xor => Xor
+Xand && Xand => Xand (Vector3)
 ```
 # Géométrie Temporelle
 ## OneShot Concept
