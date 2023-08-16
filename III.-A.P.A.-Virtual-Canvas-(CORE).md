@@ -29,14 +29,39 @@ Xand && Xand = Xand (Vector3)
 # Coder & Debugger
 ## Conditional  
 ```
+War-Head Seed (22)
+  ├─ Aimer
+  │    ├─ Aimer
+  │    └─ Détruire
+  └─ Détruire
+       ├─ Aimer
+       └─ Détruire
+
+Tool Set (24)
+  ├─ Fonction
+  │    ├─ Echo
+  │    ├─ Filtre
+  │    ├─ Support
+  │    └─ Vector
+  └─ Input
+       ├─ Séduire 
+       │    ├─ Répulsion 
+       │    └─ Attraction
+       └─ Dégouter
+            ├─ Répulsion 
+            └─ Run-Away
+                 └─ Vecteurs
+```
+```
+Time sequence: [0][1][2]~[3]
 [0]:Impulsion
 > Echo ?
 [1]:Reconstruction
-> Echo ?
+> Support ?
 [2]:Association
-> Echo ?
+> Vector ?
 [3]: Buffering
-> Echo ?
+> Filter?
 ```
 ```ruby
 If [0]:(Echo) {
