@@ -82,8 +82,10 @@ If [1]:(Support) {
 
 ```
 ## CANVAS 2² => 2^n
-Sequential Matrice X:4x * Y:4y * Z:4x
-
+```ruby
+Sequential.
+GPU Matrice X:4x * Y:4y * Z:4x
+```
 </details>
 
 <details>
