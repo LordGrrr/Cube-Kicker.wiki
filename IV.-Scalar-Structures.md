@@ -263,9 +263,10 @@ Unité
 ### 1-2-3-4 & 1-3-2-4
 ![factorial 4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/84e864ef-10d1-48a5-9aac-21b193a55518)
 
+# Stereoscopy
+## Optical Matrices
 
-
-
+![Mire_Optique](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ba77bd33-0f0b-46f6-8c68-096b80d1257d)
 
 ## A.P.A.
 ```
