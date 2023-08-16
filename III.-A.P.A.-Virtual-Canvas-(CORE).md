@@ -1,5 +1,5 @@
 # _Draft Page_
-## Model de stockage dynamique
+## Model d'agrégation et de stockage dynamique  
 **Auteurs:** _Paula, Federica & Laurent_.
 
 # Xand
