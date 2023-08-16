@@ -1,5 +1,6 @@
 # _Draft Page_
-Paula, Federica, Laurent.
+## Model de stockage dynamique
+Auteurs: Paula, Federica, Laurent.
 
 # Xand
 ```ruby
