@@ -16,27 +16,27 @@ Xand && Xand => Xand (Vector3)
 ```
 # Géométrie Temporelle
 ## OneShot Concept
-### Ite:1 Pass 0
+### Thread:1 Ite:1 
 ```ruby
-<0> 0: Zéro: Allumage
+*0 #0: Zéro: Allumage
 *1 #1: Un: Départ
-*2 #2: Deux: Reconnaitre 
+<2> 2: Deux: Reconnaitre 
 *3 #2.5: (Xand)
 *4 #2.51: => OneShot Trigger
 *5 #3: Trois: Suivre
 *6 #3.5: (Xand) {autre_chose}
 ```
-### Ite:2 Pass 1
+### Thread:1 Ite:2
 ```ruby
 *0 #0: Zéro: Allumage
 *1 #1: Un: Départ
 *2 #2: Deux: Reconnaitre 
-*3 #2.5: (Xand)
+<3> 2.5: (Xand)
 <4> 2.51: => OneShot Trigger
 *5 #3: Trois: Suivre
 *6 #3.5: (Xand) {autre_chose}
 ```
-### Ite:3 Pass 0
+### Thread:2 Ite:1 
 ```ruby
 <0> 0: Zéro: Allumage
 *1 #1: Un: Départ
