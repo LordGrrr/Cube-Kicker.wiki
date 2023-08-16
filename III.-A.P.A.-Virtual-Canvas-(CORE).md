@@ -27,6 +27,16 @@ Xand && Xand => Xand (Vector3)
 *6 #3.5: (Xand) {autre_chose}
 ```
 
+```ruby
+*0 #0: Allumage
+*1 #1: Un: Départ
+*2 #2: Deux: Reconnaitre 
+*3 #2.5: (Xand) {autre_chose}
+<4> 2.51: => OneShot Trigger
+*5 #3: Trois: Suivre {autre_chose}
+*6 #3.5: (Xand) {autre_chose}
+```
+
 # Coder & Debugger
 ## Conditional  
 ```
