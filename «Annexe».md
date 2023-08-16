@@ -69,9 +69,6 @@ o⚪⚫⚪⚫ #3a
 ```
 </details>
 
-##
-![rosas drawio _f9](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/a6c15a7c-478a-4bd6-af6d-6fc690596f07)
-
 ## Decagon (2D coding)
 
 ![Decagon](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/1ac7576e-84a2-4753-9f30-c158ba8729b5)
