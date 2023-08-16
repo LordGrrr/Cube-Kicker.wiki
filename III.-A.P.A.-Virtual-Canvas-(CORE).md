@@ -165,7 +165,7 @@ a  (A  B)    b  (A  B)
 
 ![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/20880856-98a3-42f9-b509-84993a754129)
 
-## Natural divsion
+## Natural division
 ```
 Division
    ├─ [A] = 1
