@@ -26,10 +26,37 @@ Xand && Xand = Xand (Vector3)
 *6 #3.5: (Xand) {autre_chose}
 ```
 
-## Coder & Debugger
+# Coder & Debugger
+## Conditional  
+```
+[0]:Impulsion
+> Echo ?
+[1]:Reconstruction
+> Echo ?
+[2]:Association
+> Echo ?
+[3]: Buffering
+> Echo ?
+```
+```ruby
+If [0]:(Echo) {
+   A = Filtre
+   B = Support
+} [1] = (A Xor B or A Xand B)
 
+If [1]:(Filtre) {
+   A = null
+   B = null
+} [2] = ???
+
+If [1]:(Support) {
+   A = [-1]
+   B = Vecteur
+} [2] = (A Xor B or A Xand B)
+
+```
 ## CANVAS 2² => 2^n
-Sequencial Matrice 
+Sequential Matrice   
 
 </details>
 
