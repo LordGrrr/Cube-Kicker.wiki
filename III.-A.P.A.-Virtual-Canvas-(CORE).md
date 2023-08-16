@@ -30,12 +30,12 @@ Xand && Xand = Xand (Vector3)
 ## Conditional  
 ```
 War-Head Seed (22)
-  ├─ Aimer
-  │    ├─ Aimer
-  │    └─ Détruire
-  └─ Détruire
-       ├─ Aimer
-       └─ Détruire
+  ├─ Aimer (*2)
+  │    ├─ Aimer (*2)
+  │    └─ Détruire (*(-1))
+  └─ Détruire (/2)
+       ├─ Aimer  (*(-1))
+       └─ Détruire (+(/2))
 
 Tool Set (24)
   ├─ Fonction
