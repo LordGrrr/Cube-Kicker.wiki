@@ -1,3 +1,4 @@
+_Model de stockage dynamique._
 # A XOR and XAND Fields
 
 Xor > Inversion  (ex: Switch or Slider) like Paula-Fede building Xand   
