@@ -81,7 +81,9 @@ If [1]:(Support) {
 } [2] = (A Xor B or A Xand B)
 
 ```
-## CANVAS 2² => 2^n
+## Stream CANVAS
+### 2² => 2^n
+
 ```ruby
 Sequential.
 GPU Matrice X:4x * Y:4y * Z:4x
