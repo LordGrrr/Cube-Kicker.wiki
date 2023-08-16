@@ -61,7 +61,7 @@ Time sequence: [0][1][2]~[3]
 [2]:Association
 > Vector ?
 [3]: Buffering
-> Filter?
+> Filter ?
 ```
 ```ruby
 If [0]:(Echo) {
