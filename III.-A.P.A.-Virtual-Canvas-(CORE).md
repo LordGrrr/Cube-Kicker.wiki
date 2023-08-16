@@ -97,7 +97,7 @@ If [1]:(Filter) {
 
 If [1]:(Support) {
    A = [-1]
-   B = Vecteur
+   B = Vector
 } [2] = (A Xor B or A Xand B)
 
 ```
