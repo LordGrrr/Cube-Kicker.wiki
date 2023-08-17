@@ -32,7 +32,19 @@ Endo <= Exo
 Input: ]+1; -1[
 Endo = Exo  
 ```
-
+```
+Time sequence: [0][1][2]~[3]
+[0]:Impulsion
+> Echo ?
+[1]:Reconstruction
+> Support ?
+[2]:Association
+> Vector ?
+[3]: Buffering
+> Filter ?
+[4]: Overflow (Quantity) / OverLoad (Weight)
+> Ban
+```
 
 ## OneShot Concept
 ### Thread:1 
@@ -108,19 +120,7 @@ Tool Set (24)
             └─ Run-Away
                  └─ Vector
 ```
-```
-Time sequence: [0][1][2]~[3]
-[0]:Impulsion
-> Echo ?
-[1]:Reconstruction
-> Support ?
-[2]:Association
-> Vector ?
-[3]: Buffering
-> Filter ?
-[4]: Overflow (Quantity) / OverLoad (Weight)
-> Ban
-```
+
 ```ruby
 If [0]:(Echo) {
    A = Filter
