@@ -194,7 +194,7 @@ Weight Division
                   └─ slot = 0.125 ⅛
        
 ```
-1x 4 et 11 x (22)
+1x 4 et 11 x 2
 
 ## Switches (22)
 
