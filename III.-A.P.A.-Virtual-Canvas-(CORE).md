@@ -212,14 +212,14 @@ A is foreground
 D is background
 
 Division
-   ├─ [A] = 1
+ Ω ├─ [A] = 1
    ├─ [B] = 1
-   │  Ω ├─ slot = 0.5 ½
+ Ω │  Ω ├─ slot = 0.5 ½
    │    └─ slot = 0.5 ½
    ├─ [C] = 1
    │     ├─ slot = 0.5 ½
    │   Ω │  Ω ├─ slot = 0.25 ¼
-   │     │    └─ slot = 0.25 ¼
+ Ω │     │    └─ slot = 0.25 ¼
    │     └─ slot = 0.5 ½
    │        Ω ├─ slot = 0.25 ¼
    │          └─ slot = 0.25 ¼
