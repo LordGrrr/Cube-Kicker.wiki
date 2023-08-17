@@ -25,6 +25,26 @@ The **security** status of **critical systems** is the fastest thing we need to 
 > Let us consider the ordination part from the Order and the unpredictable part from Chaos.   
 > Also that Order as a immanent character property and Chaos a transcendent one.  
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip.
+
+# The Strips
+> **Les Rubans**
+## **Contexte topologique séquentiel:**
+* **(** AB **)** ligne droite, contexte linéaire.
+* **]** AB **[** segment **ouvert** in/out, début/fin
+* **[** AB **[** segment **ouvert** out, fin.
+* **]** AB **]** segment **ouvert** in, début.
+* **[** AB **]** segment **fermé** in/out, début/fin.
+
+### [AB] "_Mettre la charrue avant les bœufs_"
+_**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
+  
+Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
+
+Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement. 
+
+## Main Strip and Secondary Branch
+
+Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABVrac%C2%BB#la-fonction-r%C3%A9cursive-la-fonction-imbriqu%C3%A9)).
 # Datagramme d'un Flux
 > **Streamed Datagram**
 ```
@@ -216,26 +236,7 @@ a = amplitude and q = frequency
 
 [![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/xds75orkdp)
 
-# The Strips
-> **Les Rubans**
-## **Contexte topologique séquentiel:**
-* **(** AB **)** ligne droite, contexte linéaire.
-* **]** AB **[** segment **ouvert** in/out, début/fin
-* **[** AB **[** segment **ouvert** out, fin.
-* **]** AB **]** segment **ouvert** in, début.
-* **[** AB **]** segment **fermé** in/out, début/fin.
 
-### [AB] "_Mettre la charrue avant les bœufs_"
-_**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
-  
-Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
-
-Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement. 
-
-## Main Strip and Secondary Branch
-
-Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABVrac%C2%BB#la-fonction-r%C3%A9cursive-la-fonction-imbriqu%C3%A9)).
-***
 ### Géométrie Relationnelle et Spatiale
 * **Zéro:** 0 - Point Nodal.
 * **Un:** +1 - Premier cercle, Triangle.
