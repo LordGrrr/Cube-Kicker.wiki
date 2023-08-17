@@ -22,7 +22,7 @@ Input: 1, Output 2 > Motor
 ```
 ```
 # Géométrie Temporelle
-![Algo drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ecdd5baa-2712-4bbb-9353-4c4ab3c8dcb8)
+![Algo drawio (12)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/86ea4199-aec2-44d6-9475-8cec380608ba)
 
 ## Tempo
 ### Tchou-Tchou le p'tit train 1 + 1 = 1Δ where 1Δ is the reason I live in, is free will.  
