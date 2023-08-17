@@ -25,6 +25,7 @@ Xand Xand - Xand      Xand Xand - Xor
 ```
 
 ## Yand and Yor _(to do)_
+**Software to Hardware**
 ```ruby
 (21): Input: 2, Output: 1 > {Sensor} 
 In Between: Xand, Xor  
