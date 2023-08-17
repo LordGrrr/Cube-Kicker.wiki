@@ -66,12 +66,12 @@ Delta
 ### Conditional  
 ```
 War-Head Seed (22)
-  ├─ Aimer (*2)
-  │    ├─ Aimer (*2)
-  │    └─ Détruire (*(-1))
-  └─ Détruire (/2)
-       ├─ Aimer  (*(-1))
-       └─ Détruire (*2)
+  ├─ Aimer
+  │    ├─ Aimer
+  │    └─ Détruire
+  └─ Détruire
+       ├─ Aimer
+       └─ Détruire
 
 Tool Set (24)
   ├─ Functions
@@ -83,11 +83,11 @@ Tool Set (24)
        ├─ Séduire 
        │    ├─ Attraction
        │    └─ Run-Away
-       │         └─ Vecteurs
+       │         └─ Vector
        └─ Dégouter
             ├─ Répulsion 
             └─ Run-Away
-                 └─ Vecteurs
+                 └─ Vector
 ```
 ```
 Time sequence: [0][1][2]~[3]
