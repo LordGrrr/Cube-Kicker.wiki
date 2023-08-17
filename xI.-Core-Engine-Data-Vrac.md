@@ -38,7 +38,7 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 ### [AB] "_Mettre la charrue avant les bœufs_"
 _**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
   
-Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22!**_
+Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22 car pas d'insert possible.**_
 
 Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement. 
 
