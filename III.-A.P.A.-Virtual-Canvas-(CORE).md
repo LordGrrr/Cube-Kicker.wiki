@@ -22,6 +22,7 @@ Input: 1, Output 2 > Motor
 ```
 ```
 # Géométrie Temporelle
+### Algorithme 
 ![Algo drawio (12)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/86ea4199-aec2-44d6-9475-8cec380608ba)
 
 ## Tempo
