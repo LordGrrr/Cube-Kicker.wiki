@@ -7,18 +7,23 @@
 1 +> 1 => 1
 1 -> 1 => 0
 
-Xand = XnOr = ~(Xor & Xor)
+XnOr    Xor
+0 0-1   0 0-0
+0 1-0   0 1-1
+1 0-0   1 0-1
+1 1-1   1 1-0
 
-Xor && Xor => Xand (Endo)
-Xor && Xand => Xor
-Xand && Xor => Xor
-Xand && Xand => Xand (Exo)
+Xand                  Xor
+Xor Xor   - Xand      Xor Xor   - Xor
+Xor Xand  - Xor       Xor Xand  - Xand
+Xand Xor  - Xor       Xand Xor  - Xand
+Xand Xand - Xand      Xand Xand - Xor
 ```
 
 # Yand and Yor
-Input: 2, Output: 1 > Sensor  
+**#21**: Input: 2, Output: 1 > **Sensor**  
 In Between: Xand, Xor  
-Input: 1, Output 2 > Motor  
+**#12**: Input: 1, Output 2 > **Motor**
 ```
 ```
 # Géométrie Temporelle
@@ -151,6 +156,64 @@ If [1]:(Support) {
 } [2] = (A Xor B or A Xand B)
 
 ```
+## Natural division (morphic 42)
+```
+A is foreground
+D is background
+
+Division
+ Ω ├─ [A] = 1
+   ├─ [B] = 1
+ Ω │  Ω ├─ slot = 0.5 ½
+   │    └─ slot = 0.5 ½
+   ├─ [C] = 1
+   │     ├─ slot = 0.5 ½
+   │   Ω │  Ω ├─ slot = 0.25 ¼
+ Ω │     │    └─ slot = 0.25 ¼
+   │     └─ slot = 0.5 ½
+   │        Ω ├─ slot = 0.25 ¼
+   │          └─ slot = 0.25 ¼
+   └─ [D] = 1
+        ├─ slot = 0.5 ½
+        │    ├─ slot = 0.25 ¼
+      Ω │  Ω │  Ω ├─ slot = 0.125 ⅛
+        │    │    └─ slot = 0.125 ⅛
+        │    └─ slot = 0.25 ¼
+        │       Ω ├─ slot = 0.125 ⅛
+        │         └─ slot = 0.125 ⅛
+        └─ slot = 0.5 ½
+             ├─ slot = 0.25 ¼
+           Ω │  Ω ├─ slot = 0.125 ⅛
+             │    └─ slot = 0.125 ⅛
+             └─ slot = 0.25 ¼
+                Ω ├─ slot = 0.125 ⅛
+                  └─ slot = 0.125 ⅛
+       
+```
+## Switches (22)
+
+<details>
+<summary> <b>2! + 2!</b> </summary>
+  
+```
+a  (A  B)    b  (A  B) 
+⚪(⚫⚪) + ⚫(⚪⚫)
+  
+a  (A  B)    b  (A  B) 
+⚪(⚫⚪) + ⚫(⚫⚪)
+  
+a  (A  B)    b  (A  B) 
+⚪(⚪⚫) + ⚫(⚫⚪)
+  
+a  (A  B)    b  (A  B) 
+⚪(⚪⚫) + ⚫(⚪⚫)
+```
+  
+</details>  
+
+![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/20880856-98a3-42f9-b509-84993a754129)
+
+
 ## Stream CANVAS
 ### 2² => 2^n
 
@@ -217,63 +280,7 @@ After 64 Iterations, all slots are fed and the matrice can be read every n itera
 #3 Trois: 3D => Volume.
 ```
 
-## Switches (22)
 
-<details>
-<summary> <b>2! + 2!</b> </summary>
-  
-```
-a  (A  B)    b  (A  B) 
-⚪(⚫⚪) + ⚫(⚪⚫)
-  
-a  (A  B)    b  (A  B) 
-⚪(⚫⚪) + ⚫(⚫⚪)
-  
-a  (A  B)    b  (A  B) 
-⚪(⚪⚫) + ⚫(⚫⚪)
-  
-a  (A  B)    b  (A  B) 
-⚪(⚪⚫) + ⚫(⚪⚫)
-```
-  
-</details>  
-
-![Switches drawio (1)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/20880856-98a3-42f9-b509-84993a754129)
-
-## Natural division (morphic 42)
-```
-A is foreground
-D is background
-
-Division
- Ω ├─ [A] = 1
-   ├─ [B] = 1
- Ω │  Ω ├─ slot = 0.5 ½
-   │    └─ slot = 0.5 ½
-   ├─ [C] = 1
-   │     ├─ slot = 0.5 ½
-   │   Ω │  Ω ├─ slot = 0.25 ¼
- Ω │     │    └─ slot = 0.25 ¼
-   │     └─ slot = 0.5 ½
-   │        Ω ├─ slot = 0.25 ¼
-   │          └─ slot = 0.25 ¼
-   └─ [D] = 1
-        ├─ slot = 0.5 ½
-        │    ├─ slot = 0.25 ¼
-      Ω │  Ω │  Ω ├─ slot = 0.125 ⅛
-        │    │    └─ slot = 0.125 ⅛
-        │    └─ slot = 0.25 ¼
-        │       Ω ├─ slot = 0.125 ⅛
-        │         └─ slot = 0.125 ⅛
-        └─ slot = 0.5 ½
-             ├─ slot = 0.25 ¼
-           Ω │  Ω ├─ slot = 0.125 ⅛
-             │    └─ slot = 0.125 ⅛
-             └─ slot = 0.25 ¼
-                Ω ├─ slot = 0.125 ⅛
-                  └─ slot = 0.125 ⅛
-       
-```
 
 ## Domaine de Psyché
 **Relation** entre distance spatiale & distance temporelle
@@ -321,33 +328,8 @@ Seed (44)
 ## ⭕🟤🔴🔵🟠🟡🟢🟣⚪⚫
 ## ⚇⚉ ➀➁➂➃➄➅➆➇➈➉‣•⁂⁑⁎⁚⁛⁜⁝⁞🞴🞺🞿
 ## ↀ🙾🙿
-```
- ⭕
-  └─⚪⚫
-      └─ ⊗⊚
-Root
-  └─ Booleans: True ⚪, False ⚫
-       └─ Logics: And ⊕, Or ⊚
-            └─ Polarity (+), (-)
-                 └─ Similarity (++),(--)
-                      ├─ (++) Or (--)
-                      │    ├─ Magnetism
-                      │    │    └─ {+-} = {-+} = (++)(--)
-                      │    └─ Run-away
-                      │         └─ [+[- = -]+]
-                      └─ -)(+ And +)(-
-                           ├─ Similarity
-                           │    └─ (++) Or (--)
-                           └─ Run-away
-                                └─ [-[+ = +]-]
-```
-##
-> Xand = XnOr
-  
-**Xand** (22) / **Yand** _inputs:(21); outputs:(12)_
-  
-**Xor** (22) / **Yor**  _inputs:(21); outputs:(12)_
-##
+
+
 ### Player level 1 to 4
 **(Warning: Any player can be downgraded and reach the OOPS level (zero))**
 ### Virtual Canvas is made of 5 Slots  only [ABCDE]
