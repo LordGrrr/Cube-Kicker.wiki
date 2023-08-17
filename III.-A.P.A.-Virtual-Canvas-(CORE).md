@@ -17,6 +17,7 @@ Xand && Xand => Xand (Exo)
 # Géométrie Temporelle
 ## Tempo
 ### Tchou-Tchou le p'tit train 1 + 1 = 1 where 1 is free will.  
+_There is always a Delta between to things._  
 _Tu te dois d'être toujours pour le moment d'après._  
 ```ruby
 Input: [+1; -1[
