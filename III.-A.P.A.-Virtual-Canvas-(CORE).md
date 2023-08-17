@@ -9,10 +9,10 @@
 
 Xand = XnOr = ~(Xor & Xor)
 
-Xor && Xor => Xand (Endo)
+Xor && Xor => Xand (Endo - _Hardware_)
 Xor && Xand => Xor
 Xand && Xor => Xor
-Xand && Xand => Xand (Exo)
+Xand && Xand => Xand (Exo - _Digital_)
 ```
 # Géométrie Temporelle
 ## Tempo
