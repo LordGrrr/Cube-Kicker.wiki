@@ -4,6 +4,8 @@
 
 # Xand and Xor
 ```ruby
+{function}
+
 1 +> 1 => 1
 1 -> 1 => 0
 
@@ -21,10 +23,11 @@ Xand Xand - Xand      Xand Xand - Xor
 ```
 
 # Yand and Yor _(to do)_
-**#21**: Input: 2, Output: 1 > **Sensor**  
+```ruby
+(21): Input: 2, Output: 1 > {Sensor} 
 In Between: Xand, Xor  
-**#12**: Input: 1, Output 2 > **Motor**
-```
+(12): Input: 1, Output 2 > {Motor}  
+
 ```
 # Géométrie Temporelle
 ### Algorithme 
