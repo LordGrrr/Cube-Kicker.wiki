@@ -208,6 +208,9 @@ a  (A  B)    b  (A  B)
 
 ## Natural division (morphic 44)
 ```
+A is foreground
+D is background
+
 Division
    ├─ [A] = 1
    ├─ [B] = 1
