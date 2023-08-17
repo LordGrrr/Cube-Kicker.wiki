@@ -2,7 +2,7 @@
 ## Model d'agrégation et de stockage dynamique  
 **Auteurs:** Paula, Federica & Laurent.
 
-# Xand
+# Xand and Xor
 ```ruby
 1 +> 1 => 1
 1 -> 1 => 0
