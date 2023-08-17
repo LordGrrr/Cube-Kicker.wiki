@@ -9,10 +9,10 @@
 
 Xand = XnOr = ~(Xor & Xor)
 
-Xor && Xor => Xand (Plane)
+Xor && Xor => Xand (Endo)
 Xor && Xand => Xor
 Xand && Xor => Xor
-Xand && Xand => Xand (Vector3)
+Xand && Xand => Xand (Exo)
 ```
 # Géométrie Temporelle
 ## OneShot Concept
