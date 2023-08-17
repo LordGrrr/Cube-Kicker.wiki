@@ -211,7 +211,7 @@ After 64 Iterations, all slots are fed and the matrice can be read every n itera
 ### D2R2 (Alias Robby)
 ```ruby
 #0 Zéro: Origin => Référenciel, Time-Stamp.
-#1 Un: 1D => Axe (Invariant), segment (Vector), fil temporel (Curve).
+#1 Un: 1D => Axe (Axiom), segment (Vector), fil temporel (Curve).  
 #2 Deux: 2D => Plan.
 #3 Trois: 3D => Volume.
 ```
