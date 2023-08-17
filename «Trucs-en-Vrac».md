@@ -342,7 +342,7 @@ _Vincent Bolloré (Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Act
 > ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
 ### 6.Le Triangle maudit de Garçon 
-_**Boris-Alexandre Kolinka, Renaud HERICORD , Frédéric Bault**_
+💩💀_**Boris-Alexandre KOLINKA, Renaud HERICORD , Frédéric BAULT**_💀💩
 > (100%( 
 
 ### 7.Le Triangle maudit de Fille [(Solitude)](https://www.google.com/search?q=solitude&tbm=isch)
