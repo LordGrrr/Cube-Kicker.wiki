@@ -18,8 +18,9 @@ The **security** status of **critical systems** is the fastest thing we need to 
 
 ## Murphy's principle
 ### User side
+No manipulation error possible.
 ### Designer side
-
+No unpredictable configurations possible.
 ## Turing Strip
 ### Ordination from Random, Order from Chaos
 > Let us consider the ordination part from the Order and the unpredictable part from Chaos.   
