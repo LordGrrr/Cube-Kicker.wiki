@@ -33,6 +33,9 @@ Input: ]+1; -1[
 Endo = Exo  
 ```
 ```
+~ depends on
+- Causal
+
 Time sequence: [0][1][2]~[3]-[4]
 [0]:Impulsion
 > Echo ?
