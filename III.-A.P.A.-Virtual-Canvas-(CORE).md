@@ -16,7 +16,7 @@ Xand && Xand => Xand (Exo)
 ```
 # Géométrie Temporelle
 ## Tempo
-### Tchou-Tchou 1 + 1 = 1 where 1 is free will.  
+### Tchou-Tchou le p'tit train 1 + 1 = 1 where 1 is free will.  
 _Tu te dois d'être toujours pour le moment d'après._  
 ```ruby
 Input: [+1; -1[
