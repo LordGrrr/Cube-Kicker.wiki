@@ -126,8 +126,8 @@ If [0]:(Echo) {
 
 If [1]:(Filter) {
    A = Filter
-   B = Filter
-} [2] = Filter
+   B = null
+} [2] = ???
 
 If [1]:(Support) {
    A = [-1]
