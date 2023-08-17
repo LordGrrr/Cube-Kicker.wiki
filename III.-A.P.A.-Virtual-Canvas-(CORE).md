@@ -9,11 +9,11 @@
 ```
 # Xand and Xor
 ```ruby
-XnOr    Xor
-0 0-1   0 0-0
-0 1-0   0 1-1
-1 0-0   1 0-1
-1 1-1   1 1-0
+XnOr      Xor
+0 0 - 1   0 0 - 0
+0 1 - 0   0 1 - 1
+1 0 - 0   1 0 - 1
+1 1 - 1   1 1 - 0
 
 Xand                  Xor
 Xor Xor   - Xand      Xor Xor   - Xor
