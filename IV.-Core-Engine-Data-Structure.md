@@ -1,7 +1,7 @@
 ### _Draft Page_
 _**“Consciousness is an interface for the Universe because it originated from the Universe.”**_
   
-> Without [randomness](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard), there is no life.
+> Without [randomness](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#le-hasard), there is no life.
  
 # Murphy before Turing
 ## Security First!  
