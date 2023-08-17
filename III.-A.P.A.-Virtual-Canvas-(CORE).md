@@ -107,9 +107,9 @@ If [0]:(Echo) {
 } [1] = (A Xor B or A Xand B)
 
 If [1]:(Filter) {
-   A = null
-   B = null
-} [2] = ???
+   A = Filter
+   B = Filter
+} [2] = Filter
 
 If [1]:(Support) {
    A = [-1]
