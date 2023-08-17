@@ -1,5 +1,5 @@
 ### _Draft Page_
-## Model d'agrégation et de stockage dynamique  
+# Model d'agrégation et de stockage dynamique  
 **Auteurs:** Paula, Federica & Laurent.
 ```ruby
 {function}
@@ -7,7 +7,9 @@
 1 +> 1 => 1
 1 -> 1 => 0
 ```
-# Xand and Xor
+## Xand and Xor
+**Hardware to Software**
+
 ```ruby
 XnOr      Xor
 0 0 - 1   0 0 - 0
@@ -22,7 +24,7 @@ Xand Xor  - Xor       Xand Xor  - Xand
 Xand Xand - Xand      Xand Xand - Xor
 ```
 
-# Yand and Yor _(to do)_
+## Yand and Yor _(to do)_
 ```ruby
 (21): Input: 2, Output: 1 > {Sensor} 
 In Between: Xand, Xor  
