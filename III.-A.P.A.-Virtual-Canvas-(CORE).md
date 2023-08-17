@@ -20,7 +20,7 @@ Xand Xor  - Xor       Xand Xor  - Xand
 Xand Xand - Xand      Xand Xand - Xor
 ```
 
-# Yand and Yor
+# Yand and Yor _(to do)_
 **#21**: Input: 2, Output: 1 > **Sensor**  
 In Between: Xand, Xor  
 **#12**: Input: 1, Output 2 > **Motor**
