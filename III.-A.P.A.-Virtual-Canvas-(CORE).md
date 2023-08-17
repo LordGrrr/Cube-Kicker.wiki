@@ -15,6 +15,24 @@ Xand && Xor => Xor
 Xand && Xand => Xand (Exo)
 ```
 # Géométrie Temporelle
+## Tempo
+### Tchou-Tchou 1 + 1 = 1 where 1 is free will.  
+_Tu te dois d'être toujours pour le moment d'après._  
+```ruby
+Input: [+1; -1[
+Endo => Exo  
+
+Input: [+1; -1]
+Endo <=> Exo  
+
+Input: ]+1; -1]
+Endo <= Exo  
+
+Input: ]+1; -1[
+Endo = Exo  
+```
+
+
 ## OneShot Concept
 ### Thread:1 
 ```ruby
