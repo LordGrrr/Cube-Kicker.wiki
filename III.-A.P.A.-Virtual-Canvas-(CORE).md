@@ -1,6 +1,6 @@
 # _Draft Page_
 ## Model d'agrégation et de stockage dynamique  
-**Auteurs:** _Paula, Federica & Laurent_.
+**PlayStation x10 000 is** Paula, Federica & Laurent.
 
 # Xand
 ```ruby
