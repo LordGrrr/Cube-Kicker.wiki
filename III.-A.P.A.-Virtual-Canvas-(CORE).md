@@ -1,4 +1,4 @@
-# _Draft Page_
+### _Draft Page_
 ## Model d'agrégation et de stockage dynamique  
 **Auteurs:** Paula, Federica & Laurent.
 ```ruby
