@@ -8,7 +8,6 @@ _**“Consciousness is an interface for the Universe because it originated from 
 
 The **security** status of **critical systems** is the **fastest** thing we need to humanly **READ** on any Critical-System before knowing where to humanly **WRITE** to react.  
 
-[Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
 [Edward A. Murphy Jr (1916-1990)](https://en.wikipedia.org/wiki/Edward_A._Murphy_Jr)  
 > [Safety on Critical Systems](https://en.wikipedia.org/wiki/Life-critical_system)  
 
@@ -19,6 +18,7 @@ No manipulation error possible.
 ### Designer side
 No unpredictable configurations possible.
 ## Turing Strip
+[Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
 ### Ordination from Random, Order from Chaos
 > Let us consider the ordination part from the Order and the unpredictable part from Chaos.   
 > Also that Order as a immanent character property and Chaos a transcendent one.  
