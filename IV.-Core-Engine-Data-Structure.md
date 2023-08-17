@@ -42,7 +42,7 @@ Configuration implicite lors d'un engagement improvisé. Il convient donc d'envo
 
 ## Main Strip and Secondary Branch
 
-Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABVrac%C2%BB#la-fonction-r%C3%A9cursive-la-fonction-imbriqu%C3%A9)).
+Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#la-cha%C3%AEne-de-bit-%C3%A5-q).
 # Datagramme d'un Flux
 > **Streamed Datagram**
 ```
