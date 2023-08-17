@@ -156,12 +156,12 @@ If [1]:(Support) {
 } [2] = (A Xor B or A Xand B)
 
 ```
-## Natural division (morphic 42)
+## Natural division (morphic 42) 
 ```
-A is foreground
-D is background
+A is foreground 
+D is background 
 
-Division
+Weight Division  
  Ω ├─ [A] = 1
    ├─ [B] = 1
  Ω │  Ω ├─ slot = 0.5 ½
