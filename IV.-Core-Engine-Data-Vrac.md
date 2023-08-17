@@ -1,13 +1,10 @@
-# _Draft Page_
+### _Draft Page_
 _**“Consciousness is an interface for the Universe because it originated from the Universe.”**_
-  
-Psyche takes care of the linking.
   
 > Without [randomness](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard), there is no life.
  
-***
 # Murphy before Turing
-> Security First!  
+## Security First!  
 
 The **security** status of **critical systems** is the fastest thing we need to read on any Critical-System.  
 
