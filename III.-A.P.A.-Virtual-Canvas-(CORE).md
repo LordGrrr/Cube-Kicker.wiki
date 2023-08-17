@@ -14,6 +14,13 @@ Xor && Xand => Xor
 Xand && Xor => Xor
 Xand && Xand => Xand (Exo)
 ```
+
+# Yand and Yor
+Input: 2, Output: 1 > Sensor  
+In Between: Xand, Xor  
+Input: 1, Output 2 > Motor  
+```
+```
 # Géométrie Temporelle
 ## Tempo
 ### Tchou-Tchou le p'tit train 1 + 1 = 1Δ where 1Δ is the reason I live in, is free will.  
@@ -202,7 +209,7 @@ After 64 Iterations, all slots are fed and the matrice can be read every n itera
 ### D2R2 (Alias Robby)
 ```ruby
 #0 Zéro: Origin => Référenciel, Time-Stamp.
-#1 Un: 1D => Axe (Invariant), segment (Vecteur), fil temporel.
+#1 Un: 1D => Axe (Invariant), segment (Vector), fil temporel (Curve).
 #2 Deux: 2D => Plan.
 #3 Trois: 3D => Volume.
 ```
