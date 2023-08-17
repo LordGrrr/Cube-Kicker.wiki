@@ -6,7 +6,7 @@ _**“Consciousness is an interface for the Universe because it originated from 
 # Murphy before Turing
 ## Security First!  
 
-The **security** status of **critical systems** is the **fastest** thing we need to **READ** on any Critical-System before knowing where to **WRITE** to react.  
+The **security** status of **critical systems** is the **fastest** thing we need to **READ** (human) on any Critical-System before knowing where to **WRITE** (human) to react.  
 
 [Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
 [Edward A. Murphy Jr (1916-1990)](https://en.wikipedia.org/wiki/Edward_A._Murphy_Jr)  
