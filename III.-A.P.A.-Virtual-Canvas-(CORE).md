@@ -22,6 +22,8 @@ Input: 1, Output 2 > Motor
 ```
 ```
 # Géométrie Temporelle
+![Algo drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ecdd5baa-2712-4bbb-9353-4c4ab3c8dcb8)
+
 ## Tempo
 ### Tchou-Tchou le p'tit train 1 + 1 = 1Δ where 1Δ is the reason I live in, is free will.  
 _There is always a Delta between two things._  
