@@ -1,14 +1,14 @@
 # _Draft Page_
 ## Model d'agrégation et de stockage dynamique  
 **Auteurs:** Paula, Federica & Laurent.
-
-# Xand and Xor
 ```ruby
 {function}
 
 1 +> 1 => 1
 1 -> 1 => 0
-
+```
+# Xand and Xor
+```ruby
 XnOr    Xor
 0 0-1   0 0-0
 0 1-0   0 1-1
