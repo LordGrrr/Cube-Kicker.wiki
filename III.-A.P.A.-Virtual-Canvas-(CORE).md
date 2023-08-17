@@ -31,7 +31,7 @@ In Between: Xand, Xor
 ![Algo drawio (12)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/86ea4199-aec2-44d6-9475-8cec380608ba)
 
 ## Tempo
-### Tchou-Tchou le p'tit train 1 + 1 = 1Δ where 1Δ is the reason I live in, is free will.  
+### Tchou-Tchou le p'tit train 1 + 1 = Δ1 where Δ1 is the reason I live in, is free will.  
 _There is always a Delta between two things._  
 _Tu te dois d'être toujours pour le moment d'après._  
 ```ruby
