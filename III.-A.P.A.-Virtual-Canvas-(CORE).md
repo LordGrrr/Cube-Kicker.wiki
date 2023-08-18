@@ -1,6 +1,6 @@
 ### _Draft Page_
 # Model d'agrégation et de stockage dynamique  
-**Auteurs:** Paula, Federica & Laurent.
+**Auteurs:** Paula & Laurent.
 ```ruby
 {function}
 
