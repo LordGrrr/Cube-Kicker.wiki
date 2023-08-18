@@ -35,7 +35,8 @@ In Between: Xand, Xor
 ```
 # Géométrie Temporelle
 ### Algorithme 
-![Algo drawio (12)](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/86ea4199-aec2-44d6-9475-8cec380608ba)
+![Algo2 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/85b160a7-3b30-4c44-ac34-891fb7bd56ef)
+
 
 ## Tempo
 ### Tchou-Tchou le p'tit train 1 + 1 = Δ1 where Δ1 is the reason I live in, is free will.  
