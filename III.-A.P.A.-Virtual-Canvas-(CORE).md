@@ -6,6 +6,7 @@
 
 1 +> 1 => 1
 1 -> 1 => 0
+Soit il y a quelque chose, soit il n'y a rien. Toujours en plus au minimum...
 ```
 ## Xand and Xor
 **Hardware to Software**
