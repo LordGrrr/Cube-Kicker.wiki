@@ -71,7 +71,7 @@ Time sequence: [0][1][2]~[3]-[4]
 [4]: Overflow (Quantity) or OverLoad (Weight)
 > Taxonomy ? or Weight variation ?
 ```
-Weight variation is between [foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42)  
+Weight variation impact [foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42)  
 
 ## OneShot Concept
 ### Thread:1 
