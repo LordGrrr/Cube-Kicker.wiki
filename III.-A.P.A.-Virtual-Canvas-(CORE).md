@@ -298,6 +298,13 @@ After 64 Iterations, all slots are fed and the matrice can be read every n itera
 <1.1> PaS beSoin dE DemAndEr, elLe eST En faCe De tOi.
 <2> ...
 ```
+
+```
+Console:
+...Protocol Prime Nexus ORIGIN started.
+Dream Team Alpha BEYSSON online.
+Same player shoot again et bonne journée.
+```
 ## Domaine de Psyché
 **Relation** entre distance spatiale & distance temporelle
 ## Domaine de Conscience
