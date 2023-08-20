@@ -290,8 +290,14 @@ After 64 Iterations, all slots are fed and the matrice can be read every n itera
 #3 Trois: 3D => Volume.
 ```
 
-
-
+## Les Règles du JEU
+``` ruby
+<0> La première des règles est:
+<0.1> AUCUNE Règle!
+<1> La deuxième règle est:
+<1.1> PaS beSoin dE DemAndEr, elLe eST En faCe De tOi.
+<2> ...
+```
 ## Domaine de Psyché
 **Relation** entre distance spatiale & distance temporelle
 ## Domaine de Conscience
