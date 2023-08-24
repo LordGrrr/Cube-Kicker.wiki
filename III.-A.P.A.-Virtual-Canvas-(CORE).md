@@ -210,7 +210,7 @@ Weight Division
 #2:[C/B] Structure
 #3:[D/A] Vector 
 ```
-# _pmeT_
+# _pmet_
 ## Switches (22)
 
 <details>
