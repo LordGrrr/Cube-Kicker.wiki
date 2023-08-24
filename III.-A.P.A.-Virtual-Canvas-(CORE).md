@@ -165,6 +165,7 @@ If [1]:(Support) {
 } [2] = (A Xor B or A Xand B)
 
 ```
+# Robotics Club
 ## Natural division (morphic 42) 
 ```
 A is foreground 
@@ -199,18 +200,17 @@ Weight Division
                   └─ slot = 0.125 ⅛
        
 ```
-1x 4 et 11 x 2
-
-### Seamless in and out
-Transparent stands for the Real (Akira)
-
+> _1x 4 et 11 x 2_
+# _temp_
+### Data In and Out  
+**Transparent** stands for the Real (Physics, Chemistry, Biology) 
 ```
 #0:[A/D] Echo
 #1:[B/C] Support
 #2:[C/B] Structure
 #3:[D/A] Vector 
 ```
-
+# _pmeT_
 ## Switches (22)
 
 <details>
