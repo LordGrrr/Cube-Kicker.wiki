@@ -201,6 +201,16 @@ Weight Division
 ```
 1x 4 et 11 x 2
 
+### Seamless in and out
+Transparent stands for the Real (Akira)
+
+```
+#0:[A/D] Echo
+#1:[B/C] Support
+#2:[C/B] Structure
+#3:[D/A] Vector 
+```
+
 ## Switches (22)
 
 <details>
