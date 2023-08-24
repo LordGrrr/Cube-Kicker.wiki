@@ -168,6 +168,8 @@ If [1]:(Support) {
 
 ```
 # Robotics Club
+![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
+
 ## Natural division (morphic 42) 
 ```
 A is foreground 
@@ -298,7 +300,7 @@ After 64 Iterations, all slots are fed and the matrice can be read every n itera
 
 ```
 ## Géométrie Dimensionnelle Spatio-Temporelle
-### D2R2 (Alias Robby)
+
 ```ruby
 #0 Zéro: Origin => Référenciel, Time-Stamp.
 #1 Un: 1D => Axe (Axiom), segment (Vector), fil temporel (Curve).  
