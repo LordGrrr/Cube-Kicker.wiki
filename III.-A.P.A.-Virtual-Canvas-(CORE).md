@@ -272,7 +272,11 @@ Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4
 ```
 
 After 64 Iterations, all slots are fed and the matrice can be read every n iteration steps.
+
+# Random Exemples
+
 ## Géométrie Relationnelle et Spatiale
+
 ### StarGate
 ```ruby
 #0 Zéro:..0 - Point Nodal.
@@ -301,7 +305,7 @@ After 64 Iterations, all slots are fed and the matrice can be read every n itera
 
 ```
 Console:
-...Protocol Prime Nexus ORIGIN started (10:32 dimanche 20 août 2023).
+...Protocol Prime Nexus ORIGIN started (10:32 dimanche 20 août 2023 GMT).
 Greenwich Mean Time (GMT)
 Dream Team Alpha BEYSSON online.
 Same player shoot again et bonne journée.
@@ -313,6 +317,7 @@ Same player shoot again et bonne journée.
 ## Auto-Réflexivité
 Les Domaines de Conscience et de Psyché sont inter-changeables.
 
+## Draft Zone
 # ☯
 ```
 1! = 1
