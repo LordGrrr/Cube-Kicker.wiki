@@ -427,4 +427,6 @@ _"We operate on our invariants (unconscious and/or acquired) which present thems
 ### Inside Physical World
 Pourquoi la réalité dépasse t-elle toujours la fiction?  
 Réponse:   
-**La réalité dépasse toujours la fiction car la fiction est issu de la Réalité.**  
+**La réalité dépasse toujours la fiction car la fiction est issu de la Réalité.**   
+
+De la même manière, on peut dire que la **Conscience** une **Interface** pour l'**Univers** car elle est issue de l'**Univers**.
