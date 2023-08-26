@@ -423,4 +423,4 @@ _"We operate on our invariants (unconscious and/or acquired) which present thems
 # DigiCraft
 ## Inter-Zones Builder
 ### Inside Physical World
-**La réalité dépasse toujours la fiction car la fiction est issu de la Réalité**  
+**La réalité dépasse toujours la fiction car la fiction est issu de la Réalité.**  
