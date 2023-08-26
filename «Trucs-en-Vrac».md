@@ -1,7 +1,7 @@
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
 * **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 ##
-Maman a **toujours** RAISON.
+Maman a **toujours** RAISON.  
 _Mais pas toujours au bon moment..(oops) (oh boy)_  
 Papa n'a **jamais** TORD.  
 _Blank/Joker_
