@@ -195,7 +195,7 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
  
 # René Descartes
 * A: Conscience **suit** sensation (Réflexion)
-* B: Conscience **est** Sensation  (Instant présent)
+* B: Conscience **est** Sensation  (Instant présent)  
 (cf. [_"Je pense donc je suis."_](https://en.wikipedia.org/wiki/Rick_and_Morty))
 
 Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
@@ -228,7 +228,7 @@ _(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 ```ruby
 Xand = XnOR
 
-D2R2 version:
+R2D2 version:
 > 4 are the maximum options aivalable.
 > 2 are the Choices and/or the Mix
 > 1 is the Resultant tchou-tchou le p'tit train 1+1=>1 (22)
