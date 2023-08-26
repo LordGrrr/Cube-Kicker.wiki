@@ -43,7 +43,8 @@ _Blockchain_
 **BlowFactoryDotCom Area**  
 * [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures)  
 ![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fc6d3432-7a30-49bf-8844-fbddbdef740c)  
-[(12)&#8516; (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)
+[(12)&#8516; (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)  
+**Cut the shit = [à tort et à travers!](https://fr.wiktionary.org/wiki/%C3%A0_tort_et_%C3%A0_travers#:~:text=Locution%20adverbiale,-%C3%A0%20tort%20et&text=Sans%20discernement%20%3B%20inconsid%C3%A9r%C3%A9ment.)**
 
 
 
