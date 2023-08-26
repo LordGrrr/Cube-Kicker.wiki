@@ -6,9 +6,8 @@ _Mais pas toujours au bon moment..(oops) (oh boy)_
 Papa n'a **jamais** TORD.  
 _Blank/Joker_
 
-Mummy is ALWAYS **right**.
-
-Daddy is NEVER **wrong**.
+Mummy is ALWAYS **right**.  
+Daddy is NEVER **wrong**.  
 ##
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
 ### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
