@@ -89,7 +89,7 @@ _Si tu mets l'extérieur à l'intérieur, l'intérieur devient un autre extérie
 
 ## Les mots
 * Les mots sont avant tout du **son**, de l'acoustique. Nous les **percevons** grâce et par les zozores dès le plus jeune âge et surtout par contact vibratoire cutané (alias Maman).
-* Les mots sont aussi du muscle. Muscles des poumons, muscles du larynx et muscles de la bouche. Nous les **apprenons** au fil des interactions.
+* Les mots sont aussi du muscle. Muscles des poumons, muscles du larynx et muscles de la bouche. Nous les **apprenons** au fil des interactions de notre espèce mais aussi inte-espèce (chien, chat, [hippopotame](https://www.google.com/search?q=girafe&tbm=isch&chips=q:girafe,g_1:savane), ...).
 * Les mots sont une **fonction** qui porte un **fonction** (cf. principe d'[auto-réflexivité](https://www.amazon.fr/Une-carte-nest-pas-territoire/dp/2841620298)).
 
 
