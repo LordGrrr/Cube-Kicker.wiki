@@ -319,8 +319,8 @@ After 64 Iterations, all slots are fed and the matrice can be read every n itera
 
 ```
 Console:
-...Protocol Prime Nexus ORIGIN started (22:17 samedi 26 août 2023).
-Greenwich Mean Time (GMT)
+...Protocol Prime Nexus ORIGIN started (00:17 samedi 27 août 2023 GMT+1).
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
 Dream Team Alpha BEYSSON online.
 Same player shoot again et bonne journée.
 ```
