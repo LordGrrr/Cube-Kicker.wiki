@@ -1,3 +1,10 @@
+
+  
+**La réalité dépasse toujours la fiction.**  
+_Question:_ _**Pourquoi?**_
+  
+[L. Beysson 's strategy](https://fr.wikipedia.org/wiki/Le_Monde_des_non-A).
+##
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
 * **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
 ##
@@ -14,9 +21,15 @@ Daddy is NEVER **wrong**.
 ##
  _Engendrer un gradient de Statique à Versatile et réciproquement._
 ##
-Les petites cervelles (alias les cervelles fondues) jugent plus qu'elles ne réfléchissent.
+Les petites cervelles (alias les cervelles fondues, alias paresse intellectuelle) jugent plus qu'elles ne réfléchissent.  
+##
 
-# La chaîne de Bit-Å-Q
+# La chaîne de Bit-Ā-Q
+```ruby
+Bit = Octet, Digital 
+Ā = Everything but not Aristotelian
+Q = Quantum theory, alias théorie des groupes [MATH]
+```
 ## La fonction récursive (la fonction [imbriqué](https://www.google.com/search?q=imbriquer&oq=imbriquer&aqs=chrome..69i57j0i512l6j69i60.9740j1j4&sourceid=chrome&ie=UTF-8))
 ### (SECURITY) La fonction d'arrêt (sous-entendu `What-ever`) avant la fonction opératoire
 
@@ -24,9 +37,15 @@ Les petites cervelles (alias les cervelles fondues) jugent plus qu'elles ne réf
   
 ![Blockchain_svg](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b81a1316-fd74-4469-9a67-8d011f76f1a0)
 _Blockchain_
-* [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.).
-* [base n](https://fr.wikipedia.org/wiki/Base_(arithm%C3%A9tique)).
-* [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/VI.-Scalar-Structures).
+* [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.) from the start.
+* [base Turing+n](https://fr.wikipedia.org/wiki/Base_(arithm%C3%A9tique)) where n starts at zero.  
+  
+**BlowFactoryDotCom Area**  
+* [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures)  
+![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fc6d3432-7a30-49bf-8844-fbddbdef740c)  
+[(12)&#8516; (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)
+
+
 
 
 ## Pour en finir avec les trous noirs hyper massifs
