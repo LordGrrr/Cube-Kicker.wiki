@@ -194,8 +194,8 @@ La négritude est du même tenant que les pauvres. [Il s'agit d'une invention de
 * Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
  
 # René Descartes
-* A: Conscience **suit** sensation
-* B: Conscience **est** Sensation
+* A: Conscience **suit** sensation (Réflexion)
+* B: Conscience **est** Sensation  (Instant présent)
 (cf. [_"Je pense donc je suis."_](https://en.wikipedia.org/wiki/Rick_and_Morty))
 
 Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
