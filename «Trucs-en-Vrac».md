@@ -11,7 +11,7 @@ _Question:_ _**Pourquoi?**_
 Maman a **toujours** RAISON.  
 _Mais pas toujours au bon moment..(oops) (oh boy)_  
 Papa n'a **jamais** TORD.  
-_Cube-Kicker c'est Papa!_
+_Cube-Kicker c'est Papa! Priorité madame_
 
 Mummy is ALWAYS **right**.  
 Daddy is NEVER **wrong**.  
