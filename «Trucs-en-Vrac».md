@@ -1,9 +1,11 @@
-
+[L. Beysson 's strategy](https://fr.wikipedia.org/wiki/Le_Monde_des_non-A).
   
 **La réalité dépasse toujours la fiction.**  
-_Question:_ _**Pourquoi?**_
+_Question:_ _**Pourquoi?**_  
+[[Réponse]](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB/inside-physical-world)  
   
-[L. Beysson 's strategy](https://fr.wikipedia.org/wiki/Le_Monde_des_non-A).
+  
+
 ##
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
 * **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
@@ -421,3 +423,4 @@ _"We operate on our invariants (unconscious and/or acquired) which present thems
 # DigiCraft
 ## Inter-Zones Builder
 ### Inside Physical World
+**La réalité dépasse toujours la fiction car la fiction est issu de la Réalité**  
