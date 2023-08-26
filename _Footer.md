@@ -6,4 +6,4 @@ qui engendre les idées,
 qui nourrissent la pensée,
 …**_
 
-Nexus Zero: Origin - _nexus Origin is auto-secure. It can not eat it self.
+Nexus Zero: Origin - _Nexus Origin is auto-secure. It can not eat it self._
