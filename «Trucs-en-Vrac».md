@@ -2,7 +2,7 @@
   
 **La réalité dépasse toujours la fiction.**  
 _Question:_ _**Pourquoi?**_  
-[[Réponse]](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB/inside-physical-world)  
+[[Réponse]](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#inside-physical-world)  
   
   
 
