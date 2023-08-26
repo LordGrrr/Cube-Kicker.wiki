@@ -42,7 +42,7 @@ Q = Quantum theory, alias théorie des groupes [MATH]
 ![Blockchain_svg](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b81a1316-fd74-4469-9a67-8d011f76f1a0)
 _Blockchain_
 * [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.) from the start.
-* [base Turing+n](https://fr.wikipedia.org/wiki/Base_(arithm%C3%A9tique)) where n starts at zero.  
+* [base Turing+n](https://fr.wikipedia.org/wiki/Base_(arithm%C3%A9tique)) where Turing = 2 and n starts at zero.  
   
 **BlowFactoryDotCom Area**  
 * [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures)  
