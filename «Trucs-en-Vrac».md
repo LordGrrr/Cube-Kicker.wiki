@@ -361,7 +361,7 @@ _Federica (IT)_, **Laurent (FR)** et _Paula (AR)_
 > (33% + (**33.33333...%** + 33%)) = 99.33333...%
 
 ### 4.Le triangle Administratif
-:skull:_Emmanuel Macron_:skull: _(Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_
+:skull:_Emmanuel Macron_:skull: _(Président de la République française)_, :gem:**Paula GUASTELLA (Creative Director)**:gem: et _Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_
 > (16% + **33%** + 16%) = 65%
 
 ### 5.Le Triangle Court de récré
