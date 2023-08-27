@@ -176,14 +176,14 @@ A is foreground
 D is background 
 
 Weight Division  
- Ω ├─ [A] = 1
+   ├─ [A] = 1
    ├─ [B] = 1
- Ω │  Ω ├─ slot = 0.5 ½
+   │  Ω ├─ slot = 0.5 ½
    │    └─ slot = 0.5 ½
    ├─ [C] = 1
-   │     ├─ slot = 0.5 ½
+Α  │     ├─ slot = 0.5 ½
    │   Ω │  Ω ├─ slot = 0.25 ¼
- Ω │     │    └─ slot = 0.25 ¼
+   │     │    └─ slot = 0.25 ¼
    │     └─ slot = 0.5 ½
    │        Ω ├─ slot = 0.25 ¼
    │          └─ slot = 0.25 ¼
@@ -204,7 +204,7 @@ Weight Division
                   └─ slot = 0.125 ⅛
        
 ```
-> _1x 4 et 11 x 2_
+> Α:_1x 4 et Ω:11 x 2_
 # _temp_
 ### Data In and Out  
 **Transparent** stands for the Real (Physics, Chemistry, Biology) 
