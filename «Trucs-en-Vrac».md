@@ -355,7 +355,7 @@ _Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de 
 > (50% + 50%) = 100%
 
 ### 3.Le Triangle [Requiem 4 a Dream-Team](https://youtu.be/px9QIsH8eRs?si=P3XYnNU4Gm0KmfTT)
-_Federica (IT)_, **Laurent (FR)** et _Paula (AR)_
+_:skull:Federica:skull: (IT)_, **Laurent (FR)** et _:skull:Paula:skull: (AR)_
 > (33% + (**33.33333...%** + 33%)) = 99.33333...%
 
 ### 4.Le triangle Administratif
