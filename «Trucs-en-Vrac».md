@@ -351,7 +351,7 @@ _Laurent BEYSSON (1971)_, **Virginie BEYSSON (1978)** et _Thiphanie BEYSSON (198
 > (100%)
 
 ### 2.Le Triangle Sexo-Sensuel Professionnel 
-_Adèle (nom d'artiste)_, **Laurent** et _Corinna (nom de naissance)_
+_Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de naissance)_
 > (50% + 50%) = 100%
 
 ### 3.Le Triangle [Requiem 4 a Dream-Team](https://youtu.be/px9QIsH8eRs?si=P3XYnNU4Gm0KmfTT)
