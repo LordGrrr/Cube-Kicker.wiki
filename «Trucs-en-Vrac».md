@@ -67,7 +67,7 @@ _Blockchain_
 [N.B.:](https://fr.wikipedia.org/wiki/Nota_bene) _Ou [ce monsieur](https://fr.wikipedia.org/wiki/Thibault_Damour) à vue deux couilles noires hyper-massives se rentrer l'une dans l'autre pour émettre le son d'un chant d'oiseau?!!!_
 * Réponse: Je n'en sais rien mais cela doit être parce que je suis au [r.s.a.](https://fr.wikipedia.org/wiki/Revenu_de_solidarit%C3%A9_active) et pas lui.
 
-Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référenciel est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
+Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschild_radius), ne pas oublié que la topologie référentielle est le **[torus](https://en.wikipedia.org/wiki/Torus)**. C.a.d. que rien ne peut être en dehors du volume dans le calcul. **[Merci monsieur Jean-Pierre PETIT](https://www.youtube.com/@Jean-Pierre-PETIT).**
 
 ## Contexte: Au sujet de l'anti-gravité
 * Question: "_Qu'est-ce la gravité_?"
@@ -75,7 +75,7 @@ Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschi
 * Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
 
 Topologie est **Donuts** and **NOT beignet** bandes de Cons!  
-**C.à.d. que tout ce qui est en dehors de la surface est en dehors du calcul.**
+**C.à.d. que tout ce qui est en dehors de la surface est en dehors du calcul.** et que si ta surface est 3D on dit que c'est un volume espèce de petit [Pac-man](https://www.google.com/search?sca_esv=560734445&sxsrf=AB5stBhAmijFWfLwajD0uaqCg5WHNmxVJA:1693246894176&q=pac+man+map&tbm=isch) de merde!
 ##
 ## No Big Bang
 Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il pas le même effet optique que si elles s'éloignaient les une de autres ou bien même rétrécir en s'éloignant?
