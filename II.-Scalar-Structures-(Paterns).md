@@ -1,3 +1,4 @@
+
 _Model d'agrégation et de stockage dynamique._
 # A XOR and XAND Fields
 
