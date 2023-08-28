@@ -45,10 +45,8 @@ _Blockchain_
 * [hash algorithm](https://www.okta.com/identity-101/hashing-algorithms/#:~:text=A%20hashing%20algorithm%20is%20a,and%20decoded%20by%20anyone%20else.) from the start.
 * [base Turing+n](https://fr.wikipedia.org/wiki/Base_(arithm%C3%A9tique)) where Turing = 2 and n starts at zero.  
   
-**BlowFactoryDotCom Area**  
+**DigiCraft Area**  
 * [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures)  
-![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fc6d3432-7a30-49bf-8844-fbddbdef740c)  
-_Federica Marrone_  
 * [(12)&#8516; (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)  
 * **Cut the shit = Stop le [à tort et à travers!](https://fr.wiktionary.org/wiki/%C3%A0_tort_et_%C3%A0_travers#:~:text=Locution%20adverbiale,-%C3%A0%20tort%20et&text=Sans%20discernement%20%3B%20inconsid%C3%A9r%C3%A9ment.)**
 
