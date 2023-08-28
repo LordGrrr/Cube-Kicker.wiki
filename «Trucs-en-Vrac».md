@@ -1,4 +1,5 @@
-[L. Beysson 's strategy](https://fr.wikipedia.org/wiki/Le_Monde_des_non-A).
+[![monde des non-A](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b23664b4-c8b7-466a-917b-c31e0e4450f5)  
+L. Beysson 's strategy](https://fr.wikipedia.org/wiki/Le_Monde_des_non-A).
   
 **La réalité dépasse toujours la fiction.**  
 _Question:_ _**Pourquoi?**_  
