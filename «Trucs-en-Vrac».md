@@ -50,9 +50,6 @@ _Blockchain_
 * [(12)&#8516; (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)  
 * **Cut the shit = Stop le [à tort et à travers!](https://fr.wiktionary.org/wiki/%C3%A0_tort_et_%C3%A0_travers#:~:text=Locution%20adverbiale,-%C3%A0%20tort%20et&text=Sans%20discernement%20%3B%20inconsid%C3%A9r%C3%A9ment.)**
 
-
-
-
 ## Pour en finir avec les trous noirs hyper massifs
 ### (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
 
@@ -74,7 +71,7 @@ Concernant le [Rayon de Schwarzschild](https://en.wikipedia.org/wiki/Schwarzschi
 * Réponse: "_La gravité repose sur un **postulat** qui dit que la matière, donc la masse, attire la matière._"
 * Conclusion: "_Au centre de la planète terre, toute la matière est à l'extérieur. Donc, si par la pensée l'on se projette au centre de la planète, nous sommes littéralement explosé par mouvement gravifique, vers l'extérieur_."
 
-Topologie est **Donuts** and **NOT beignet** bandes de Cons!  
+La **Topologie** est de type **Donuts** and **NOT beignet** bandes de Cons!  
 **C.à.d. que tout ce qui est en dehors de la surface est en dehors du calcul.** et que si ta surface est 3D on dit que c'est un volume espèce de petit [Pac-man](https://www.google.com/search?sca_esv=560734445&sxsrf=AB5stBhAmijFWfLwajD0uaqCg5WHNmxVJA:1693246894176&q=pac+man+map&tbm=isch) de merde!
 ##
 ## No Big Bang
