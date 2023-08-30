@@ -385,9 +385,9 @@ Who can more can less. No more, no less.
 
 **Laurent BEYSSON**
 ***
-(fr) _"Sachez, chers amis, que je m'apprécie tel que je suis. Par contre, J'aime ma bite et uniquement la mienne. Thanks to my Boss."_  
+(fr) _"Sachez, chers amis, que je m'apprécie tel que je suis. Par contre, J'aime ma bite et uniquement la mienne. Thanks to [my Boss](https://blowfactory.com)."_  
   
-(en) _"Know, dear friends, that I appreciate myself as I am. On the other hand, I love my cock and only mine. Merci à ma Patronne."_  
+(en) _"Know, dear friends, that I appreciate myself as I am. On the other hand, I love my cock and only mine. Merci à [ma Patronne](https://blowfactory.com)."_  
 
 [**LordGrrr**](https://www.facebook.com/laurent.beysson)
 ***
