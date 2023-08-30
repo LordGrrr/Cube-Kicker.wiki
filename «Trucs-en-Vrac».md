@@ -49,7 +49,7 @@ _Blockchain_
 **DigiCraft Area**  
 * [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures)  
 * [(12)&#8516; (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)  
-* **Cut the shit = Stop le [à tort et à travers!](https://fr.wiktionary.org/wiki/%C3%A0_tort_et_%C3%A0_travers#:~:text=Locution%20adverbiale,-%C3%A0%20tort%20et&text=Sans%20discernement%20%3B%20inconsid%C3%A9r%C3%A9ment.)**
+
 
 ## Pour en finir avec les trous noirs hyper massifs
 ### (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
@@ -380,8 +380,9 @@ Qui peut le plus peut le moins. Ni plus, ni moins.
   
 Who can more can less. No more, no less.
 ***
-_"We operate on our invariants (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
+(en) _"We operate on our invariants (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
+(fr) _"Sachez, chers amis, que je m'apprécie tel que je suis. Par contre, J'aime ma bite et uniquement la mienne!"_
 **Laurent Beysson**
 ***
 
