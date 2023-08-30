@@ -79,8 +79,8 @@ Time sequence: [0][1][2]~[3]-[4]
 ```
 Weight variation impact [foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42)  
 
-## FirstShot Concept
-A **FirstShot** calls another one. You know it `Only` after, `OR-NOT` **(free will)**.
+## FirstTime Concept
+A **FirstTime** calls another one. You know it `Only` after, `OR-NOT` **(free will)**.
 ```ruby
 To do 
 ```
