@@ -83,6 +83,8 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
  _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).  
  _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
  _Mettre dehors dedans alors que dedans est un autre dehors._
+_OneShot **and** FirstTime. Ouverture de parenthèse et première impression.
+
 
 ## Monde Intérieur
 _Si tu mets l'extérieur à l'intérieur, l'intérieur devient un autre extérieur._
