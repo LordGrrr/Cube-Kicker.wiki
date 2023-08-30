@@ -382,6 +382,8 @@ Who can more can less. No more, no less.
 ***
 (en) _"We operate on our invariants (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
+
+**Laurent BEYSSON**
 ***
 (fr) _"Sachez, chers amis, que je m'apprécie tel que je suis. Par contre, J'aime ma bite et uniquement la mienne."_  
   
