@@ -1,6 +1,10 @@
 ### _Draft Page_
 # Model d'agrégation et de stockage dynamique  
-**Auteurs:** Laurent BEYSSON's familly.
+**Auteurs:** Laurent BEYSSON's familly.  
+  
+![Zeitstempel_01](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/94c2bddd-e187-4f65-9225-b38aaa9f12b2)  
+_Horodatage_
+
 ```ruby
 {function}
 
@@ -75,7 +79,14 @@ Time sequence: [0][1][2]~[3]-[4]
 ```
 Weight variation impact [foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42)  
 
+## FirstShot Concept
+A **FirstShot** calls another one. You know it `Only` after, `OR-NOT` **(free will)**.
+```ruby
+To do 
+```
 ## OneShot Concept
+A **OneShot** is a Begining. Too late, you're `IN`.
+
 ### Thread:1 
 ```ruby
 {une_chose}
