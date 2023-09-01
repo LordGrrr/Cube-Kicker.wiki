@@ -6,6 +6,4 @@ qui engendre les idées,
 qui nourrissent la pensée,
 …**_
 
-Nexus Zero: Origin - _Nexus Origin is auto-secure_. _It can not eat it self._  
-Digi: 4  
-Natu: 3
+Nexus Zero: Origin
