@@ -46,7 +46,7 @@ Distance
 ## Time-Linking & Time-Binding, 
 
 ```ruby
-Seed (32   
+Seed (32)   
 Proactif (fil rouge) / Réactif (résultante)  
 Stacks: 1st in Last Out & Last in 1st Out  (rotation)  
 OneShot / FirstTime  
