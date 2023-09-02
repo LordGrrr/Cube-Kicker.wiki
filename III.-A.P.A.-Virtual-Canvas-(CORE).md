@@ -345,6 +345,11 @@ Les Domaines de Conscience et de Psyché sont inter-changeables.
 
 ## Draft Zone
 # ☯
+
+## Rutabaga
+![Rutabaga_raw](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/86f56935-ad05-4e02-90fc-d3987bb3fe48)
+![Rutabaga](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fe2e7cc5-761d-42c5-aaf7-45a8724c6032)
+
 ```
 1! = 1
 2! = 2
