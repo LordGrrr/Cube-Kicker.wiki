@@ -5,7 +5,7 @@
 ![Zeitstempel_01](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/94c2bddd-e187-4f65-9225-b38aaa9f12b2)  
 _Horodatage_
 
-In partenaria with Paula Guastella **Onzari** and Federica **Marrone**.
+In partenaria with Paula Guastella **Onzari**.
 ```ruby
 {function}
 
