@@ -7,7 +7,7 @@ mardi 6 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 
-⚠️ This wiki covers Five themes    
+⚠️ **This wiki covers Five themes:**    
 ```ruby
 🥇 Algorithmie   
 🥈 Chrono-Sphere aggregation   
