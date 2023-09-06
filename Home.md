@@ -34,7 +34,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 Consider creating avatar behaviors as if you were programming a robot as it moves through its environment.
 From the pov of the robot, space is moving as if the robot was static.
 ## Concept Game
-* From Time of the Real (thinking, cognitive journey) to Real-Time (automated process).
+* From **Time of the Real** (thinking, cognitive journey) to **Real-Time** (automated process).
 * No tutorial, no predetermination purpose except going into complexity and therefor sophistication.
 * A learning by the heart (understand by Curiosity). Learn while having fun alone and with others (active-filters sharing). From the heart, flavor aggregator.
 
