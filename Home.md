@@ -15,6 +15,8 @@ Heure (Paris)
 👍 Core-Engine of Escape-Game tech workout project
 👍 First Game: CubeKicker  
 ```
+[![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/c6647b6a-e81b-4d29-96d1-38953a97231e)  
+Sergey Brin](https://en.wikipedia.org/wiki/Sergey_Brin)
 # Welcome to the Cube-Kicker wiki!
 Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers (ℕ)** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression) and wants to be as _Natural Coding_ as possible.
   
