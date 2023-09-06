@@ -70,7 +70,7 @@ _**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatis√
   
 The A.P.A. is the interface between the Human, the computer and the Physics. It deals with immanent parameters as well as transcendent, knowing that the transcendent parameters are immanent to the program.
   
-**The player builds his course manually and learns how to manage his A.P.A. (meaming red wire building)**
+**The player builds his course manually and learns how to manage his A.P.A. (meaming red-wire building)**
   
 The A.P.A. Deals with the seed **22**:
 ```
