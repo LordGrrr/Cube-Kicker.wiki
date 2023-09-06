@@ -1,5 +1,12 @@
 **WIKI UNDER CONSTRUCTION**
- 
+⚠️ This wiki covers Five themes  
+```ruby
+🥇 Algorithmie   
+🥈 Chrono-Sphere aggregation   
+🥉   
+👍 First Game: CubeKicker
+👍   
+```
 # Welcome to the Cube-Kicker wiki!
 Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured intelligence can only deal **Natural Numbers (ℕ)** with the User. It comes in opposition of formal language like [regex](https://en.wikipedia.org/wiki/Regular_expression) and wants to be as _Natural Coding_ as possible.
   
