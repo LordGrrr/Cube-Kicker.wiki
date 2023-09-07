@@ -54,29 +54,28 @@ OneShot / FirstTime
 
 # Sementic-Engine
 ```mermaid
-graph TD;
-    A{Concept}-->Terminology;
+flowchart LR;
+    A((Concept))-->Terminology;
     Glyph-->Terminology;
     Terminology-->Taxonomy;
     Terminology-->Syntax;
     Syntax-->Semantic;
     Taxonomy-->Semantic;
 
-    Environment-->B{Context};
-    B{Context}-->Timestamp;
-    B{Context}-->Database;
+    Environment-->B((Context));
+    B((Context))-->Timestamp;
+    B((Context))-->Database;
     Timestamp-->Semantic;
     Database-->Semantic; 
 
-    B{Context}-->Glyph;
-    
-    Semantic-->Representation;
+    B((Context))-->Glyph;
+    Semantic-->R0([Representation]);
 
-    Representation-->C{Context+1};
-    Representation-->D{Concept+1};
+    R0([Representation])-->C((Context+1));
+    R0([Representation])-->D((Concept+1));
 
-    C{Context+1}-->Representation+1;
-    D{Concept+1}-->Representation+1
+    C((Context+1))-->R1([Representation+1]);
+    D((Concept+1))-->R1([Representation+1]);
 ```
 ```ruby
 [Negation] stands for non-semantic-field into the representation.
