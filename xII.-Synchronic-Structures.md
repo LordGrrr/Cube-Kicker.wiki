@@ -51,3 +51,24 @@ Proactif (fil rouge) / Réactif (résultante)
 Stacks: 1st in Last Out & Last in 1st Out  (rotation)  
 OneShot / FirstTime  
 ```
+
+# Sementic-Engine
+```mermaid
+graph TD;
+    Concept-->Terminology;
+    Glyph-->Terminology;
+    Terminology-->Taxonomy;
+    Terminology-->Syntax;
+    Syntax-->Semantic;
+    Taxonomy-->Semantic;
+
+    Environment-->Context;
+    Context-->Timestamp;
+    Context-->Database;
+    Timestamp-->Semantic;
+    Database-->Semantic; 
+```
+```ruby
+[Negation] stands for non-semantic-field into the representation.
+Therefor a [auto-direction] is taken. A Vector is born.
+```
