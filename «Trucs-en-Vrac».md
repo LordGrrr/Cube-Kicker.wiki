@@ -6,9 +6,9 @@ jeudi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 [![jl0397-1977](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5c5f1cb4-dc30-405b-80be-c638a6fa89a0)  
-
-L. Beysson 's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).]
-  
+Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).
+ 
+## 
 **La réalité dépasse toujours la fiction.**  
 _Question:_ _**Pourquoi?**_  
 [[Réponse]](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#inside-physical-world)  
