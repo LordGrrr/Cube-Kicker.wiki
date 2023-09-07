@@ -22,6 +22,7 @@ _Question:_ _**Pourquoi?**_
 (fr)  
 Maman a **toujours** RAISON.  
 _Mais pas toujours au bon moment...(oops) (oh boy)_  
+**Donc** Papa non plus.
   
 Papa n'a **jamais** TORD.  
 _Cube-Kicker c'est Papa! Priorité madame_.
