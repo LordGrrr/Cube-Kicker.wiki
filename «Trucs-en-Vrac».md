@@ -1,5 +1,13 @@
-[![monde des non-A](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b23664b4-c8b7-466a-917b-c31e0e4450f5)  
-L. Beysson 's strategy](https://fr.wikipedia.org/wiki/Le_Monde_des_non-A).
+![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
+```ruby
+Last update:
+21:53
+jeudi 7 septembre 2023 (UTC+2)
+Heure (Paris)
+```
+[![jl0397-1977](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5c5f1cb4-dc30-405b-80be-c638a6fa89a0)  
+
+L. Beysson 's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).
   
 **La réalité dépasse toujours la fiction.**  
 _Question:_ _**Pourquoi?**_  
