@@ -54,7 +54,7 @@ OneShot / FirstTime
 
 # Sementic-Engine
 ```mermaid
-graph TD;
+Representation;
     Concept-->Terminology;
     Glyph-->Terminology;
     Terminology-->Taxonomy;
