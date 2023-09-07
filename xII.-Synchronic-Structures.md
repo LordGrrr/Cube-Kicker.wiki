@@ -74,6 +74,9 @@ graph TD;
 
     Representation-->C{Context+1};
     Representation-->D{Concept+1};
+
+    C{Context+1}-->Representation+1;
+    D{Concept+1}-->Representation+1
 ```
 ```ruby
 [Negation] stands for non-semantic-field into the representation.
