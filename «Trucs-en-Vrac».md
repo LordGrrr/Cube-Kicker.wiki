@@ -336,18 +336,7 @@ Soit **[A, B, C, D]**
 > * * **Pierre**: [Reçoit Jean & Compare avec son Postulat]
   
 ***
-# _Club Spirit_
-**Tolérance Zéro**
-* Conditions Initiales de Départ. **Droits d'Entrée**
-* Configuration: **Quadrigramme (2+2) et (1+3)**.
-* Envie, motivation et **altérité positive:**
-* * Profil non-souhaité: Démarche [délétère](https://www.google.com/search?q=d%C3%A9l%C3%A9t%C3%A8re&oq=d%C3%A9l%C3%A9t%C3%A8re&aqs=chrome..69i57j0i433i512l2j0i512l7.727j1j7&sourceid=chrome&ie=UTF-8), absence de savoir-vivre tel que **défini** par le groupe.
-* **Sélection Naturelle:**
-* * Cas d'exclusion/bannissement principal: **Forcer un accès délibérément.**
-* * Cas d'exclusion/bannissement majeur: **L'ignorance comme argument.**
-* * Cas d'exclusion/bannissement: **Usurpation d'identité afin de forcer l'accès.**
->_absence de savoir-vivre_ qui peut-être défini comme un déni de conscience d'autrui.
-***
+
 
 ***
 Symétrie Endogène et Éxogène
