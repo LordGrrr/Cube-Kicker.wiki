@@ -125,6 +125,7 @@ Seed
 
 
 ## Inspiration
+* [Mister Jean-Pierre PETIT ladies and gentlemen](https://www.jp-petit.org/)
 * [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=isch)
 * [www.inter-zone.org](https://www.inter-zone.org/)
 * * [interzone-news.blogspot.com](https://interzone-news.blogspot.com/2023/02/alfred-korzybski-les-mathematiques-un.html)
