@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-18:29
+18:30
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -92,7 +92,7 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
  _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).  
  _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
  _Mettre dehors dedans alors que dedans est un autre dehors._  
-_OneShot **and** FirstShot. Ouverture de parenthèse et première impression.  
+_OneShot **and** FirstShot_ (ouverture de parenthèse et première impression).  
 _Philosophe **avec** Philologue_ (L'un conceptualise et l'autre transporte).  
 
 
