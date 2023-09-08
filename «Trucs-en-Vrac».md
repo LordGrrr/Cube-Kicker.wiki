@@ -6,8 +6,9 @@ jeudi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 [![jl0397-1977](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5c5f1cb4-dc30-405b-80be-c638a6fa89a0)  
-Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).
- 
+Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).  
+  
+
 ## 
 **La réalité dépasse toujours la fiction.**  
 _Question:_ _**Pourquoi?**_  
@@ -398,3 +399,7 @@ Réponse:
 **La réalité dépasse toujours la fiction car la fiction est issu de la Réalité.**   
 
 De la même manière, on peut dire que la **Conscience** une **Interface** pour l'**Univers** car elle est issue de l'**Univers**.
+
+##
+[![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f83b26fd-2195-4377-987d-4fee28080f4b)  
+Laurent Beysson's escape strategy](https://youtu.be/tBxYzhIRCRo?si=MV1fTCocMC01ywfY)
