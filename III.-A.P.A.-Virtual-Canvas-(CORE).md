@@ -204,7 +204,7 @@ If [1]:(Support) {
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
 ## Natural division (morphic 42) 
-```
+```ruby
 A is foreground 
 D is background 
 
