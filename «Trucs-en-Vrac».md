@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-21:55
-jeudi 7 septembre 2023 (UTC+2)
+15:04
+vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 [![jl0397-1977](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5c5f1cb4-dc30-405b-80be-c638a6fa89a0)  
