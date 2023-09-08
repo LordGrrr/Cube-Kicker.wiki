@@ -80,13 +80,23 @@ Time sequence: [0][1][2]~[3]-[4]
 ```
 Weight variation impact [foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42)  
 
+## OneShot Concept
+A **OneShot** is a Begining. Too late, you're `IN`. It will always been the first time.  
+It goes with the 22 of the First-Times.
+An **OneShot** comes from a _**Main Carrier**_
+
+
 ## FirstShot Concept
-A **FirstTime** calls another one. You know it `Only` after, `OR-NOT` **(free will)**.
+A **FirstShot** calls another Second one. 
+
+A **FirstShot** comes over/inside an already existing **OneShot**.
+
 ```ruby
 To do 
 ```
-## OneShot Concept
-A **OneShot** is a Begining. Too late, you're `IN`.
+
+## OneShot vs FirstShot
+Reversible concept. You can tell which one is which when integrated phase.
 
 ### Thread:1 
 ```ruby
