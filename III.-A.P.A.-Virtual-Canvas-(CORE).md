@@ -5,7 +5,9 @@
 ![Zeitstempel_01](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/94c2bddd-e187-4f65-9225-b38aaa9f12b2)  
 _Horodatage_
 
-In partenaria with **Paula** Guastella **Onzari**.
+In partenaria with **Paula** Guastella **Onzari**'s Spirit.
+  
+_Make it not in the loving memory._
 ```ruby
 {function}
 
