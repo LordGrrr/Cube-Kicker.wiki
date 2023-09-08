@@ -53,6 +53,13 @@ In Between: Xand, Xor
 Tchou-Tchou le p'tit train 1 + 1 = **One** where **One** is the reason I live in, is free will.  
 _There is always a Delta between two things._  
 _Tu te dois d'être toujours pour le moment d'après._  
+  
+```ruby
+Semantic:
+Endogène: Ce qui vient de l'intérieur.
+Exogène: Ce qui vient de l'extérieur.
+```
+
 ```ruby
 Input: [+1; -1[
 Endo => Exo  
