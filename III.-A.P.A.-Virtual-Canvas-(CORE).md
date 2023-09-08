@@ -93,13 +93,13 @@ Weight variation impact [foreground and background](https://github.com/LordGrrr/
 
 ## OneShot Concept
 A **OneShot** is a Begining. Too late, you're `IN`. It will always been the first time.  
-It goes with the 22 of the First-Times.
+It goes with the 22 of the First-Times.  
 An **OneShot** comes from a _**Main Carrier**_
 
 
 ## FirstShot Concept
-A **FirstShot** calls another Second one. 
-
+A **FirstShot** calls a Second one. 
+  
 A **FirstShot** comes over/inside an already existing **OneShot**.
 
 ```ruby
