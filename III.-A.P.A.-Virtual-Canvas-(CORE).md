@@ -157,7 +157,7 @@ Delta
 
 ## Coder & Debugger
 ### Conditional  
-```
+```ruby
 War-Head Seed (22)
   ├─ Aimer
   │    ├─ Aimer
