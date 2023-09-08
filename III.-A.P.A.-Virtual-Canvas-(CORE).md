@@ -50,7 +50,7 @@ In Between: Xand, Xor
 
 
 ## Tempo
-### Tchou-Tchou le p'tit train 1 + 1 = **One** where **One** is the reason I live in, is free will.  
+Tchou-Tchou le p'tit train 1 + 1 = **One** where **One** is the reason I live in, is free will.  
 _There is always a Delta between two things._  
 _Tu te dois d'être toujours pour le moment d'après._  
 ```ruby
