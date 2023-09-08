@@ -19,12 +19,14 @@ Soit il y a quelque chose, soit il n'y a rien. Toujours en plus au minimum...
 **Hardware to Software**
 
 ```ruby
+HARDWARE:
 XnOr      Xor
 0 0 - 1   0 0 - 0
 0 1 - 0   0 1 - 1
 1 0 - 0   1 0 - 1
 1 1 - 1   1 1 - 0
 
+MIDDLEWARE & SOFTWARE:
 Xand                  Xor
 Xor Xor   - Xand      Xor Xor   - Xor
 Xor Xand  - Xor       Xor Xand  - Xand
