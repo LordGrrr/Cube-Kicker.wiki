@@ -1,4 +1,4 @@
-### _Draft Page_
+### English & French
 # Modèle d'agrégation et de stockage dynamique  
 **Auteurs:** Laurent **BEYSSON**'s familly.  
   
