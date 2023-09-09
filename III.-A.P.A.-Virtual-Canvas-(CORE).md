@@ -5,7 +5,6 @@
 ![Zeitstempel_01](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/94c2bddd-e187-4f65-9225-b38aaa9f12b2)  
 _Horodatage_
 
-In partenaria with **Paula** Guastella **Onzari**'s Spirit.
   
 _Make it not in the loving memory._
 ```ruby
@@ -100,7 +99,7 @@ An **OneShot** comes from a _**Main Carrier**_
 
 
 ## FirstShot Concept
-A **FirstShot** calls a Second one. [And another One](https://youtu.be/jEI3N9kIyP4?si=bvinUjbaNWv_74Zq)
+A **FirstShot** calls a Second one. [And another One](https://youtu.be/IzxVhkBYOWg?si=omRc935fwuD-1DVV)
   
 A **FirstShot** comes over/inside an already existing **OneShot**.
 
