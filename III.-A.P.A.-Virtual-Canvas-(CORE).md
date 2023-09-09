@@ -91,6 +91,7 @@ Time sequence: [0][1][2]~[3]-[4]
 ```
 Weight variation impact [foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42)  
 
+# Something here...
 ## OneShot Concept
 A **OneShot** is a Begining. Too late, you're `IN`. It will always been the first time.  
 It goes with the 22 of the First-Times.  
