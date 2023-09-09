@@ -100,7 +100,7 @@ An **OneShot** comes from a _**Main Carrier**_
 
 
 ## FirstShot Concept
-A **FirstShot** calls a Second one. 
+A **FirstShot** calls a Second one. [And another One](https://youtu.be/jEI3N9kIyP4?si=bvinUjbaNWv_74Zq)
   
 A **FirstShot** comes over/inside an already existing **OneShot**.
 
