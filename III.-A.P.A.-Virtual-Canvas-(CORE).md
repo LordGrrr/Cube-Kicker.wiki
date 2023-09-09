@@ -94,7 +94,8 @@ Weight variation impact [foreground and background](https://github.com/LordGrrr/
 # OneWay direction
 ## OneShot Concept
 A **OneShot** is a Begining. Too late, you're `IN`. It will always been the first time.  
-It goes with the 22 of the First-Times.  
+It goes with the 22 of the First-Times-that-I-Love.  
+> Le 22 des premières fois que j'aime.
 An **OneShot** comes from a _**Main Carrier**_
 
 
