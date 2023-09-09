@@ -107,9 +107,6 @@ A **FirstShot** comes over/inside an already existing **OneShot**.
 To do 
 ```
 
-## OneShot vs FirstShot
-Reversible concept. You can tell which one is which when integrated phase.
-
 ### Thread:1 
 ```ruby
 {une_chose}
