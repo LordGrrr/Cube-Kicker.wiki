@@ -53,11 +53,6 @@ Middleware (22):
 Semantic:
 Endogenous: What comes from within.
 Exogenous: What comes from outside.
-Semantique:
-Endogène: Ce qui vient de l'intérieur.
-Exogène: Ce qui vient de l'extérieur.
-
-
 ```
 
 ```ruby
