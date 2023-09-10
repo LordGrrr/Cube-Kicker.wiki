@@ -47,7 +47,7 @@ Middleware (22):
 ```
 # Géométrie Temporelle
 ## Algorithme 
-### Linking to Bound
+### Linking, Binding and Melting
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
 ```
 1: {case_A} => Melt();
