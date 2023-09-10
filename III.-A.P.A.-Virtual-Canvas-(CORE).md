@@ -97,15 +97,19 @@ void OnOverload(Context c) {
 }
 
 void Treat(Context c) {
+
    switch(c.layer) {
+
       case Layer.hardware:
          switch(c.exception) {
+
             case ExceptionType.overload: {case_A}; break;
             case ExceptionType.overflow: {case_B}; break;
             default:
                {something}
                break;
          }
+         break;
       case Layer.middleware:
          switch(c.exception) {
             case ExceptionType.overload: {case_C}; break;
@@ -114,7 +118,8 @@ void Treat(Context c) {
                {something}
                break;
          }
-         case Layer.software:
+         break;
+      case Layer.software:
          switch(c.exception) {
             case ExceptionType.overload: {case_E};break;
             case ExceptionType.overflow: {case_F};break;
@@ -122,10 +127,10 @@ void Treat(Context c) {
                {something}
                break;
          }
-         default:
-            {something}
-            break;
-      }
+         break;
+      default:
+         {something}
+         break;
    }
 }
 ```
