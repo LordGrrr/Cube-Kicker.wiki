@@ -137,8 +137,6 @@ Input: ]+1; -1[
 Endo = Exo  
 ```
 
-
-
 ```ruby
 ~ Depends on.
 - Causal.
@@ -166,6 +164,51 @@ Time sequence: [0][1][2]~[3]-[4]
 ```ruby
 > Quantity ⇒ Middleware/Software.   
 > Weight ⇒ Hardware/Middleware.
+```
+## Coder & Debugger
+
+```ruby
+War-Head Seed (22)
+  ├─ Aimer
+  │    ├─ Aimer
+  │    └─ Détruire
+  └─ Détruire
+       ├─ Aimer
+       └─ Détruire
+
+Tool Set (24)
+  ├─ Functions
+  │    ├─ Echo
+  │    ├─ Filter
+  │    ├─ Support
+  │    └─ Vector
+  └─ Input
+       ├─ Attraction
+       │    └─ Run-Away
+       │         └─ Vector
+       ├─ Repulsion
+       │    └─ Run-Away
+       │         └─ Vector
+       ├─ {free_slot}
+       └─ {free_slot}
+```
+### Conditional  
+```ruby
+If [0]:(Echo) {
+   A = Filter
+   B = Support
+} [1] = (A Xor B or A Xand B)
+
+If [1]:(Filter) {
+   A = Filter
+   B = null
+} [2] = ???
+
+If [1]:(Support) {
+   A = [-1]
+   B = Vector
+} [2] = (A Xor B or A Xand B)
+
 ```
 # Oneway direction
 **It is a causal Reality.**  
@@ -232,51 +275,6 @@ Delta
 *7 #3.51 => {autre_chose}
 ```
 
-## Coder & Debugger
-### Conditional  
-```ruby
-War-Head Seed (22)
-  ├─ Aimer
-  │    ├─ Aimer
-  │    └─ Détruire
-  └─ Détruire
-       ├─ Aimer
-       └─ Détruire
-
-Tool Set (24)
-  ├─ Functions
-  │    ├─ Echo
-  │    ├─ Filter
-  │    ├─ Support
-  │    └─ Vector
-  └─ Input
-       ├─ Attraction
-       │    └─ Run-Away
-       │         └─ Vector
-       ├─ Repulsion
-       │    └─ Run-Away
-       │         └─ Vector
-       ├─ {free_slot}
-       └─ {free_slot}
-```
-
-```ruby
-If [0]:(Echo) {
-   A = Filter
-   B = Support
-} [1] = (A Xor B or A Xand B)
-
-If [1]:(Filter) {
-   A = Filter
-   B = null
-} [2] = ???
-
-If [1]:(Support) {
-   A = [-1]
-   B = Vector
-} [2] = (A Xor B or A Xand B)
-
-```
 # Natural division (morphic 42) 
 ## Priority-Process
 ```ruby
