@@ -43,7 +43,7 @@ Xand Xand - Xand      Xand Xand - Xor
 (21): Input: 2, Output: 1 > {Sensor} 
 In Between (22):
   (Xand, Xor) into sequence (linking process)
-  (Yand, Yor) bound (Middleware) and bonded (Hardware) process. 
+  (Yand, Yor) bind 'n' bound (Middleware) and bonded (Hardware) process. 
 (12): Input: 1, Output 2 > {Motor}  
 
 ```
