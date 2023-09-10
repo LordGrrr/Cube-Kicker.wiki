@@ -142,20 +142,33 @@ Endo = Exo
 - Causal.
 Time sequence: [0][1][2]~[3]-[4]
 
-#0:[A/D] Echo
-#1:[B/C] Support
-#2:[C/B] Structure
-#3:[D/A] Vector 
+PhaseType {Echo, Support, Reconstruction, Vector}
 
-[0]:Impulse
+Phase description:
+   #0:[A/D] Echo
+   #1:[B/C] Support
+   #2:[C/B] Reconstruction
+   #3:[D/A] Vector 
+
+cnt = Iteration Counter
+
+switch(
+[cnt].phase = PhaseType.Impulse
 > Echo ?
-[1]:Reconstruction
+    if Association
+         Reconstruction
+[1]:PhaseType.Reconstruction
+
+[2]:PhaseType.Support
 > Support ?
-[2]:Association
-> Vector ?
-[3]: Buffering
-> Filter ?
-[4]: Overflow (Quantity) or Overload (Weight)
+    if yes
+      if Association
+         > Associate()
+      > Trigger();
+
+    {something}
+
+[3]: Overflow (Quantity) or Overload (Weight)
 > OnOverflow(this) or OnOverload(this);
 ```
   
@@ -203,19 +216,19 @@ Tool Set (24)
 cnt = Iteration Counter;
 context = {module}
 
-if [cnt]:(Echo) {
+if [cnt].phase == PhaseType.Echo {
    fn = Filter();
    exeption = ExeptionType.Echo;
 }
-else if [cnt]:(Filter) {
+else if [cnt].phase == PhaseType.Filter) {
    fn = Filter();
    exeption  = ExeptionType.Filter;
 }
-else if [cnt]:(Support) {
-   fn = StepBack(cnt-1);
+else if [cnt].phase == PhaseType.Support {
+   fn = Vector();
    exeption  = ExeptionType.Backwards;
 }
-else if [cnt]:(Association) {
+else if [cnt].phase == PhaseType.Association {
    fn = {something}
    exeption  = ExeptionType.Association;
 }
