@@ -93,19 +93,20 @@ Time sequence: [0][1][2]~[3]-[4]
 > ...
 ```
 **Quantity** and **Weight** variation impact [foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42).  
-**Quantity** impacts Middleware/Software.   
-**Weight** impacts Hardware/Middleware.
+**Quantity** impacts **Middleware/Software**.   
+**Weight** impacts **Hardware/Middleware**.
 
 # OneWay direction
+***It is a causal Reality.**
+
 ## OneShot Concept
 An **OneShot** comes from a _**Main Carrier.**_   
 > Hardware / Middleware
 
-
 ## FirstShot Concept
-A **FirstShot** calls a Second one. [And another One](https://youtu.be/IzxVhkBYOWg?si=omRc935fwuD-1DVV)
-  
 A **FirstShot** comes over/inside an already existing **OneShot**.
+A **FirstShot** calls a SecondOne, [and another One.](https://youtu.be/IzxVhkBYOWg?si=omRc935fwuD-1DVV)
+  
 > Middleware / Software
 ```ruby
 To do 
