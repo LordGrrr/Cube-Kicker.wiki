@@ -97,7 +97,7 @@ Time sequence: [0][1][2]~[3]-[4]
 **Weight** impacts **Hardware/Middleware**.
 
 # OneWay direction
-***It is a causal Reality.**
+**It is a causal Reality.**
 
 ## OneShot Concept
 An **OneShot** comes from a _**Main Carrier.**_   
