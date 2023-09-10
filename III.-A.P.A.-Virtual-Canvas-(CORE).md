@@ -1,7 +1,9 @@
 ### English & French
 # Modèle d'agrégation et de stockage dynamique  
-**Auteurs:** Laurent **BEYSSON**'s familly.  
+**Auteurs:** Laurent **BEYSSON**'s familly 🐺.  
+  
 **@Paula:** _Make it not in the loving memory (oops 2 late! I gonna socialy kill U)._   
+  
 ![Zeitstempel_01](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/94c2bddd-e187-4f65-9225-b38aaa9f12b2)  
 _Horodatage_
 
@@ -93,9 +95,10 @@ Time sequence: [0][1][2]~[3]-[4]
 > ...
 ```
 **Quantity** and **Weight** variation impact [Priority-Process's foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42).  
-**Quantity** impacts **Middleware/Software**.   
-**Weight** impacts **Hardware/Middleware**.
-
+```ruby
+Quantity ⇒ Middleware/Software.   
+Weight ⇒ Hardware/Middleware.
+```
 # Oneway direction
 **It is a causal Reality.**  
 [Escape-Game's binding-wire](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#concept-du-coup-unique)
