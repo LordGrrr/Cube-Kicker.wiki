@@ -81,7 +81,6 @@ void Make(Context c) {
             default:
                {something_else}
                break;
-
          }
       case Layer.middleware:
          switch(c.exeption) {
@@ -90,7 +89,6 @@ void Make(Context c) {
             default:
                {something_else}
                break;
-
          }
          case Layer.software:
          switch(c.exeption) {
@@ -142,7 +140,7 @@ Endo = Exo
 - Causal.
 Time sequence: [0][1][2]~[3]-[4]
 
-PhaseType {Echo, Support, Reconstruction, Vector}
+PhaseType = {Echo, Support, Reconstruction, Trigger, Vector}
 
 Phase description:
    #0:[A/D] Echo
@@ -150,23 +148,52 @@ Phase description:
    #2:[C/B] Reconstruction
    #3:[D/A] Vector 
 
-cnt = Iteration Counter
+int cnt = Iteration Counter [0 to 4]
 
-switch(
-[cnt].phase = PhaseType.Impulse
-> Echo ?
-    if Association
-         Reconstruction
-[1]:PhaseType.Reconstruction
+Context Process(Context c, cnt) {
+   switch(Context.phase) {
+      case PhaseType.Impulsion:
+         if true
+            Context.phase = PhaseType.Support;
+         else
+            Context.phase = PhaseType.Reconstruction;
+         break;
+      case PhaseType.Reconstruction:
+         Push(Context);
+         c.phase = PhaseType.Support;
+         c = Process(c, cnt)
 
-[2]:PhaseType.Support
-> Support ?
-    if yes
-      if Association
-         > Associate()
-      > Trigger();
+         if !{assiociation}
+            phase = PhaseType.Vector; 
+         break;
+      case PhaseType.Support:
+         if {assiociation_within_buffer}
+            phase = PhaseType.Trigger;
+            Update_Buffer_Weight();
+         break;
+      case PhaseType.Trigger:
+         c = Process(c, cnt+1);
+         break; 
+      case PhaseType.Vector:
+         c = Process({something}, 0);
+         break; 
+      otherwise:
+         #if Layer.hardware
+            AutoShutdown(c);
+         #end_if
 
-    {something}
+         #if Layer.middleware
+            Isolate(c);
+         #end_if
+
+         #if Layer.software
+            Destroy(c);
+         #end_if
+
+         break;
+   }
+}
+
 
 [3]: Overflow (Quantity) or Overload (Weight)
 > OnOverflow(this) or OnOverload(this);
