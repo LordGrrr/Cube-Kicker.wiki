@@ -49,20 +49,49 @@ Middleware (22):
 ## Algorithme 
 ### Linking to Bound
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
+
 ```ruby
-void On Overflow(Context c) {
-   Bind(c);
+void OnOverflow(Context c) {
+   c.exeption = ExeptionType.overflow;
+   Compile(c);
 }
 
+void OnOverload(Context c) {
+   c.exeption = ExeptionType.overload;
+   Compile(c);
+}
 void Bind(Context c) {
-   If (c == Hardware) {
-      {circuit_melting}
-   }
-   Else if (c == Midleware) {
-      {modify_matrices}
-   }
-   Else {
-      {execute_pgm}
+   switch(c.layer) {
+      case Layer.hardware:
+         switch(c.exeption) {
+            case ExeptionType.overload: {case_A}; break;
+            case ExeptionType.overflow: {case_B}; break;
+            default:
+               {something_else}
+               break;
+
+         }
+      case Layer.middleware:
+         switch(c.exeption) {
+            case ExeptionType.overload: {case_C}; break;
+            case ExeptionType.overflow: {case_D}; break;
+            default:
+               {something_else}
+               break;
+
+         }
+         case Layer.software:
+         switch(c.exeption) {
+            case ExeptionType.overload: {case_E};break;
+            case ExeptionType.overflow: {case_F};break;
+            default:
+               {something_else}
+               break;
+         }
+         default:
+            {something_else}
+            break;
+      }
    }
 }
 ```
@@ -107,8 +136,8 @@ Time sequence: [0][1][2]~[3]-[4]
 > Vector ?
 [3]: Buffering
 > Filter ?
-[4]: Overflow (Quantity) or OverLoad (Weight)
-> ...
+[4]: Overflow (Quantity) or Overload (Weight)
+> OnOverflow(this) or OnOverload(this);
 ```
 **Quantity** and **Weight** variation impact [Priority-Process's foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42).  
 ```ruby
