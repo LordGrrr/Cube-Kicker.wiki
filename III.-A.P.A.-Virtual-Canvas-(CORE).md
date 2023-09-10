@@ -53,14 +53,14 @@ Middleware (22):
 ```ruby
 void OnOverflow(Context c) {
    c.exeption = ExeptionType.overflow;
-   Compile(c);
+   Make(c);
 }
 
 void OnOverload(Context c) {
    c.exeption = ExeptionType.overload;
-   Compile(c);
+   Make(c);
 }
-void Bind(Context c) {
+void Make(Context c) {
    switch(c.layer) {
       case Layer.hardware:
          switch(c.exeption) {
