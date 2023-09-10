@@ -84,17 +84,19 @@ Endo = Exo
 ## Buffering
 ### Stack Exception 
 ```ruby
+ExceptionType = {none, overflow, overload}
+
 void OnOverflow(Context c) {
    c.exception = ExceptionType.overflow;
-   Make(c);
+   Treat(c);
 }
 
 void OnOverload(Context c) {
    c.exception = ExceptionType.overload;
-   Make(c);
+   Treat(c);
 }
 
-void Make(Context c) {
+void Treat(Context c) {
    switch(c.layer) {
       case Layer.hardware:
          switch(c.exception) {
