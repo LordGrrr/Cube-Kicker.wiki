@@ -47,9 +47,25 @@ Middleware (22):
 ```
 # Géométrie Temporelle
 ## Algorithme 
-### Linking and Bound
-![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)
+### Linking to Bound
+![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
+```ruby
+void On Overflow(Context c) {
+   Bind(c);
+}
 
+void Bind(Context c) {
+   If (c == Hardware) {
+      {circuit_melting}
+   }
+   Else if (c == Midleware) {
+      {modify_matrices}
+   }
+   Else {
+      {execute_pgm}
+   }
+}
+```
 ## Tempo
 **Tchou-Tchou le p'tit train** 1 + 1 = **One** where **One** is the reason I live in, is free will.  
   
