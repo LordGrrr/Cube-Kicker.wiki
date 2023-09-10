@@ -92,7 +92,7 @@ Time sequence: [0][1][2]~[3]-[4]
 [4]: Overflow (Quantity) or OverLoad (Weight)
 > ...
 ```
-**Quantity** and **Weight** variation impact [foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42).  
+**Quantity** and **Weight** variation impact [Priority-Process's foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42).  
 **Quantity** impacts **Middleware/Software**.   
 **Weight** impacts **Hardware/Middleware**.
 
@@ -107,8 +107,8 @@ To do
 ```
 
 ## FirstShot Concept
-A **FirstShot** comes over/inside an already existing **OneShot**.
-A **FirstShot** calls a SecondOne, [and another One.](https://youtu.be/IzxVhkBYOWg?si=omRc935fwuD-1DVV)
+A **FirstShot** comes over/inside an already existing **OneShot**.  
+A **FirstShot** awaits a SecondOne, `if-and-only-if` it fits the program.  
   
 > Middleware / Software
 ```ruby
@@ -210,6 +210,7 @@ If [1]:(Support) {
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
 ## Natural division (morphic 42) 
+### Priority-Process
 ```ruby
 A is foreground 
 D is background 
