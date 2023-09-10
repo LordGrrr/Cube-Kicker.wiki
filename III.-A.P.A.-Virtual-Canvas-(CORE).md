@@ -48,10 +48,10 @@ Middleware (22):
 
 ```
 # Géométrie Temporelle
-### Algorithme 
-
-![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)
+## Algorithme 
 ### Linking and Bound
+![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)
+
 ## Tempo
 **Tchou-Tchou le p'tit train** 1 + 1 = **One** where **One** is the reason I live in, is free will.  
   
