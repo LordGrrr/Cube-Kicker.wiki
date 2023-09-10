@@ -128,8 +128,7 @@ void Make(Context c) {
 ```
 
 ## Tempo
-**Tchou-Tchou le p'tit train** 1 + 1 = **One** where **One** is the reason I live in, is free will.  
-  
+
 _There is always a Delta between two things._  
 
 ```ruby
