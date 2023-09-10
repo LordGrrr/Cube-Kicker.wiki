@@ -158,34 +158,42 @@ Phase description:
 int cnt = Iteration Counter [0 to 4]
 
 Context Process(Context c, cnt) {
+
    switch(Context.phase) {
+
       case PhaseType.Impulsion:
          if true
             Context.phase = PhaseType.Support;
          else
             Context.phase = PhaseType.Reconstruction;
          break;
+
       case PhaseType.Support:
          if c.assiociation_within_buffer
             phase = PhaseType.Trigger;
             Update_Buffer_Weight();
             c = Process(c,cnt+1);
          break;
+
       case PhaseType.Trigger:
          c = Process(c, cnt+1);
          break; 
+
       case PhaseType.Vector:
          c = Process({something}, 0);
          break; 
+
       case PhaseType.Reconstruction:
          c.phase = PhaseType.Buffering;
          c = Process(c, cnt); 
+
          if !c.assiociation
             phase = PhaseType.Vector; 
             c = Process({something}, cnt);
          else
             return(c);
          break;
+
       otherwise:
          if c.layer.hardware
             AutoShutdown(c);
