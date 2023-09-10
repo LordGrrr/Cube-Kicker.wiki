@@ -188,16 +188,12 @@ Context Process(Context c, cnt) {
          end if
 
          return(c);
+
          break;
    }
 }
 
-
-[3]: Overflow (Quantity) or Overload (Weight)
-> OnOverflow(this) or OnOverload(this);
 ```
-  
-**Quantity** and **Weight** variation impact [Priority-Process's foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42).  
   
 ```ruby
 > Quantity ⇒ Middleware/Software.   
