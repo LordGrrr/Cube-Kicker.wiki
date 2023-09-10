@@ -96,9 +96,9 @@ Time sequence: [0][1][2]~[3]-[4]
 **Quantity** impacts **Middleware/Software**.   
 **Weight** impacts **Hardware/Middleware**.
 
-# OneWay direction
-**It is a causal Reality.**
-
+# Oneway direction
+**It is a causal Reality.**  
+[Escape-Game's binding-wire](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#concept-du-coup-unique)
 ## OneShot Concept
 An **OneShot** comes from a _**Main Carrier.**_   
 > Hardware / Middleware
