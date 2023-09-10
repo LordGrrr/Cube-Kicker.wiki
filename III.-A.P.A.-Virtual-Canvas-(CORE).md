@@ -49,7 +49,7 @@ In Between: Xand, Xor
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)
 
 ## Tempo
-Tchou-Tchou le p'tit train 1 + 1 = **One** where **One** is the reason I live in, is free will.  
+**Tchou-Tchou le p'tit train** 1 + 1 = **One** where **One** is the reason I live in, is free will.  
 _There is always a Delta between two things._  
 _Tu te dois d'être toujours pour le moment d'après._  
   
