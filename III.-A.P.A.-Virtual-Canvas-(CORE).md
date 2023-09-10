@@ -179,17 +179,13 @@ Context Process(Context c, cnt) {
             return(c);
          break;
       otherwise:
-         #if c.layer.hardware
+         #f c.layer.hardware
             AutoShutdown(c);
-         #end_if
-
-         #if c.layer.middleware
+         else if c.layer.middleware
             Isolate(c);
-         #end_if
-
-         #if c.layer.software
+         else if c.layer.software
             Destroy(c);
-         #end_if
+         endif
 
          break;
    }
