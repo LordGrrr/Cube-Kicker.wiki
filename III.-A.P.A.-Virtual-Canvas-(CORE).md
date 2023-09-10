@@ -45,8 +45,9 @@ In Between: Xand, Xor
 ```
 # Géométrie Temporelle
 ### Algorithme 
-![Algo2 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/85b160a7-3b30-4c44-ac34-891fb7bd56ef)
-![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/abde32d0-2e81-4997-82dd-ff0e92a8e802)
+
+![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)
+
 
 
 
