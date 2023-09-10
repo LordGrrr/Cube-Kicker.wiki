@@ -49,6 +49,15 @@ Middleware (22):
 ## Algorithme 
 ### Linking to Bound
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
+```
+1: {case_A} => Melt();
+2: {case_B} => Bind();
+3: {case_C} => Update_Matrices();
+4: {case_D} => Update_Matrices();
+5: {case_E} => Link();
+6: {case_F} => {something}
+7: {something_else} => Defined in Context
+```
 
 ```ruby
 void OnOverflow(Context c) {
@@ -95,15 +104,8 @@ void Make(Context c) {
       }
    }
 }
-
-1: {case_A} => Melt();
-2: {case_B} => Bind();
-3: {case_C} => Update_Matrices();
-4: {case_D} => Update_Matrices();
-5: {case_E} => Link();
-6: {case_F} => {something}
-7: {something_else} => Defined in Context
 ```
+
 ## Tempo
 **Tchou-Tchou le p'tit train** 1 + 1 = **One** where **One** is the reason I live in, is free will.  
   
