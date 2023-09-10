@@ -102,6 +102,9 @@ Time sequence: [0][1][2]~[3]-[4]
 ## OneShot Concept
 An **OneShot** comes from a _**Main Carrier.**_   
 > Hardware / Middleware
+```ruby
+To do 
+```
 
 ## FirstShot Concept
 A **FirstShot** comes over/inside an already existing **OneShot**.
