@@ -6,7 +6,7 @@
 _Horodatage_
 
   
-@Paula: _Make it not in the loving memory (oops 2late!)._
+**@Paula:** _Make it not in the loving memory (oops 2 late! I gonna socialy kill U_ 🐈‍⬛ _)._
 ```ruby
 {function}
 
