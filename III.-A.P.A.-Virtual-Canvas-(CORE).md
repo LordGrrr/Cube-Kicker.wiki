@@ -2,8 +2,6 @@
 # Modèle d'agrégation et de stockage dynamique  
 **Auteurs:** Laurent **BEYSSON**'s familly 🐺.  
   
-**@Paula:** _Make it not in the loving memory (oops 2 late! I gonna socialy kill U)._   
-  
 ![Zeitstempel_01](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/94c2bddd-e187-4f65-9225-b38aaa9f12b2)  
 _Horodatage_
 
