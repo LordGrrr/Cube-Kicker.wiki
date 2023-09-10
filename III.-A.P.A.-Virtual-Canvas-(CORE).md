@@ -101,7 +101,7 @@ void Make(Context c) {
             case ExeptionType.overload: {case_A}; break;
             case ExeptionType.overflow: {case_B}; break;
             default:
-               {something_else}
+               {something}
                break;
          }
       case Layer.middleware:
@@ -109,7 +109,7 @@ void Make(Context c) {
             case ExeptionType.overload: {case_C}; break;
             case ExeptionType.overflow: {case_D}; break;
             default:
-               {something_else}
+               {something}
                break;
          }
          case Layer.software:
@@ -117,11 +117,11 @@ void Make(Context c) {
             case ExeptionType.overload: {case_E};break;
             case ExeptionType.overflow: {case_F};break;
             default:
-               {something_else}
+               {something}
                break;
          }
          default:
-            {something_else}
+            {something}
             break;
       }
    }
