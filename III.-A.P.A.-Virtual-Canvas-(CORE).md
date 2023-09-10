@@ -46,6 +46,8 @@ In Between: Xand, Xor
 # Géométrie Temporelle
 ### Algorithme 
 ![Algo2 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/85b160a7-3b30-4c44-ac34-891fb7bd56ef)
+![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/abde32d0-2e81-4997-82dd-ff0e92a8e802)
+
 
 
 ## Tempo
@@ -92,17 +94,15 @@ Weight variation impact [foreground and background](https://github.com/LordGrrr/
 
 # OneWay direction
 ## OneShot Concept
-A **OneShot** is a Begining. Too late, you're `IN`. It will always been the first time.  
-It goes with the 22 of the First-Times-that-I-Love.  
-> Le 22 des premières fois que j'aime.
-An **OneShot** comes from a _**Main Carrier**_
+An **OneShot** comes from a _**Main Carrier.**_   
+> Hardware / Middleware
 
 
 ## FirstShot Concept
 A **FirstShot** calls a Second one. [And another One](https://youtu.be/IzxVhkBYOWg?si=omRc935fwuD-1DVV)
   
 A **FirstShot** comes over/inside an already existing **OneShot**.
-
+> Middleware / Software
 ```ruby
 To do 
 ```
