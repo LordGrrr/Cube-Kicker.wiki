@@ -96,8 +96,8 @@ Time sequence: [0][1][2]~[3]-[4]
 ```
 **Quantity** and **Weight** variation impact [Priority-Process's foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42).  
 ```ruby
-Quantity ⇒ Middleware/Software.   
-Weight ⇒ Hardware/Middleware.
+> Quantity ⇒ Middleware/Software.   
+> Weight ⇒ Hardware/Middleware.
 ```
 # Oneway direction
 **It is a causal Reality.**  
