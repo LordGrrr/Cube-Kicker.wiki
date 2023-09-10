@@ -60,6 +60,7 @@ void OnOverload(Context c) {
    c.exeption = ExeptionType.overload;
    Make(c);
 }
+
 void Make(Context c) {
    switch(c.layer) {
       case Layer.hardware:
@@ -94,6 +95,14 @@ void Make(Context c) {
       }
    }
 }
+
+1: {case_A} => Melt();
+2: {case_B} => Bind();
+3: {case_C} => Update_Matrices();
+4: {case_D} => Update_Matrices();
+5: {case_E} => Link();
+6: {case_F} => {something}
+7: {something_else} => Defined in Context
 ```
 ## Tempo
 **Tchou-Tchou le p'tit train** 1 + 1 = **One** where **One** is the reason I live in, is free will.  
