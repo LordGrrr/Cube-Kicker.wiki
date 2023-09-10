@@ -129,7 +129,7 @@ void Make(Context c) {
 ```
 
 ## Tempo
-
+### Recursive Process
 _There is always a Delta between two things._  
 
 ```ruby
@@ -137,7 +137,7 @@ _There is always a Delta between two things._
 - Causal.
 Time sequence: [0][1][2]~[3]-[4]
 
-PhaseType = {Echo, Support, Reconstruction, Trigger, Vector}
+PhaseType = {Echo, Support, Trigger, Reconstruction, Buffering,  Vector}
 
 Phase description:
    #0:[A/D] Echo
@@ -155,18 +155,11 @@ Context Process(Context c, cnt) {
          else
             Context.phase = PhaseType.Reconstruction;
          break;
-      case PhaseType.Reconstruction:
-         Push(Context);
-         c.phase = PhaseType.Support;
-         c = Process(c, cnt)
-
-         if !{assiociation}
-            phase = PhaseType.Vector; 
-         break;
       case PhaseType.Support:
-         if {assiociation_within_buffer}
+         if c.assiociation_within_buffer
             phase = PhaseType.Trigger;
             Update_Buffer_Weight();
+            c = Process(c,cnt+1);
          break;
       case PhaseType.Trigger:
          c = Process(c, cnt+1);
@@ -174,6 +167,15 @@ Context Process(Context c, cnt) {
       case PhaseType.Vector:
          c = Process({something}, 0);
          break; 
+      case PhaseType.Reconstruction:
+         c.phase = PhaseType.Buffering;
+         c = Process(c, cnt); 
+         if !c.assiociation
+            phase = PhaseType.Vector; 
+            c = Process({something}, cnt);
+         else
+            return(c);
+         break;
       otherwise:
          #if Layer.hardware
             AutoShutdown(c);
