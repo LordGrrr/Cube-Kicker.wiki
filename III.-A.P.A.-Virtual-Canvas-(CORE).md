@@ -42,7 +42,7 @@ Xand Xand - Xand      Xand Xand - Xor
 ```ruby
 (21): Input: 2, Output: 1 > {Sensor} 
 Middleware (22):
-  (Xand, Xor) into sequence (linking process)
+  (Xand, Xor) into sequence (Software)
   (Yand, Yor) bind 'n' bound (Middleware) and bonded (Hardware) process. 
 (12): Input: 1, Output 2 > {Motor}  
 
@@ -51,7 +51,7 @@ Middleware (22):
 ### Algorithme 
 
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)
-
+### Linking and Bound
 ## Tempo
 **Tchou-Tchou le p'tit train** 1 + 1 = **One** where **One** is the reason I live in, is free will.  
   
