@@ -72,6 +72,91 @@ Endo = Exo
 ## Algorithme 
 ### Linking, Binding and Melting
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
+
+## Tempo
+### Recursive Process
+_There is always a Delta between two things._  
+
+```C#
+~ Depends on.
+- Causal.
+Time sequence: [0][1][2]~[3]-[4]
+
+PhaseType = {Echo, Support, Trigger, Reconstruction, Buffering,  Vector}
+
+Phase description:
+   #0:[A/D] Echo
+   #1:[B/C] Support
+   #2:[C/B] Reconstruction
+   #3:[D/A] Vector 
+
+int cnt = Iteration Counter [0 to 4]
+```
+```C#
+Context Process(Context c, cnt) {
+
+   switch(Context.phase) {
+      case PhaseType.Impulsion:  // implies cnt = 0;
+         if (c.association)
+            Context.phase = PhaseType.Support;
+         else
+            Context.phase = PhaseType.Reconstruction;
+
+         c = Process(c, 1);
+         break;
+
+      case PhaseType.Support:   // implies cnt = 1 ou 3;
+         c.phase = PhaseType.Buffer;
+         c = Process(c, -1);
+         c.phase = PhaseType.Trigger;
+         if (c.association) {
+            Update_Buffer_Weight();
+            c = Process(c, 4);
+         }
+         else
+            c = Process(c, 2)
+         break;
+
+      case PhaseType.Trigger: //
+         {something}
+         break; 
+
+      case PhaseType.Vector:
+         c = Process({something_else}, 0);
+         break; 
+
+      case PhaseType.Reconstruction:
+         c.phase = PhaseType.Buffering;
+         c = Process(c, 2); 
+
+         if !c.association
+            phase = PhaseType.Vector; 
+            c = Process({something_else}, 0);
+         else
+            return(c);
+         break;
+
+      otherwise:  // c.phase = PhaseType.Echo;
+         if (c.layer == Layer.Hardware)
+            AutoShutdown(c);
+         else if (c.layer == Layer.Middleware)
+            Isolate(c);
+         else if (c.layer == Layer.Software)
+            Destroy(c);
+
+         return(c);
+
+         break;
+   }
+}
+
+```
+  
+```ruby
+> Quantity ⇒ Middleware/Software.   
+> Weight ⇒ Hardware/Middleware.
+```
+## Buffering
 ```
 1: {case_A} => Melt();
 2: {case_B} => Bind();
@@ -81,7 +166,7 @@ Endo = Exo
 6: {case_F} => {something}
 7: {something_else} => Defined in Context
 ```
-## Buffering
+
 ### Stack Exception 
 ```C#
 ExceptionType = {none, overflow, overload}
@@ -136,82 +221,7 @@ void Treat(Context c) {
 }
 ```
 
-## Tempo
-### Recursive Process
-_There is always a Delta between two things._  
 
-```C#
-~ Depends on.
-- Causal.
-Time sequence: [0][1][2]~[3]-[4]
-
-PhaseType = {Echo, Support, Trigger, Reconstruction, Buffering,  Vector}
-
-Phase description:
-   #0:[A/D] Echo
-   #1:[B/C] Support
-   #2:[C/B] Reconstruction
-   #3:[D/A] Vector 
-
-int cnt = Iteration Counter [0 to 4]
-```
-```C#
-Context Process(Context c, cnt) {
-
-   switch(Context.phase) {
-      case PhaseType.Impulsion:
-         if true
-            Context.phase = PhaseType.Support;
-         else
-            Context.phase = PhaseType.Reconstruction;
-         break;
-
-      case PhaseType.Support:
-         if c.assiociation_within_buffer
-            phase = PhaseType.Trigger;
-            Update_Buffer_Weight();
-            c = Process(c,cnt+1);
-         break;
-
-      case PhaseType.Trigger:
-         // {something}
-         break; 
-
-      case PhaseType.Vector:
-         c = Process({something}, 0);
-         break; 
-
-      case PhaseType.Reconstruction:
-         c.phase = PhaseType.Buffering;
-         c = Process(c, cnt); 
-
-         if !c.assiociation
-            phase = PhaseType.Vector; 
-           // c = Process(c, cnt);
-         else
-            return(c);
-         break;
-
-      otherwise:
-         if c.layer.hardware
-            AutoShutdown(c);
-         else if c.layer.middleware
-            Isolate(c);
-         else if c.layer.software
-            Destroy(c);
-
-         return(c);
-
-         break;
-   }
-}
-
-```
-  
-```ruby
-> Quantity ⇒ Middleware/Software.   
-> Weight ⇒ Hardware/Middleware.
-```
 ## Coder & Debugger
 ### Attract and Repulse
 ```ruby
@@ -220,7 +230,7 @@ Note:
    Attract & Repulse = Run-away
    Repulse & Repulse = 180°
 ```
-```ruby
+```
 War-Head Seed (22)
   ├─ Attract 
   │    ├─ Attract 
