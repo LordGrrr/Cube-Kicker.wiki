@@ -48,6 +48,32 @@ Middleware (22):
 
 ```
 # Géométrie Temporelle
+## It's full of Vectors
+```ruby
+Semantic:
+Endogenous: What comes from within.
+Exogenous: What comes from outside.
+Semantique:
+Endogène: Ce qui vient de l'intérieur.
+Exogène: Ce qui vient de l'extérieur.
+
+
+```
+
+```ruby
+Input: [+1; -1[
+Endo => Exo  
+
+Input: [+1; -1]
+Endo <=> Exo  
+
+Input: ]+1; -1]
+Endo <= Exo  
+
+Input: ]+1; -1[
+Endo = Exo  
+```
+
 ## Algorithme 
 ### Linking, Binding and Melting
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
@@ -110,30 +136,6 @@ void Make(Context c) {
 **Tchou-Tchou le p'tit train** 1 + 1 = **One** where **One** is the reason I live in, is free will.  
   
 _There is always a Delta between two things._  
-  
-```ruby
-Semantic:
-Endogenous: What comes from within.
-Exogenous: What comes from outside.
-
-Semantique:
-Endogène: Ce qui vient de l'intérieur.
-Exogène: Ce qui vient de l'extérieur.
-```
-
-```ruby
-Input: [+1; -1[
-Endo => Exo  
-
-Input: [+1; -1]
-Endo <=> Exo  
-
-Input: ]+1; -1]
-Endo <= Exo  
-
-Input: ]+1; -1[
-Endo = Exo  
-```
 
 ```ruby
 ~ Depends on.
