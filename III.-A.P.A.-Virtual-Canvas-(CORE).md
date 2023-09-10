@@ -4,8 +4,10 @@
   
 ![Zeitstempel_01](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/94c2bddd-e187-4f65-9225-b38aaa9f12b2)  
 _Horodatage_
-
   
+# Robotics Club
+![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
+
 
 ```ruby
 {function}
@@ -134,10 +136,18 @@ Endo <= Exo
 Input: ]+1; -1[
 Endo = Exo  
 ```
+
+
+
 ```ruby
 ~ Depends on.
 - Causal.
 Time sequence: [0][1][2]~[3]-[4]
+
+#0:[A/D] Echo
+#1:[B/C] Support
+#2:[C/B] Structure
+#3:[D/A] Vector 
 
 [0]:Impulse
 > Echo ?
@@ -150,7 +160,9 @@ Time sequence: [0][1][2]~[3]-[4]
 [4]: Overflow (Quantity) or Overload (Weight)
 > OnOverflow(this) or OnOverload(this);
 ```
+  
 **Quantity** and **Weight** variation impact [Priority-Process's foreground and background](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-%28CORE%29/#natural-division-morphic-42).  
+  
 ```ruby
 > Quantity ⇒ Middleware/Software.   
 > Weight ⇒ Hardware/Middleware.
@@ -238,14 +250,14 @@ Tool Set (24)
   │    ├─ Support
   │    └─ Vector
   └─ Input
-       ├─ Séduire 
-       │    ├─ Attraction
+       ├─ Attraction
        │    └─ Run-Away
        │         └─ Vector
-       └─ Dégouter
-            ├─ Répulsion 
-            └─ Run-Away
-                 └─ Vector
+       ├─ Repulsion
+       │    └─ Run-Away
+       │         └─ Vector
+       ├─ {free_slot}
+       └─ {free_slot}
 ```
 
 ```ruby
@@ -265,11 +277,8 @@ If [1]:(Support) {
 } [2] = (A Xor B or A Xand B)
 
 ```
-# Robotics Club
-![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
-
-## Natural division (morphic 42) 
-### Priority-Process
+# Natural division (morphic 42) 
+## Priority-Process
 ```ruby
 A is foreground 
 D is background 
@@ -304,16 +313,7 @@ Weight Division
        
 ```
 > Α:_1x 4 et Ω:11 x 2_
-# _temp_
-### Data In and Out  
-**Transparent** stands for the Real (Physics, Chemistry, Biology) 
-```
-#0:[A/D] Echo
-#1:[B/C] Support
-#2:[C/B] Structure
-#3:[D/A] Vector 
-```
-# _pmet_
+
 ## Switches (22)
 
 <details>
