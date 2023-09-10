@@ -83,7 +83,7 @@ Endo = Exo
 ```
 ## Buffering
 ### Stack Exception 
-```ruby
+```C#
 ExceptionType = {none, overflow, overload}
 
 void OnOverflow(Context c) {
@@ -140,7 +140,7 @@ void Treat(Context c) {
 ### Recursive Process
 _There is always a Delta between two things._  
 
-```ruby
+```C#
 ~ Depends on.
 - Causal.
 Time sequence: [0][1][2]~[3]-[4]
@@ -154,7 +154,8 @@ Phase description:
    #3:[D/A] Vector 
 
 int cnt = Iteration Counter [0 to 4]
-
+```
+```C#
 Context Process(Context c, cnt) {
 
    switch(Context.phase) {
@@ -198,7 +199,6 @@ Context Process(Context c, cnt) {
             Isolate(c);
          else if c.layer.software
             Destroy(c);
-         end if
 
          return(c);
 
