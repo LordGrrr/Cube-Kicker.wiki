@@ -201,6 +201,7 @@ Tool Set (24)
 ### Conditional  
 ```ruby
 cnt = Iteration Counter;
+context = {module}
 
 if [cnt]:(Echo) {
    fn = Filter();
@@ -219,7 +220,17 @@ else if [cnt]:(Association) {
    exeption  = ExeptionType.Association;
 }
 else if {
-    ALARM !!!!!!
+   #if Layer.hardware
+      AutoShutdown({module});
+   #end_if
+
+   #if Layer.middleware
+      Isolate({module});
+   #end_if
+
+   #if Layer.software
+      Destroy({module});
+   #end_if
 }
 
 Continue(A,B);
