@@ -173,7 +173,7 @@ Context Process(Context c, cnt) {
          break;
 
       case PhaseType.Trigger:
-         c = Process(c, cnt+1);
+         // {something}
          break; 
 
       case PhaseType.Vector:
@@ -186,7 +186,7 @@ Context Process(Context c, cnt) {
 
          if !c.assiociation
             phase = PhaseType.Vector; 
-            c = Process({something}, cnt);
+           // c = Process(c, cnt);
          else
             return(c);
          break;
