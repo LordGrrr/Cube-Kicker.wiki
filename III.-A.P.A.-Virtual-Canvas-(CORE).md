@@ -41,7 +41,7 @@ Xand Xand - Xand      Xand Xand - Xor
 **Software to Hardware**
 ```ruby
 (21): Input: 2, Output: 1 > {Sensor} 
-In Between (22):
+Middleware (22):
   (Xand, Xor) into sequence (linking process)
   (Yand, Yor) bind 'n' bound (Middleware) and bonded (Hardware) process. 
 (12): Input: 1, Output 2 > {Motor}  
