@@ -99,10 +99,8 @@ void OnOverload(Context c) {
 void Treat(Context c) {
 
    switch(c.layer) {
-
       case Layer.hardware:
          switch(c.exception) {
-
             case ExceptionType.overload: {case_A}; break;
             case ExceptionType.overflow: {case_B}; break;
             default:
@@ -160,7 +158,6 @@ int cnt = Iteration Counter [0 to 4]
 Context Process(Context c, cnt) {
 
    switch(Context.phase) {
-
       case PhaseType.Impulsion:
          if true
             Context.phase = PhaseType.Support;
