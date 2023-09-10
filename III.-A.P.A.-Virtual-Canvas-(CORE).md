@@ -194,21 +194,21 @@ Tool Set (24)
 ```
 ### Conditional  
 ```ruby
-If [0]:(Echo) {
+if [0]:(Echo) {
    A = Filter
    B = Support
 } [1] = (A Xor B or A Xand B)
-
-If [1]:(Filter) {
+else if [1]:(Filter) {
    A = Filter
    B = null
 } [2] = ???
-
-If [1]:(Support) {
+else if [1]:(Support) {
    A = [-1]
    B = Vector
 } [2] = (A Xor B or A Xand B)
-
+else if {
+    ALARM !!!!!!
+}
 ```
 # Oneway direction
 **It is a causal Reality.**  
