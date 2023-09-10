@@ -166,7 +166,13 @@ Time sequence: [0][1][2]~[3]-[4]
 > Weight ⇒ Hardware/Middleware.
 ```
 ## Coder & Debugger
-Attract and Repulse
+### Attract and Repulse
+```ruby
+Note:
+   Attract & Attract = Attract²
+   Attract & Repulse = Run-away
+   Repulse & Repulse = 180°
+```
 ```ruby
 War-Head Seed (22)
   ├─ Attract 
@@ -175,10 +181,6 @@ War-Head Seed (22)
   └─ Repulse
        ├─ Attract 
        └─ Repulse
-Note:
-   Attract & Attract = Attract²
-   Attract & Repulse = Run-away
-   Repulse & Repulse = 180°
 
 Tool Set (24)
   ├─ Functions
