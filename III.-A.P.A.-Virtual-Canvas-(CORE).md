@@ -187,6 +187,7 @@ Context Process(Context c, cnt) {
             Destroy(c);
          end if
 
+         return(c);
          break;
    }
 }
