@@ -81,7 +81,8 @@ Endo = Exo
 6: {case_F} => {something}
 7: {something_else} => Defined in Context
 ```
-
+## Buffering
+### Stack's World
 ```ruby
 void OnOverflow(Context c) {
    c.exeption = ExeptionType.overflow;
