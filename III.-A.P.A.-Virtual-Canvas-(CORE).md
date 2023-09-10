@@ -200,21 +200,29 @@ Tool Set (24)
 ```
 ### Conditional  
 ```ruby
-if [0]:(Echo) {
-   A = Filter
-   B = Support
-} [1] = (A Xor B or A Xand B)
-else if [1]:(Filter) {
-   A = Filter
-   B = null
-} [2] = ???
-else if [1]:(Support) {
-   A = [-1]
-   B = Vector
-} [2] = (A Xor B or A Xand B)
+cnt = Iteration Counter;
+
+if [cnt]:(Echo) {
+   fn = Filter();
+   exeption = ExeptionType.Echo;
+}
+else if [cnt]:(Filter) {
+   fn = Filter();
+   exeption  = ExeptionType.Filter;
+}
+else if [cnt]:(Support) {
+   fn = StepBack(cnt-1);
+   exeption  = ExeptionType.Backwards;
+}
+else if [cnt]:(Association) {
+   fn = {something}
+   exeption  = ExeptionType.Association;
+}
 else if {
     ALARM !!!!!!
 }
+
+Continue(A,B);
 ```
 # Oneway direction
 **It is a causal Reality.**  
