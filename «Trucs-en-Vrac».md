@@ -14,7 +14,8 @@ Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80)
 _Question:_ _**Pourquoi?**_  
 [[Réponse]](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#inside-physical-world)  
   
-  
+##
+Il existe 10 sortes de personnes. Ceux qui peuvent lire le binaire et les autres.  
 
 ##
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
