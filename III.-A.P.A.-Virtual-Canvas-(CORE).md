@@ -38,6 +38,10 @@ Middleware (22):
 
 ```
 # Géométrie Temporelle
+## Algorithme 
+### Linking and Binding
+![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
+
 ## It's full of Vectors
 ```ruby
 {something}
@@ -66,10 +70,6 @@ Endo <= Exo
 Input: ]+1; -1[
 Endo = Exo  
 ```
-
-## Algorithme 
-### Linking, Binding and Melting
-![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
 
 ## Tempo
 ### Recursive Process
