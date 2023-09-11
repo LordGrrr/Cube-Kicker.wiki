@@ -270,7 +270,7 @@ else if [cnt].phase == PhaseType.Filter) {
 }
 else if [cnt].phase == PhaseType.Support {
    fn = Vector();
-   exception  = ExceptionType.Backwards;
+   exception  = ExceptionType.Buffer;
 }
 else if [cnt].phase == PhaseType.Association {
    fn = {something}
