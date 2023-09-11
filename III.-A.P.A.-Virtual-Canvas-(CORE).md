@@ -261,8 +261,8 @@ cnt = Iteration Counter;
 context = {module}
 
 if [cnt].phase == PhaseType.Echo {
-   fn = Filter();
-   exception = ExceptionType.Echo;
+   fn = Filter({module});
+   exception = ExceptionType.Filter;
 }
 else if [cnt].phase == PhaseType.Filter) {
    fn = Filter();
