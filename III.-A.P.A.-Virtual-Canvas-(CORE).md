@@ -40,13 +40,12 @@ Middleware (22):
 # Géométrie Temporelle
 ## It's full of Vectors
 ```ruby
-{function}
+{something}
 
 1 +> 1 => 1
 1 -> 1 => 0
 Soit il y a quelque chose, soit il n'y a rien. Toujours en plus au minimum...
 ```
-> **Conceptual Reduction (CR)**. 
 
 ```ruby
 Semantic:
