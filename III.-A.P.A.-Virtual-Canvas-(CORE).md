@@ -262,19 +262,19 @@ context = {module}
 
 if [cnt].phase == PhaseType.Echo {
    fn = Filter();
-   exeption = ExeptionType.Echo;
+   exception = ExceptionType.Echo;
 }
 else if [cnt].phase == PhaseType.Filter) {
    fn = Filter();
-   exeption  = ExeptionType.Filter;
+   exception  = ExceptionType.Filter;
 }
 else if [cnt].phase == PhaseType.Support {
    fn = Vector();
-   exeption  = ExeptionType.Backwards;
+   exception  = ExceptionType.Backwards;
 }
 else if [cnt].phase == PhaseType.Association {
    fn = {something}
-   exeption  = ExeptionType.Association;
+   exception  = ExceptionType.Association;
 }
 else if {
    #if Layer.hardware
