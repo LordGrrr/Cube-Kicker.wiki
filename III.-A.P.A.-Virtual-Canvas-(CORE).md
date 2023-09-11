@@ -8,16 +8,6 @@ _Horodatage_
 # Robotics Club
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
-
-```ruby
-{function}
-
-1 +> 1 => 1
-1 -> 1 => 0
-Soit il y a quelque chose, soit il n'y a rien. Toujours en plus au minimum...
-```
-> **Conceptual Reduction (CR)**. 
-
 ## Xand and Xor
 **Hardware to Software**
 
@@ -49,6 +39,15 @@ Middleware (22):
 ```
 # Géométrie Temporelle
 ## It's full of Vectors
+```ruby
+{function}
+
+1 +> 1 => 1
+1 -> 1 => 0
+Soit il y a quelque chose, soit il n'y a rien. Toujours en plus au minimum...
+```
+> **Conceptual Reduction (CR)**. 
+
 ```ruby
 Semantic:
 Endogenous: What comes from within.
