@@ -6,4 +6,4 @@ qui engendre les idées,
 qui nourrissent la pensée,
 …**_
 
-Nexus Zero: Origin (Paula, Federica, Loran)
+Nexus Zero: Origin
