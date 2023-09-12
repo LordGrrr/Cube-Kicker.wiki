@@ -47,7 +47,7 @@ Unité
 
 
 <details>
-<summary>(11)</summary>
+<summary>Seed (11)</summary>
   
 ```
 1# ⚫ ▷ ⚪
@@ -62,7 +62,7 @@ Unité
 </details>
   
 <details>
-<summary>(12)</summary>
+<summary>Seed (12)</summary>
   
 ``` 
 1# ⚫ ▷ ⚪
@@ -85,7 +85,7 @@ Unité
 </details>
   
 <details>
-<summary>(13)</summary>
+<summary>Seed (13)</summary>
   
 ```
 1# ⚫ ▷ ⚪
@@ -124,7 +124,7 @@ Unité
 </details>
   
 <details>
-<summary>(22)</summary>
+<summary>Seed (22)</summary>
   
 ```
 2# ⚫ ▷ ⚪⚫
@@ -167,7 +167,7 @@ Unité
 </details>
   
 <details>
-<summary>(32)</summary>
+<summary>Seed (32)</summary>
   
 ```
 3# ⚫ ▷ ⚪⚪⚪
