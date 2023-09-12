@@ -151,7 +151,7 @@ Phase description:
 int cnt = Iteration Counter [0 to 4]
 ```
 ```C#
-Context Process(Context c, cnt) {
+Context Process(Context c, int cnt) {
 
    switch(Context.phase) {
       case PhaseType.Impulsion:  // implies cnt = 0;
