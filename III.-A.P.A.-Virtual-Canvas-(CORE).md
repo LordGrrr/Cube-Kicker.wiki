@@ -50,16 +50,10 @@ Le (22) des première fois.
 [Escape-Game's binding-wire](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#concept-du-coup-unique)
 
 
-## FirstShot Concept
-A **FirstShot** comes over/inside an already existing **OneShot**.  
-A **FirstShot** awaits a SecondOne, `if-and-only-if` it fits the program.  
+### FirstShot Concept
+**FirstShot** occurs only when a parenthesis is closed.**
   
 > Middleware / Software
-```ruby
-To do 
-```
-
-
 ### Linking and Binding
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
 
