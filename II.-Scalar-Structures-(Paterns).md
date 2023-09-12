@@ -1,12 +1,6 @@
 
 _Model d'agrégation et de stockage dynamique._
-# A XOR and XAND Fields
-
-Xor > Inversion  (ex: Switch or Slider) like Paula-Fede building Xand   
-Xand > parallèle (ex: Slider or Switch) like Fede-Paula building Xor  
-**2 Wires for 2 functions** 
-
-### 
+##
 
 ## Holographic Structures
 ### Black Seed First
