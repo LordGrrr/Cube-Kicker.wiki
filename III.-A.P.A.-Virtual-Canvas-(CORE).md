@@ -42,19 +42,19 @@ Middleware (22):
 > Hardware / Middleware  
   
 **OneShot Open a parenthesis and never close it.**
-### Algorithme   
+### Algorithm (22) of the OneShots   
 ![265223652-86f56935-ad05-4e02-90fc-d3987bb3fe48](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5e2adc60-3ab8-4858-a079-4e8196d525d8)
 ![265223655-fe2e7cc5-761d-42c5-aaf7-45a8724c6032](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/52fc16a3-aace-4e31-b6cf-aefe35c4563f)  
-Le (22) des première fois.  
+ 
 
 [Escape-Game's binding-wire](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#concept-du-coup-unique)
 
 
-### FirstShot Concept
+### Event Capture, FirstShot Concept
 **FirstShot** occurs only when a parenthesis is closed.**
   
 > Middleware / Software
-### Linking and Binding
+### Algorithm Linking and Binding
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
 
 ## It's full of Vectors
