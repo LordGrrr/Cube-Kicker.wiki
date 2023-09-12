@@ -54,7 +54,7 @@ Middleware (22):
 **FirstShot occurs only when a parenthesis is closed.**
   
 > Middleware / Software
-### Algorithm Linking and Binding
+### Algorithm Time-Linking and Contextual-Binding
 ![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
 
 ## It's full of Vectors
