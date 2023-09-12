@@ -12,9 +12,11 @@ Heure (Paris)
 ##
 
 ## Holographic Structures
-### Black Seed First
+## Black implies White and White implies Black  
+⚫⚪
+### Black Seed First [Conventional]
 
-All Geo-structure starts with a Black Seed.
+All Geo-structure starts with a Black Seed. Therefor, a Root
 
 ### Transposition
 These structures can easily been transposed to a circle or a sphere. Therefor an **angular parameter** can be added to it.  
