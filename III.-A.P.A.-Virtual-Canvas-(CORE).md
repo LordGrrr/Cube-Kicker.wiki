@@ -357,6 +357,13 @@ Delta
 
 # Natural division (morphic 42) 
 ## Priority-Process
+```
+White and Black:
+   [A/D] Echo
+   [B/C] Support
+   [C/B] Reconstruction
+   [D/A] Vector 
+```
 ```ruby
 A is foreground 
 D is background 
