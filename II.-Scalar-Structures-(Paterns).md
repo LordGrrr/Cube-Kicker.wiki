@@ -4,7 +4,7 @@ _Model d'agrégation et de stockage dynamique._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:13
+11:15
 mardi 12 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -14,9 +14,8 @@ Heure (Paris)
 ## Holographic Structures
 ## Black implies White and White implies Black  
 ⚫⚪
-### Black Seed First [Conventional]
-
-All Geo-structure starts with a Black Seed. Therefor, a Root
+### Black Seed First 
+All Geo-structures start with a Black Seed as a **conventional statement**.
 
 ### Transposition
 These structures can easily been transposed to a circle or a sphere. Therefor an **angular parameter** can be added to it.  
