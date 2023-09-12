@@ -1,10 +1,7 @@
 ### English & French
 # Modèle d'agrégation et de stockage dynamique  
-**Auteurs:** Laurent **BEYSSON**'s familly 🐺.  
-  
-![Zeitstempel_01](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/94c2bddd-e187-4f65-9225-b38aaa9f12b2)  
-_Horodatage_
-  
+**Auteurs: Laurent BEYSSON**'  
+ 
 # Robotics Club
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
