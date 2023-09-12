@@ -70,7 +70,70 @@ Endo ⇐ Exo
 Input: ]+1; -1[
 Endo = Exo  
 ```
+## Buffering
+```
+1: {case_A} => Melt();
+2: {case_B} => Bind();
+3: {case_C} => Update_Matrices();
+4: {case_D} => Update_Matrices();
+5: {case_E} => Link();
+6: {case_F} => {something}
+7: {something_else} => Defined in Context
+```
 
+### Stack Exception 
+```C#
+ExceptionType = {none, overflow, overload}
+
+void OnOverflow(Context c) {
+   c.exception = ExceptionType.overflow;
+   Treat(c);
+}
+
+void OnOverload(Context c) {
+   c.exception = ExceptionType.overload;
+   Treat(c);
+}
+
+void Treat(Context c) {
+
+   switch(c.layer) {
+      case Layer.hardware:
+         switch(c.exception) {
+            case ExceptionType.overload: {case_A}; break;
+            case ExceptionType.overflow: {case_B}; break;
+            default:
+               {something_else}
+               break;
+         }
+         break;
+
+      case Layer.middleware:
+         switch(c.exception) {
+            case ExceptionType.overload: {case_C}; break;
+            case ExceptionType.overflow: {case_D}; break;
+            default:
+               {something_else}
+               break;
+         }
+         break;
+
+      case Layer.software:
+         switch(c.exception) {
+            case ExceptionType.overload: {case_E};break;
+            case ExceptionType.overflow: {case_F};break;
+            default:
+               {something_else}
+               break;
+         }
+         break;
+
+      default:
+         {something_else}
+         break;
+   }
+}
+```
 ## Tempo
 ### Recursive Process
 _There is always a Delta between two things._  
@@ -154,70 +217,7 @@ Context Process(Context c, cnt) {
 > Quantity ⇒ Middleware/Software.   
 > Weight ⇒ Hardware/Middleware.
 ```
-## Buffering
-```
-1: {case_A} => Melt();
-2: {case_B} => Bind();
-3: {case_C} => Update_Matrices();
-4: {case_D} => Update_Matrices();
-5: {case_E} => Link();
-6: {case_F} => {something}
-7: {something_else} => Defined in Context
-```
 
-### Stack Exception 
-```C#
-ExceptionType = {none, overflow, overload}
-
-void OnOverflow(Context c) {
-   c.exception = ExceptionType.overflow;
-   Treat(c);
-}
-
-void OnOverload(Context c) {
-   c.exception = ExceptionType.overload;
-   Treat(c);
-}
-
-void Treat(Context c) {
-
-   switch(c.layer) {
-      case Layer.hardware:
-         switch(c.exception) {
-            case ExceptionType.overload: {case_A}; break;
-            case ExceptionType.overflow: {case_B}; break;
-            default:
-               {something_else}
-               break;
-         }
-         break;
-
-      case Layer.middleware:
-         switch(c.exception) {
-            case ExceptionType.overload: {case_C}; break;
-            case ExceptionType.overflow: {case_D}; break;
-            default:
-               {something_else}
-               break;
-         }
-         break;
-
-      case Layer.software:
-         switch(c.exception) {
-            case ExceptionType.overload: {case_E};break;
-            case ExceptionType.overflow: {case_F};break;
-            default:
-               {something_else}
-               break;
-         }
-         break;
-
-      default:
-         {something_else}
-         break;
-   }
-}
-```
 
 
 ## Coder & Debugger
