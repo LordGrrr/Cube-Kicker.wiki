@@ -187,7 +187,7 @@ void Treat(Context c) {
             case ExceptionType.overload: {case_A}; break;
             case ExceptionType.overflow: {case_B}; break;
             default:
-               {something}
+               {something_else}
                break;
          }
          break;
@@ -197,7 +197,7 @@ void Treat(Context c) {
             case ExceptionType.overload: {case_C}; break;
             case ExceptionType.overflow: {case_D}; break;
             default:
-               {something}
+               {something_else}
                break;
          }
          break;
@@ -207,13 +207,13 @@ void Treat(Context c) {
             case ExceptionType.overload: {case_E};break;
             case ExceptionType.overflow: {case_F};break;
             default:
-               {something}
+               {something_else}
                break;
          }
          break;
 
       default:
-         {something}
+         {something_else}
          break;
    }
 }
