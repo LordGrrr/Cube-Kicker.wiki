@@ -51,7 +51,7 @@ Middleware (22):
 
 
 ### Event Capture, FirstShot Concept
-**FirstShot** occurs only when a parenthesis is closed.**
+**FirstShot occurs only when a parenthesis is closed.**
   
 > Middleware / Software
 ### Algorithm Linking and Binding
