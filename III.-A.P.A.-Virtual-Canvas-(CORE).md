@@ -46,8 +46,8 @@ Middleware (22):
 ```ruby
 {something}
 
-1 +> 1 => 1
-1 -> 1 => 0
+1 +> 1 ⇒ 1
+1 -> 1 ⇒ 0
 Soit il y a quelque chose, soit il n'y a rien. Toujours en plus au minimum...
 ```
 
@@ -59,13 +59,13 @@ Exogenous: What comes from outside.
 
 ```ruby
 Input: [+1; -1[
-Endo => Exo  
+Endo ⇒ Exo  
 
 Input: [+1; -1]
-Endo <=> Exo  
+Endo ⇔ Exo  
 
 Input: ]+1; -1]
-Endo <= Exo  
+Endo ⇐ Exo  
 
 Input: ]+1; -1[
 Endo = Exo  
