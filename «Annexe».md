@@ -17,7 +17,6 @@ Unité
 ```ruby
 #0:[#0.0.#0.1.#0.2].#1:[#1.0.#1.1.#1.2].#2:[#2.0.#2.1.#2.2]
 {[(#0.#1.#2)(#0.#2.#3)][(#1.#0.#2)(#1.#2.#3)][(#2.#0.#1)(#2.#1.#0)]}
-minimum 1 missing
 ```
 ```ruby
 o Sequence
@@ -74,10 +73,12 @@ o⚪⚫⚪⚫ #3a
        ├─ o⚫⚪⚪⚫
        └─ o⚪⚫⚫⚪
 ```
+![david](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/2975eb79-6058-4b60-a704-b780c4c44c19)
+
 </details>  
   
 
-![david](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/2975eb79-6058-4b60-a704-b780c4c44c19)
+
 
 # Les Configuration Polarisées
 > **Polarized Configurations**
