@@ -4,8 +4,8 @@ _Model d'agrégation et de stockage dynamique._
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:15
-mardi 12 septembre 2023 (UTC+2)
+09:24
+mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 
