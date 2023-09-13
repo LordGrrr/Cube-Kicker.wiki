@@ -73,7 +73,7 @@ The A.P.A. is the interface between the Human, the computer and the Physics. It 
   
 **The player builds his course manually and learns how to manage his A.P.A. (meaming red-wire building)**
   
-The A.P.A. Deals with the seed **22**:
+The A.P.A. Deals with the [seed](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#black-seed-first) **22**:
 ```
 2 + 2 = 2 * 2 = 2! + 2! = 2² = 4
 
