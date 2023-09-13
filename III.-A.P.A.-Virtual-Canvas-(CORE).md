@@ -1,6 +1,7 @@
-### English & French
+### 🇺🇸  & 🇫🇷 
+**Auteurs: Laurent BEYSSON**
 # Modèle d'agrégation et de stockage dynamique  
-**Auteurs: Laurent BEYSSON**'  
+
  
 # Robotics Club
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
@@ -59,17 +60,18 @@ Middleware (22):
 
 ## It's full of Vectors
 ```ruby
+Semantic:
+Endogenous: What comes from within.
+Exogenous: What comes from outside.
+```
+
+
+```ruby
 {something}
 
 1 +> 1 ⇒ 1
 1 -> 1 ⇒ 0
 Soit il y a quelque chose, soit il n'y a rien. Toujours en plus au minimum...
-```
-
-```ruby
-Semantic:
-Endogenous: What comes from within.
-Exogenous: What comes from outside.
 ```
 
 ```ruby
@@ -469,9 +471,9 @@ Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4: [_]>[.]>[o]>[x]>  Ite 4
 After 64 Iterations, all slots are fed and the matrice can be read every n iteration steps.
 
 # Random Exemples
-
+🇫🇷: Une **Logique** ça se suit. Elle est donc issue d'un **Cheminement** qui lui, à lieu dans un **Contexte**.  
+🇺🇸: **Logic** follows. It therefore comes from a **Pathway** which takes place in a **Context**.
 ## Géométrie Relationnelle et Spatiale
-
 ### StarGate
 ```ruby
 #0 Zéro:..0 - Point Nodal.
