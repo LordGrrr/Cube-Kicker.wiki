@@ -161,10 +161,10 @@ Time sequence: [0][1][2]~[3]-[4]
 PhaseType = {Echo, Support, Trigger, Reconstruction, Buffering,  Vector}
 
 Phase description:
-   #0:[A/D] Echo
+   #0:[A/D] Impulse / Echo
    #1:[B/C] Support
    #2:[C/B] Reconstruction
-   #3:[D/A] Vector 
+   #3:[D/A] Vector / Impulse
 
 int cnt = Iteration Counter [0 to 4]
 ```
@@ -172,7 +172,7 @@ int cnt = Iteration Counter [0 to 4]
 Context Process(Context c, int cnt) {
 
    switch(Context.phase) {
-      case PhaseType.Impulsion:  // implies cnt = 0;
+      case PhaseType.Impulsion: 
          if (c.association)
             Context.phase = PhaseType.Support;
          else
@@ -181,7 +181,7 @@ Context Process(Context c, int cnt) {
          c = Process(c, 1);
          break;
 
-      case PhaseType.Support:   // implies cnt = 1 ou 3;
+      case PhaseType.Support:  
          c.phase = PhaseType.Buffer;
          c = Process(c, -1);
          c.phase = PhaseType.Trigger;
@@ -193,7 +193,7 @@ Context Process(Context c, int cnt) {
             c = Process(c, 2)
          break;
 
-      case PhaseType.Trigger: //
+      case PhaseType.Trigger:
          {something}
          break; 
 
