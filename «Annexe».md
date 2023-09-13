@@ -47,6 +47,7 @@ o⚪⚫⚫⚫ #3a
        ├─ o⚫⚫⚪⚫
        └─ o⚫⚫⚫⚪
 ```
+![david](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/2975eb79-6058-4b60-a704-b780c4c44c19)
 
 </details>
 <details>
