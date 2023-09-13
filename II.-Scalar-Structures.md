@@ -252,6 +252,9 @@ Unité
 
 ![Mire_Optique](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ba77bd33-0f0b-46f6-8c68-096b80d1257d)
 
+## Nexus minimal
+![triangle_cercle drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/242ff4a7-8f3d-4df2-881c-cff79db1f2cc)
+
 ## A.P.A.
 ```
 Stream Root
