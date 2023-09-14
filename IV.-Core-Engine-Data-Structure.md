@@ -24,7 +24,7 @@ No unpredictable configurations possible.
 > Also that Order as a immanent character property and Chaos a transcendent one.  
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip.
 
-
+### Système d'auto-gestion dynamique, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux
 La notion de **contrôle** est ici à proscrire, ainsi que la notion de **régulation**.  
 Régulations et contrôle faisant partie du processus d'auto-gestion.
 ##
