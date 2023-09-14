@@ -126,7 +126,7 @@ Seed
 
 
 ## Inspiration
-* [Mister Jean-Pierre PETIT ladies and gentlemen](https://www.jp-petit.org/)
+* [Jean-Pierre PETIT](https://www.jp-petit.org/)
 * [Maksaens Denis](https://www.maksaens-denis.com/) [`Prime monitor`](https://www.google.com/search?q=haiti+actualit%C3%A9&tbm=isch)
 * [Blowfactory](https://blowfactory.com)
 * [www.inter-zone.org](https://www.inter-zone.org/)
