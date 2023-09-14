@@ -26,6 +26,15 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 
 # The Strips
 > **Les Rubans**
+La notion de **contrôle** est ici à proscrire, ainsi que la notion de **régulation**.  
+Régulations et contrôle faisant partie du processus d'auto-gestion.
+##
+``` 
+Zone de Chaos   ⇒    Zone de Régulation (point pivot)     ⇔     Zone de Contrôle       ⇒     Feedback
+(imprédictible) ⇒ (échange run-away magnétisme & gravité) ⇔ (temporisation, stratégie) ⇒   (moyen d'action)
+  (Hardware)    ⇒            (Middleware)                 ⇔       (Softawre)           ⇒ (Middleware/Hardware) 
+```
+##
 ## **Contexte topologique séquentiel:**
 * **(** AB **)** ligne droite, contexte linéaire.
 * **]** AB **[** segment **ouvert** in/out, début/fin
