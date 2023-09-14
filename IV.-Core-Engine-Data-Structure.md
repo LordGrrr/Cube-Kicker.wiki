@@ -24,8 +24,7 @@ No unpredictable configurations possible.
 > Also that Order as a immanent character property and Chaos a transcendent one.  
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip.
 
-# The Strips
-> **Les Rubans**
+
 La notion de **contrôle** est ici à proscrire, ainsi que la notion de **régulation**.  
 Régulations et contrôle faisant partie du processus d'auto-gestion.
 ##
@@ -34,6 +33,10 @@ Zone de Chaos   ⇒    Zone de Régulation (point pivot)     ⇔     Zone de Con
 (imprédictible) ⇒ (échange run-away magnétisme & gravité) ⇔ (temporisation, stratégie) ⇒   (moyen d'action)
   (Hardware)    ⇒            (Middleware)                 ⇔       (Softawre)           ⇒ (Middleware/Hardware) 
 ```
+# The Strips
+> **Les Rubans**  
+  
+
 ##
 ## **Contexte topologique séquentiel:**
 * **(** AB **)** ligne droite, contexte linéaire.
