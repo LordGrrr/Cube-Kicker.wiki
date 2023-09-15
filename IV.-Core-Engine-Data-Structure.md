@@ -72,17 +72,13 @@ Datagram
          │     └─── d = <float> [-1.0f, +1.0f]
          └─── data <virtual> /* INPUT */
                ├─── a 
-               │    ├── <Datagram.uid>
-               │    └── data channel
+               │    └── <Datagram.uid>
                ├─── b
-               │    ├── <Datagram.uid>
-               │    └── data channel
+               │    └── <Datagram.uid>
                ├─── c
-               │    ├── <Datagram.uid>
-               │    └── data channel
+               │    └── <Datagram.uid>
                └─── d
-                    ├── <Datagram.uid>
-                    └── data channel
+                    └── <Datagram.uid>
 ```
 ## Real-State
 > **État Réel du Système**
