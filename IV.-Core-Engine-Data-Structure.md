@@ -4,6 +4,7 @@ Last update:
 02:04
 vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
+```
 _**“Consciousness is an interface for the Universe because it comes from the Universe”**_
   
 > Without [randomness](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#le-hasard), there is no life.
