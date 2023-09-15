@@ -1,5 +1,5 @@
 ### _Draft Page_
-_**“Consciousness is an interface for the Universe because it originated from the Universe.”**_
+_**“Consciousness is an interface for the Universe because it comes from the Universe”**_
   
 > Without [randomness](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#le-hasard), there is no life.
  
@@ -12,11 +12,13 @@ The **security** status of **critical systems** is the **fastest** thing we need
 > [Safety on Critical Systems](https://en.wikipedia.org/wiki/Life-critical_system)  
 
 
-## Murphy's principle
-### User side
-No manipulation error possible.
-### Designer side
+### Murphy's principle
+**User side**  
+No manipulation error possible.  
+  
+**Designer side**  
 No unpredictable configurations possible.
+  
 ## Turing Strip
 [Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
 ### Ordination from Random, Order from Chaos
@@ -24,16 +26,10 @@ No unpredictable configurations possible.
 > Also that Order as a immanent character property and Chaos a transcendent one.  
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip.
 
-# The Strips
-> **Les Rubans**  
-  
+# Cube-Kicker
 ### Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location  
-The notion of **control** should be prohibited here, as well as the notion of **regulation**.
-Regulation and control as part of the self-management process.
   
 ### Système d'auto-gestion dynamique, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux
-La notion de **contrôle** est ici à proscrire, ainsi que la notion de **régulation**.  
-Régulations et contrôle faisant partie du processus d'auto-gestion.
 
 
 ##
@@ -44,9 +40,15 @@ Régulations et contrôle faisant partie du processus d'auto-gestion.
 ```
 
   
+## Protocol
+### Club Spirit
+**Chaos** is the **Playground.**  
+**Control** is given to the owner towards **feedback** as well as rules and decisions.  
+**Exchanges** with **Regulation Zones** by request.  
+
 
 ##
-## **Contexte topologique séquentiel:**
+## Stream Input [-1; +1]
 * **(** AB **)** ligne droite, contexte linéaire.
 * **]** AB **[** segment **ouvert** in/out, début/fin
 * **[** AB **[** segment **ouvert** out, fin.
