@@ -71,6 +71,9 @@ Stream
 ```
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/592f1200-9173-4510-9437-90c3f193a827)
 
+By the Sample's branch, Association process can be perform by inference.
+![1024px-Fraunhofer_lines svg_](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/0266e054-6e8b-4392-873c-14e8248218d4)
+
 ```
 Datagram
    ├─── uid: <uniqueID>
