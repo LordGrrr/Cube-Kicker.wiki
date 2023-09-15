@@ -65,7 +65,7 @@ Streams carry input signals toward the output. A Partial Persistence (sample) be
 ```
 Stream
   ├─── uid: uint
-  ├─── data: Datagram
+  ├─── input: Datagram
   ├─── Samples: Datagram[]
   └─── Vectors: Datagram[]
 ```
