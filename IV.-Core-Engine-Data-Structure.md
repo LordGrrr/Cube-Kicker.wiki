@@ -63,6 +63,7 @@ Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/Lo
 ```
 Datagram
    ├─── uid: <uniqueID>
+   ├─── omega: <Timestamp>
    ├─── Stream ID: <Stream.uid>
    └─── Data
          ├─── Channels: /* OUPTUT */
