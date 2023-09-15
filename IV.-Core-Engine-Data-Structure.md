@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-02:04
+14:09
 vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -54,21 +54,6 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 ##
 ## Architecture 
 ![Cube-kicker layers drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/e25a71ff-6cee-467f-ada6-c5cc7a1634bc)
-
-##
-## Stream Input [-1; +1]
-* **(** AB **)** ligne droite, contexte linéaire.
-* **]** AB **[** segment **ouvert** in/out, début/fin
-* **[** AB **[** segment **ouvert** out, fin.
-* **]** AB **]** segment **ouvert** in, début.
-* **[** AB **]** segment **fermé** in/out, début/fin.
-
-### [AB] "_Mettre la charrue avant les bœufs_"
-_**Sous-entendu, les bœufs ne voient pas ou ils vont.**_
-  
-Efficient dans le cas [AB] segment **fermé** in/out, début/fin. Cas de figure dit linéaire. _**Attention à la graine 22 car pas d'insert possible.**_
-
-Configuration implicite lors d'un engagement improvisé. Il convient donc d'envoyé **l'espace de déblocage** (alias libre arbitre) avant si possible (c'est là que la notion d'entrainement est importante), ou dès que possible après l'engagement. 
 
 ## Main Strip and Secondary Branch
 
