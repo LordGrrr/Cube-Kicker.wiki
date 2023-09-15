@@ -164,8 +164,8 @@ PhaseType = {Echo, Support, Trigger, Reconstruction, Buffering,  Vector}
 
 Phase description:
    #0:[A/D] Impulse / Echo
-   #1:[B/C] Support
-   #2:[C/B] Reconstruction
+   #1:[B/C] Support / Reconstruction
+   #2:[C/B] Reconstruction / Support 
    #3:[D/A] Vector / Impulse
 
 int cnt = Iteration Counter [0 to 4]
