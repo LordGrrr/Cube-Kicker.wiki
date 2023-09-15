@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-16:06
+16:08
 vendredi 15 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -59,6 +59,18 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#la-cha%C3%AEne-de-bit-%C4%81-q)).
 # Datagram
 > **Streamed Datagram**
+## Streams
+Streams carry input signals toward the output. A Partial Persistence belong to the Stream.
+
+```
+Stream
+  ├─── uid: <uint>
+  ├─── data: <Datagram>
+  ├─── Buffer: <Timestamp, Datagram[]>
+  └─── Vectors: <Timestamp, Datagram[]>
+```
+![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/592f1200-9173-4510-9437-90c3f193a827)
+
 ```
 Datagram
    ├─── uid: <uniqueID>
@@ -86,17 +98,6 @@ Datagram
 > **État Réel du Système**
 
 The set of all Datagrams represent the Current state of the System.
-## Streams
-Streams carry input signals toward the output. A Partial Persistence belong to the Stream.
-
-```
-Stream
-  ├─── uid: <uint>
-  ├─── data: <Datagram>
-  ├─── Buffer: <Timestamp, Datagram[]>
-  └─── Vectors: <Timestamp, Datagram[]>
-```
-![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/592f1200-9173-4510-9437-90c3f193a827)
 
 
 ## Blocks
