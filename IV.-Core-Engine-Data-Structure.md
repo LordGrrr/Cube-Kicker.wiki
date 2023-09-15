@@ -64,21 +64,23 @@ Datagram
    ├─── uid: <uniqueID>
    ├─── omega: <Timestamp>
    ├─── Stream ID: <Stream.uid>
+   ├─── Input: <float> [-1.0f, +1.0f]
    └─── Data
          ├─── Channels: /* OUPTUT */
          │     ├─── a = <float> [-1.0f, +1.0f]
          │     ├─── b = <float> [-1.0f, +1.0f]
          │     ├─── c = <float> [-1.0f, +1.0f]
          │     └─── d = <float> [-1.0f, +1.0f]
-         └─── data <virtual> /* INPUT */
-               ├─── a 
+         └─── Buffers:
+               ├─── a : Stack
                │    └── <Datagram.uid>
-               ├─── b
+               ├─── b : Stack
                │    └── <Datagram.uid>
-               ├─── c
+               ├─── c : Sample
                │    └── <Datagram.uid>
-               └─── d
+               └─── d : Sample
                     └── <Datagram.uid>
+
 ```
 ## Real-State
 > **État Réel du Système**
@@ -91,7 +93,8 @@ Streams carry input signals toward the output. A Partial Persistence belong to t
 Stream
   ├─── uid: <uint>
   ├─── data: <Datagram>
-  └─── Buffer: <Timestamp, Datagram[]>
+  ├─── Buffer: <Timestamp, Datagram[]>
+  └─── Vectors: <Timestamp, Datagram[]>
 ```
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/592f1200-9173-4510-9437-90c3f193a827)
 
