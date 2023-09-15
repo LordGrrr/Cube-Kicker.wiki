@@ -35,8 +35,7 @@ Middleware (22):
 (12): Input: 1, Output 2 > {Motor}  
 
 ```
-# Géométrie Temporelle
-
+# Algorithme et Architecture
 ## Oneway direction
 **It is a causal Reality.**  
 ### Main Carrier, OneShot Concept
@@ -44,7 +43,7 @@ Middleware (22):
   
 **OneShot Open a parenthesis and never close it.**
 ### Algorithm (22) of the OneShots   
-![265223652-86f56935-ad05-4e02-90fc-d3987bb3fe48](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5e2adc60-3ab8-4858-a079-4e8196d525d8)
+![265223652-86f56935-ad05-4e02-90fc-d3987bb3fe48](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5e2adc60-3ab8-4858-a079-4e8196d525d8)  
 ![265223655-fe2e7cc5-761d-42c5-aaf7-45a8724c6032](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/52fc16a3-aace-4e31-b6cf-aefe35c4563f)  
  
 
@@ -56,7 +55,8 @@ Middleware (22):
   
 > Middleware / Software
 ### Algorithm Time-Linking and Contextual-Binding
-![algo](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8afe42ed-d55b-4905-b16d-042c05f6f0f3)  
+![Cube-Kicker_ algo drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/839eaecb-6825-482b-bd51-789c3920c422)
+ 
 
 ## It's full of Vectors
 ```ruby
