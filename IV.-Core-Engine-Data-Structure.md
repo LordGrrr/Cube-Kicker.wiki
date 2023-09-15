@@ -58,7 +58,7 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 ## Main Strip and Secondary Branch
 
 Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#la-cha%C3%AEne-de-bit-%C4%81-q)).
-# Datagramme d'un Flux
+# Datagram
 > **Streamed Datagram**
 ```
 Datagram
