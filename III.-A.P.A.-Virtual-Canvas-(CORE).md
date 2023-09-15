@@ -26,14 +26,7 @@ Xand Xand - Xand      Xand Xand - Xor
 ```
 
 ## Yand and Yor _(to do)_
-**Software to Hardware**
-```ruby
-(21): Input: 2, Output: 1 > {Sensor} 
-Middleware (22):
-  (Xand, Xor) into sequence (Software)
-  (Yand, Yor) bind 'n' bound (Middleware) and bonded (Hardware) process. 
-(12): Input: 1, Output 2 > {Motor}  
-```
+
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/3bfcabfa-f00a-4a8c-96cf-29c5a83e0efe)
 
 
