@@ -71,204 +71,18 @@ Stream
 ```
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/592f1200-9173-4510-9437-90c3f193a827)
 
-By the Sample's branch, Association process can be perform by inference.
+By the Sample's branch, Association process can be perform by inference.  
 ![1024px-Fraunhofer_lines svg_](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/0266e054-6e8b-4392-873c-14e8248218d4)
 
-```
-Datagram
-   ├─── uid: <uniqueID>
-   ├─── omega: <Timestamp>
-   ├─── Stream ID: <Stream.uid>
-   ├─── Input: <float> [-1.0f, +1.0f]
-   └─── Data
-         ├─── Output_Channels:
-         │     ├─── a = <float> [-1.0f, +1.0f]
-         │     ├─── b = <float> [-1.0f, +1.0f]
-         │     ├─── c = <float> [-1.0f, +1.0f]
-         │     └─── d = <float> [-1.0f, +1.0f]
-         └─── Buffers:
-               ├─── a : Stack
-               │    └── <Datagram.uid>
-               ├─── b : Stack
-               │    └── <Datagram.uid>
-               ├─── c : Sample
-               │    └── <Datagram.uid>
-               └─── d : Sample
-                    └── <Datagram.uid>
-
-```
-## Real-State
-> **État Réel du Système**
-
-The set of all Datagrams represent the Current state of the System.
-
-
-## Blocks
-> **Les Blocs**
-
-* Blocks contain Fields.
-* Blocks Simulate Space with the Kinetic Layer
-
-```
-Block
-   ├─── uid: <uint>
-   ├─── Data: <Datagram>
-   └─── Fields: <Field[]>
-```
-
-
-## Fields
-> **Les Champs**
-### Processing Cell
-**[+] Field** Processing Cell, 1D, 2D or 3D 
-* **Fields** take Vectors as **Input** and distribute them on neighbors as **Output**.
-* Each **Field Cell** manage it's own **Space**. Meaning it holds the positions of the **Vectors** and its **sub-Fields**.
-> **Semantic:** **Fields** are the **Context** when dealing with the Vectors.
-```
-Field
-   ├─── uid: <uint>
-   ├─── Data: <Datagram>
-   ├─── Kinetics: <Kinetic[]>
-   └─── Particles: <particle[]>
-```
-## Kinetics
-> La couche Kinetique.
-  
-The Kinetic Layer is the Resultant of all the Particles submitted to a Field.
-### Vectors
-**(+) Vector** is a **Momentum** in a **Field**
-* Vectors describe a Momentum with a **Acceleration** parameter .
-```
-Physics
-   ├─── uid: <uint>
-   ├───  Data: <Datagram>
-   ├─── Position
-   │      └─── Stack: <timeStamp, Vector3[]>
-   └─── Acceleration
-         └─── Stack: <timeStamp, Vector3[]>
-```
-```
-Kinetic
-   ├─── uid: <uint>
-   ├─── Data: <Datagram>
-   ├─── Polarized Config
-   └─── Physics
-```
-## Particle
-_a predetermined destiny_
-  
-A Particle born from a Stream and goes towards another.
-```
-Particle
-   ├─── uid: <uint>
-   ├─── Data: <Datagram>
-   └─── Polarité: <polarity>
-```
-## Stream Operators
-> **Opérateurs de Flux**
-  
-```
-Operator
-  ├─── Commutative
-  │       └─ A + B = B + A
-  └─── non-Commutative
-          ├─ A - B != B - A
-          └─ A / B != B / A
-
-```
-
-## Buffers
-> **Tampons**
-  
-Buffers serve as a Vector Space for Streams. They store and manage Blocks Field.
-  
-Soit **A** et **B**, deux ensembles d'**Espaces Blocks-Field**.
-
-Les Espaces A et B peuvent se rapprocher dans le **Temps** (Synchronicité).
-
-## Booleans
-> **Opérateurs Booléens**
-  
-Boolean Operators are:
-*  **union A ∪ B**
-*  **inter A ∩ B** 
-* **difference (A ∪ B) − (A ∩ B)**
-
-```ruby
-float intersectSDF(float distA, float distB) {
-    return max(distA, distB);
-}
-
-float unionSDF(float distA, float distB) {
-    return min(distA, distB);
-}
-
-float differenceSDF(float distA, float distB) {
-    return max(distA, -distB);
-}
-```
-##
-### Transversale
-Dans l'**Inter** des **Signaux** d'**Éntrées** et de **Sortie**, émerge la **Particule**.
-
-***
-(EN)
-***
-# Domaine
-## Field
-
-
-
-***
-(Fr)
-***
 
 
 
 ***
 # Easing functions
 [![The-set-of-Penners-easing-functions](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/17ee7ef0-d196-476e-8ef0-e41c26886677)](https://easings.net/)
-***
-# Carrier Wave
-## 22, the Carrier Wave
-* (x, y)
-* Functions f(x) and g(x)
-* y = ( ( f(x) + f(-x) ), ( g(x) + g(-x) ) )
-## 21-12, the Fitting Function
-* (x, y)
-* (x, f(x) + f(-x) ) _// polarized (180°)_
-
-### Formula:
-n = [-8, ..., 8] in Natural
-  
-a = amplitude and q = frequency
-* f(x) = 2^n/(xn)!
-* g(x) = 2^n/(-xn)!
-* h(x) = 1/(xn)!
-* i(x) = 1/(-xn)!
-* **_Stream: A(x) = sin(x.q1)*a_**
-* **_Stream: B(x) = cos(x.q2)*a_**
-* r1 = f(x) + g(x) + A(x)
-* r2 = h(x) + i(x) + B(x)
-* * Resultant is  r = r1 - r2
-###
-
-[![grapho](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/de294e2a-084a-4b9c-9be2-070e7f27528e)](https://www.desmos.com/calculator/xds75orkdp)
 
 
-### Géométrie Relationnelle et Spatiale
-* **Zéro:** 0 - Point Nodal.
-* **Un:** +1 - Premier cercle, Triangle.
-* **Deux:** +2 - Second cercle, Carré
-* **Trois:** +3 - Troisième cercle, l'Espace.
-> [**Modèle des épicycles**](https://www.google.com/search?q=spirograph&tbm=isch&ved=2ahUKEwjh6rCy-8r_AhUMmicCHSOWBeEQ2-cCegQIABAA&oq=spirograph&gs_lcp=CgNpbWcQAzIHCAAQigUQQzIFCAAQgAQyBwgAEIoFEEMyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEOgQIIxAnUKELWNwVYLMcaAFwAHgAgAE_iAFzkgEBMpgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=Zf-NZKGkJYy0nsEPo6yWiA4&bih=967&biw=1242&hl=fr).
 
-### Géométrie Dimensionnelle Spatio-Temporelle
-* **Zéro:** Origin - Référenciel -, Time-Stamp.
-* **Un:** 1D - Axe (Invariant), segment (Vecteur), **fil temporel**.
-* **Deux:** 2D - Plan.
-* **Trois**: 3D - Volume.
-***
 ## Syntaxe
 * **Force:**
 * Attire [+]
@@ -283,20 +97,5 @@ a = amplitude and q = frequency
 * Associer (##)
 * Dissocier )##(
 * **Passe:** 
-* Catalyser <o>
-* Inhiber >o<
-
-
-### Pair Level 
-* **
-Table des vecteurs.
-* ID
-* 
-* **[(+)] Density Field**
-
-***
-**Look and Say:**
-* 11 > 21 > 12 11 > 11 12 21 > 31 **22** 11 > 13 11 **22** 21 > 11 13 21 32 11 > 31 13 12 11 13 12 21
-* 22 > 22 > 22 > 22 > 22 > 22 > 22 > 22
-* 33 > 23 > 12 13 > 11 12 11 13 > 31 12 31 13 > 13 21 12 13 21 13 > 11 13 12 21 12 11 13 12 21 13
-* 44 > 24 > 12 14 > 11 12 11 14 > 31 12 31 14 > 13 21 12 13 21 14 > 11 13 12 21 12 11 13 12 21 14
+* Catalyser >>
+* Inhiber ><
