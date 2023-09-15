@@ -33,8 +33,10 @@ Middleware (22):
   (Xand, Xor) into sequence (Software)
   (Yand, Yor) bind 'n' bound (Middleware) and bonded (Hardware) process. 
 (12): Input: 1, Output 2 > {Motor}  
-
 ```
+![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/3bfcabfa-f00a-4a8c-96cf-29c5a83e0efe)
+
+
 # Algorithme et Architecture
 ## Oneway direction
 **It is a causal Reality.**  
@@ -54,7 +56,7 @@ Middleware (22):
 **FirstShot occurs only when a parenthesis is closed.**
   
 > Middleware / Software
-### Algorithm Time-Linking and Contextual-Binding
+### Algorithm Time-Linking
 ![Cube-Kicker_ algo drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/839eaecb-6825-482b-bd51-789c3920c422)
  
 
