@@ -60,14 +60,14 @@ Overall, there is only one Strip Growing (cf. [BlockChain](https://github.com/Lo
 # Datagram
 > **Streamed Datagram**
 ## Streams
-Streams carry input signals toward the output. A Partial Persistence belong to the Stream.
+Streams carry input signals toward the output. A Partial Persistence (sample) belong to the Stream.
 
 ```
 Stream
   ├─── uid: <uint>
   ├─── data: <Datagram>
-  ├─── Buffer: <Timestamp, Datagram[]>
-  └─── Vectors: <Timestamp, Datagram[]>
+  ├─── Samples: <Datagram[]>
+  └─── Vectors: <Datagram[]>
 ```
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/592f1200-9173-4510-9437-90c3f193a827)
 
@@ -78,7 +78,7 @@ Datagram
    ├─── Stream ID: <Stream.uid>
    ├─── Input: <float> [-1.0f, +1.0f]
    └─── Data
-         ├─── Channels: /* OUPTUT */
+         ├─── Output_Channels:
          │     ├─── a = <float> [-1.0f, +1.0f]
          │     ├─── b = <float> [-1.0f, +1.0f]
          │     ├─── c = <float> [-1.0f, +1.0f]
