@@ -9,7 +9,7 @@ _**“Consciousness is an interface for the Universe because it comes from the U
   
 > Without [randomness](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#le-hasard), there is no life.
  
-# Murphy before Turing
+# Murphy's Principle  
 ## Security First!  
 
 The **security** status of **critical systems** is the **fastest** thing we need to humanly **READ** on any Critical-System before knowing where to humanly **WRITE** to react.  
@@ -17,20 +17,19 @@ The **security** status of **critical systems** is the **fastest** thing we need
 [Edward A. Murphy Jr (1916-1990)](https://en.wikipedia.org/wiki/Edward_A._Murphy_Jr)  
 > [Safety on Critical Systems](https://en.wikipedia.org/wiki/Life-critical_system)  
 
-
-### Murphy's principle
 **User side**  
 No manipulation error possible.  
   
 **Designer side**  
 No unpredictable configurations possible.
   
-## Turing Strip
+# Turing Strip
 [Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
-### Ordination from Random, Order from Chaos
-> Let us consider the ordination part from the Order and the unpredictable part from Chaos.   
-> Also that Order as a immanent character property and Chaos a transcendent one.  
-Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip.
+## Ordination from Random, Order from Chaos
+### Let us consider the ordination part from the Order and the unpredictable part from Chaos.   
+Also that Order as a immanent character property and Chaos a transcendent one.    
+  
+Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip. A Time sequence occurs.
 
 # Cube-Kicker Engine
 ### Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location  
