@@ -32,7 +32,7 @@ No unpredictable configurations possible.
 > Also that Order as a immanent character property and Chaos a transcendent one.  
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip.
 
-# Cube-Kicker
+# Cube-Kicker Engine
 ### Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location  
   
 ### Système d'auto-gestion dynamique, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux
@@ -51,7 +51,9 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 **Chaos** is the **Playground.**  
 **Control** is given to the owner towards **feedback** as well as rules and decisions.  
 **Exchanges** with **Regulation Zones** by request.  
-
+##
+## Architecture 
+![Cube-kicker layers drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/e25a71ff-6cee-467f-ada6-c5cc7a1634bc)
 
 ##
 ## Stream Input [-1; +1]
