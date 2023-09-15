@@ -79,7 +79,7 @@ Datagram
   ├─── uid: uint
   ├─── Timestamp: time
   └─── Input:
-         ├─── delta: uint
+         ├─── delta: <float>[-1; +1]
          └─── value: <float>[-1; +1]
 ```
 
