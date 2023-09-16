@@ -1,6 +1,6 @@
 ### 🇺🇸  & 🇫🇷 
 **Auteurs: Laurent BEYSSON**
-# Modèle d'agrégation et de stockage dynamique  
+# Modèle d'agrégation et de stockage dynamique digital 
 
  
 # Robotics Club
