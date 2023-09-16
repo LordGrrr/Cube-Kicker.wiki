@@ -25,19 +25,28 @@ Xand Xor  - Xor       Xand Xor  - Xand
 Xand Xand - Xand      Xand Xand - Xor
 ```
 
-## Yand and Yor _(to do)_
-
+## Yand ≠ Yor
+### Yand is a Vectors list attached to its Sample.
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/3bfcabfa-f00a-4a8c-96cf-29c5a83e0efe)
 
+**Association can be done by Vector matching as well as by inference.**  
+Related to Fourier series.
+### Yor, Navigation A path or B path
+Yor is for pathway rooting  
+  
+![rooting Yor drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/53eae767-468e-4988-a8cd-7cca2cabfe43)
 
-# Algorithme et Architecture
-## Oneway direction
+
+
+# The Two Algorithms
+## Both are Oneway direction
 **It is a causal Reality.**  
-### Main Carrier, OneShot Concept
+
+### Algo #1: Main Carrier detector, OneShot Concept
 > Hardware / Middleware  
   
 **OneShot Open a parenthesis and never close it.**
-### Algorithm (22) of the OneShots   
+### Algorithm (12)on(22): the OneShots that never stop  
 ![265223652-86f56935-ad05-4e02-90fc-d3987bb3fe48](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5e2adc60-3ab8-4858-a079-4e8196d525d8)  
 ![265223655-fe2e7cc5-761d-42c5-aaf7-45a8724c6032](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/52fc16a3-aace-4e31-b6cf-aefe35c4563f)  
  
@@ -45,7 +54,7 @@ Xand Xand - Xand      Xand Xand - Xor
 [Escape-Game's binding-wire](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#concept-du-coup-unique)
 
 
-### Event Capture, FirstShot Concept
+### Algo #2: Event Capture, FirstShot Concept
 **FirstShot occurs only when a parenthesis is closed.**
   
 > Middleware / Software
