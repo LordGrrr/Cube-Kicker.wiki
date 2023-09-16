@@ -69,7 +69,8 @@ Stream
   ├─── Samples: Datagram[]
   └─── Vectors: Datagram[]
 ```
-![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/592f1200-9173-4510-9437-90c3f193a827)
+![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b8f49100-1637-41bb-8deb-5194d3245c26)
+
 
 By the Sample's branch, Association process can be perform by inference.  
   
