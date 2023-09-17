@@ -67,7 +67,9 @@ La proprioception (formé de proprio-, tiré du latin proprius, « propre », et
 ***
 ### Principe (fr) [DIDACTIQUE]
 Cause première active. Connaissance, recherche des principes (métaphysique, philosophie).
-
+***
+Métaphysique [PHYLOSOPHIE]
+Ce qui "dépasse" la physique, ce qui l'englobe. Comme par exemple l'esprit.
 ***
 ### Pédagogie (fr) [DIDACTIQUE]
 Ensemble de méthodes de transmission valables de 7 à 77 ans.
