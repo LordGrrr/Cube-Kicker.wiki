@@ -79,8 +79,9 @@ By the Sample's branch, Association process can be perform by inference.
 ```
 Datagram
   ├─── uid: uint
+  ├─── streamUid: uint
   ├─── Timestamp: time
-  └─── Input: <float>[-1; +1]
+  └─── Input: <normalizeFloat>[] // [-1; +1]
 ```
 
 
