@@ -29,7 +29,7 @@ _A la façon que la vitesse de la division cellulaire apporte des feuilles aux a
 ### Exception 
 A black seed must generate at least one white seed and a white seed must at least generate a black seed.
 
-## Structures Coding
+## Structures Coding (2D)
 ```
 Dizaine
 1# ⚫ ▷ ⚪ (1)
