@@ -1,16 +1,4 @@
-# Structures Coding
-```
-Dizaine
-1# ⚫ ▷ ⚪
-2# ⚫ ▷ ⚪⚪ or ⚫⚪
-3# ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪
-4# ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪
 
-Unité
-#1 ⚪ ▷ ⚫
-#2 ⚪ ▷ ⚫⚪ or ⚫⚫
-#3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
-#4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫
 ```
 ## Time _Topology_ from Sequences of Events
 **(33)**
