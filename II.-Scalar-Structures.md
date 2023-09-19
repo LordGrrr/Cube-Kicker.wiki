@@ -32,7 +32,7 @@ Unité
 #2 ⚪ ▷ ⚫⚪ or ⚫⚫
 #3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
 #4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫  
-
+```
 ### Transposition
 These structures can easily been transposed to a circle or a sphere. Therefor an **angular parameter** can be added to it.  
 By Transposing, we bring **Inertia** into the System.  
