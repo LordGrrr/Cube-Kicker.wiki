@@ -5,17 +5,33 @@ _Model d'agrégation et de stockage dynamique._
 ```ruby
 Last update:
 09:24
-mercredi 13 septembre 2023 (UTC+2)
+mardi 19 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 
 ##
 
 ## Holographic Structures
+
+
 ## Black implies White and White implies Black  
 ⚫⚪
 ### Black Seed First 
 All Geo-structures start with a Black Seed as a **conventional statement**.
+
+## Structures Coding
+```
+Dizaine
+1# ⚫ ▷ ⚪
+2# ⚫ ▷ ⚪⚪ or ⚫⚪
+3# ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪
+4# ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪
+
+Unité
+#1 ⚪ ▷ ⚫
+#2 ⚪ ▷ ⚫⚪ or ⚫⚫
+#3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
+#4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫  
 
 ### Transposition
 These structures can easily been transposed to a circle or a sphere. Therefor an **angular parameter** can be added to it.  
