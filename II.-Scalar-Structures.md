@@ -19,20 +19,6 @@ Heure (Paris)
 ### Black Seed First 
 All Geo-structures start with a Black Seed as a **conventional statement**.
 
-## Structures Coding
-```
-Dizaine
-1# ⚫ ▷ ⚪
-2# ⚫ ▷ ⚪⚪ or ⚫⚪
-3# ⚫ ▷ ⚪⚪⚪ or ⚫⚪⚪ or ⚫⚫⚪
-4# ⚫ ▷ ⚪⚪⚪⚪ or ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪
-
-Unité
-#1 ⚪ ▷ ⚫
-#2 ⚪ ▷ ⚫⚪ or ⚫⚫
-#3 ⚪ ▷ ⚫⚪⚪ or ⚫⚫⚪ or ⚫⚫⚫
-#4 ⚪ ▷ ⚫⚪⚪⚪ or ⚫⚫⚪⚪ or ⚫⚫⚫⚪ or ⚫⚫⚫⚫  
-```
 ### Transposition
 These structures can easily been transposed to a circle or a sphere. Therefor an **angular parameter** can be added to it.  
 By Transposing, we bring **Inertia** into the System.  
@@ -43,7 +29,7 @@ _A la façon que la vitesse de la division cellulaire apporte des feuilles aux a
 ### Exception 
 A black seed must generate at least one white seed and a white seed must at least generate a black seed.
 
-##
+## Structures Coding
 ```
 Dizaine
 1# ⚫ ▷ ⚪ (1)
