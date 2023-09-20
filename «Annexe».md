@@ -240,18 +240,19 @@ Setup (44)
   │   ├─ Run-away B  [x]   
   │   ├─ Run-away C  [ ]  
   │   └─ Run-away D  [ ]     
-  ├─ {something_else} 
-  └─ Particle (22) 
-      ├─ (+1) Catalysis
-      │    ├─ Config A
-      │    │    └─ [+1] Vector
-      │    └─ Config B
-      │         └─ [-1] Vector
-      └─ (-1) Inhibit
-           ├─ Config A
-           │    └─ [+1] Vector
-           └─ Config B
-                └─ [-1] Vector
+  ├─ Particle (22) 
+  │   ├─ (+1) Catalysis
+  │   │    ├─ Config A
+  │   │    │    └─ [+1] Vector
+  │   │    └─ Config B
+  │   │         └─ [-1] Vector
+  │   └─ (-1) Inhibit
+  │        ├─ Config A
+  │        │    └─ [+1] Vector
+  │        └─ Config B
+  │             └─ [-1] Vector
+  └─ {something_else} 
+
 ```
 ***
 # Les Cercles Relationnels
