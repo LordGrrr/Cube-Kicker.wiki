@@ -3,8 +3,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:34
-jeudi14 septembre 2023 (UTC+2)
+06:00
+mercredi 20 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 
@@ -73,7 +73,7 @@ The A.P.A. is the interface between the Human, the computer and the Physics. It 
   
 **The player builds his course manually and learns how to manage his A.P.A. (meaming red-wire building)**
   
-The A.P.A. Deals with the [seed](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#black-seed-first) **22**:
+The A.P.A.' Canvas Deals with the [seed](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#black-seed-first) **22**:
 ```
 2 + 2 = 2 * 2 = 2! + 2! = 2² = 4
 
@@ -87,19 +87,31 @@ Seed (22)
 ```
 ![Decagon_small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fdf70018-49ab-4c96-854a-c4d28c76db48)
 
-## La Jonction de l'Inter
-L'A.P.A. représente la confluence de toutes les configurations statiques et dynamiques pouvant être manipulable. Càd Appréhendable par le manuel, par les mains.
+## Nexus Digital (44)
+L'A.P.A. représente la confluence de toutes les configurations statiques et dynamiques pouvant être manipulable. Càd Appréhendable par le manuel, par les mains et/ou par la robotique.
 
 ```
-Setup
+Setup (44)
   ├─ Topological
   │   ├─ Magnetism   [x]
   │   └─ Gravitation [ ] 
-  └─ Dynamic        
-      ├─ Run-away A  [ ]  
-      ├─ Run-away B  [x]   
-      ├─ Run-away C  [ ]  
-      └─ Run-away D  [ ]     
+  ├─ Dynamic        
+  │   ├─ Run-away A  [ ]  
+  │   ├─ Run-away B  [x]   
+  │   ├─ Run-away C  [ ]  
+  │   └─ Run-away D  [ ]     
+  ├─ Particle (22) 
+  │   ├─ (+1) Catalysis
+  │   │    ├─ Config A
+  │   │    │    └─ [+1] Vector
+  │   │    └─ Config B
+  │   │         └─ [-1] Vector
+  │   └─ (-1) Inhibit
+  │        ├─ Config A
+  │        │    └─ [+1] Vector
+  │        └─ Config B
+  │             └─ [-1] Vector
+  └─ {something_else} 
 ```
 
 ## Les Mains de l'Humain
