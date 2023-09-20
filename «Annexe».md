@@ -229,7 +229,7 @@ Particle
    └─── Polarity
 
 ```
-## Nexus
+## Nexus Digital
 ```
 Setup (44)
   ├─ Topological
