@@ -261,7 +261,7 @@ steps:
 1. #0: Impulsion
 2. #1: reaction 
 3. #3: analysis
-4. tempo (free will zone 4 humans)
+4. {something}
 5. #4 action, or NOT
 ```
 ***
