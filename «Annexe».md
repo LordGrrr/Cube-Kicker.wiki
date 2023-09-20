@@ -254,6 +254,16 @@ Setup (44)
   └─ {something_else} 
 ```
 _When the "tree" is full (max. 4 children by node), the "tree" enters the  automated Conceptual Reduction process_
+
+```
+{something_else} example
+steps: 
+1. #0: Impulsion
+2. #1: reaction 
+3. #3: analysis
+4. tempo (free will zone 4 humans)
+5. #4 action, or NOT
+```
 ***
 # Les Cercles Relationnels
 ![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
