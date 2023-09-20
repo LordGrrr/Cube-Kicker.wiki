@@ -231,17 +231,27 @@ Particle
 ```
 ## Nexus
 ```
-Particle (22) 
-  ├─ (+1) Catalysis
-  │    ├─ Config A
-  │    │    └─ [+1] Vector
-  │    └─ Config B
-  │         └─ [-1] Vector
-  └─ (-1) Inhibit
-       ├─ Config A
-       │    └─ [+1] Vector
-       └─ Config B
-            └─ [-1] Vector
+Setup (44)
+  ├─ Topological
+  │   ├─ Magnetism   [x]
+  │   └─ Gravitation [ ] 
+  ├─ Dynamic        
+  │   ├─ Run-away A  [ ]  
+  │   ├─ Run-away B  [x]   
+  │   ├─ Run-away C  [ ]  
+  │   └─ Run-away D  [ ]     
+  ├─ {something_else} 
+  └─ Particle (22) 
+      ├─ (+1) Catalysis
+      │    ├─ Config A
+      │    │    └─ [+1] Vector
+      │    └─ Config B
+      │         └─ [-1] Vector
+      └─ (-1) Inhibit
+           ├─ Config A
+           │    └─ [+1] Vector
+           └─ Config B
+                └─ [-1] Vector
 ```
 ***
 # Les Cercles Relationnels
