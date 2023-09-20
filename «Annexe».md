@@ -56,8 +56,8 @@ _When the "tree" is full (max. 4 children by node), the "tree" enters the  autom
 {something_else} example
 steps: 
 1. #0: Impulsion
-2. #1: reaction 
-3. #3: analysis
+2. #1: primer  // PrimerType = {NotTracked, Hardware, Middleware, Software } 
+3. #3: rotation
 4. {something}
 5. #4 action, or NOT
 ```
