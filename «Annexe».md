@@ -12,7 +12,42 @@
 10! = 3 288 800
 ```
 ##
+## Nexus Digital (44)
+```
+Setup (44)
+  ├─ Topological
+  │   ├─ Magnetism   [x]
+  │   └─ Gravitation [ ] 
+  ├─ Dynamic        
+  │   ├─ Run-away A  [ ]  
+  │   ├─ Run-away B  [x]   
+  │   ├─ Run-away C  [ ]  
+  │   └─ Run-away D  [ ]     
+  ├─ Particle (22) 
+  │   ├─ (+1) Catalysis
+  │   │    ├─ Config A
+  │   │    │    └─ [+1] Vector
+  │   │    └─ Config B
+  │   │         └─ [-1] Vector
+  │   └─ (-1) Inhibit
+  │        ├─ Config A
+  │        │    └─ [+1] Vector
+  │        └─ Config B
+  │             └─ [-1] Vector
+  └─ {something_else} 
+```
+_When the "tree" is full (max. 4 children by node), the "tree" enters the  automated Conceptual Reduction process_
 
+```
+{something_else} example
+steps: 
+1. #0: Impulsion
+2. #1: reaction 
+3. #3: analysis
+4. {something}
+5. #4 action, or NOT
+```
+##
 ## Time _Topology_ from Sequences of Events
 **(33)**
 ```ruby
@@ -229,41 +264,7 @@ Particle
    └─── Polarity
 
 ```
-## Nexus Digital (44)
-```
-Setup (44)
-  ├─ Topological
-  │   ├─ Magnetism   [x]
-  │   └─ Gravitation [ ] 
-  ├─ Dynamic        
-  │   ├─ Run-away A  [ ]  
-  │   ├─ Run-away B  [x]   
-  │   ├─ Run-away C  [ ]  
-  │   └─ Run-away D  [ ]     
-  ├─ Particle (22) 
-  │   ├─ (+1) Catalysis
-  │   │    ├─ Config A
-  │   │    │    └─ [+1] Vector
-  │   │    └─ Config B
-  │   │         └─ [-1] Vector
-  │   └─ (-1) Inhibit
-  │        ├─ Config A
-  │        │    └─ [+1] Vector
-  │        └─ Config B
-  │             └─ [-1] Vector
-  └─ {something_else} 
-```
-_When the "tree" is full (max. 4 children by node), the "tree" enters the  automated Conceptual Reduction process_
 
-```
-{something_else} example
-steps: 
-1. #0: Impulsion
-2. #1: reaction 
-3. #3: analysis
-4. {something}
-5. #4 action, or NOT
-```
 ***
 # Les Cercles Relationnels
 ![cercles](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/c3ee4576-f150-4ade-af47-094eaffb8273)
