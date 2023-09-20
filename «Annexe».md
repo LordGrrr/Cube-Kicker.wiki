@@ -11,7 +11,8 @@
 9!  = 362 880
 10! = 3 288 800
 ```
-⇝ inférence / inference
+⇝ inférence / inference  
+Fabric doesn't have to be true or false. It just have to be always the same.
 ```
 fabric / tissu
 1! ⇝ 2! = +1
@@ -21,10 +22,10 @@ fabric / tissu
 5! ⇝ 6!  = (20)
 6! ⇝ 7!  = (0) + 1_digit
 7! ⇝ 8!  = (40)
-8! ⇝ 9!  = (3x2)
-9! ⇝ 10!  = 362 880
-10! ⇝  = 3 288 800
+8! ⇝ 9!  = (3 'x '2)
+9! ⇝ 10!  = (3)(288)
 ```
+Note:  Negation can come from the an absence of semantic fabric Or a contraindication
 ##
 ## Nexus Digital (44)
 ```
