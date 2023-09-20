@@ -180,7 +180,8 @@ Projette son Derche partout et tout le temps n'importe comment sur autrui. Tel N
 **Transversales 90°: Les oreilles.**
   
 **45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale et que dire _avec les pieds_.**
-> * La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?
+> * La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?  
+> Imaginez les premiers opérateurs qui communiquaient en morse. Leurs nuits devaient être exaltantes...
 
 (**Comprendre**, sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp). Big up Paula & Fede.)
   
