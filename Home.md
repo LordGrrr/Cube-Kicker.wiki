@@ -66,14 +66,14 @@ Inside Cubes of lvl 3, physics is lead by Magnetism interaction type, and offer 
 (fr) _**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**_
  
 ##
-# A.P.A. (22)
+# A.P.A. (33)
 _**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatisé_
   
 The A.P.A. is the interface between the Human, the computer and the Physics. It deals with immanent parameters as well as transcendent, knowing that the transcendent parameters are immanent to the program.
   
 **The player builds his course manually and learns how to manage his A.P.A. (meaming red-wire building)**
   
-The A.P.A.' Canvas Deals with the [seed](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#black-seed-first) **22**:
+The A.P.A.'s **Canvas** Deals with the [seed](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#black-seed-first) **22**:
 ```
 2 + 2 = 2 * 2 = 2! + 2! = 2² = 4
 
