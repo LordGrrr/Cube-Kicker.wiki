@@ -100,7 +100,12 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
 ## Monde Intérieur
 _Si tu mets l'extérieur à l'intérieur, l'intérieur devient un autre extérieur._
 
+##
+[![Dune-Frank_Herbert_(1965)_First_edition](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ad7100d2-4b10-4e4c-ae0a-738100e989fc)   
+Frank Herbert](https://en.wikipedia.org/wiki/Dune_(novel))
+> _"[**Paul A**treides](https://en.wikipedia.org/wiki/Paul_Atreides), de la maison des Atreides..."_   
 
+##
 ## Les mots
 * Les mots sont avant tout du **son**, de l'acoustique. Nous les **percevons** grâce et par les zozores dès le plus jeune âge et surtout par contact vibratoire cutané (alias Maman).
 * Les mots sont aussi du muscle. Muscles des poumons, muscles du larynx et muscles de la bouche. Nous les **apprenons** au fil des interactions de notre espèce mais aussi inte-espèce (chien, chat, [hippopotame](https://www.google.com/search?q=girafe&tbm=isch&chips=q:girafe,g_1:savane), ...).
