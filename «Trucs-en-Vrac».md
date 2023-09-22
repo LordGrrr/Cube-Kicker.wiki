@@ -1,14 +1,14 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:20
+10:23
 vendredi 22 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 [![jl0397-1977](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5c5f1cb4-dc30-405b-80be-c638a6fa89a0)  
 Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).  
   
-## Tchou-tchou le p'tit train [(7 à 77ans)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#escape-game)
+## Tchou-tchou le p'tit train [_(7 à 77ans)_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#escape-game)
 1. Terre, Soleil, Lune.
 2. Présent Constant _dans lequel il y a tout les mouvements_.
 
@@ -18,7 +18,7 @@ _Question:_ _**Pourquoi?**_
 [[Réponse]](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#inside-physical-world)  
   
 ##
-### Il existe 11 sortes de personnes. Ceux qui peuvent lire le binaire, ceux qui ne peuvent pas et les autres.  
+**Il existe 11 sortes de personnes. Ceux qui peuvent lire le binaire, ceux qui ne peuvent pas et les autres.**  
 
 ##
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
