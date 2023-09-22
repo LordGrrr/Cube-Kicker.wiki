@@ -9,8 +9,10 @@ Heure (Paris)
 Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).  
   
 ## Tchou-tchou le p'tit train [_(7 à 77ans)_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#escape-game)
+0. Cosmogonie, _c'est comme tu as envie de l'[imaginer](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#here-is-the-secret-of-how-does-the-imagination-fuck)_.
 1. Terre, Soleil, Lune.
 2. Présent Constant _dans lequel il y a tout les mouvements_.
+3. Un espace causal.
 
 ## 
 **La réalité dépasse toujours la fiction.**  
