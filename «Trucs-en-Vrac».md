@@ -14,6 +14,10 @@ Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80)
 2. Présent Constant _dans lequel il y a tout les mouvements_.
 3. Un espace causal.
 
+
+## Réfléchir et Penser
+**Penser** par le langage et **réfléchir** avec son bagage (expérience).
+
 ## 
 **La réalité dépasse toujours la fiction.**  
 _Question:_ _**Pourquoi?**_  
