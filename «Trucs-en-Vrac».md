@@ -20,7 +20,7 @@ _Question:_ _**Pourquoi?**_
 [[Réponse]](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#inside-physical-world)  
   
 ##
-**Il existe 11 sortes de personnes. Ceux qui peuvent lire le binaire, ceux qui ne peuvent pas et les autres.**  
+**Il existe 11 sortes de personnes. Ceux qui peuvent lire le [binaire](https://www.rapidtables.com/convert/number/binary-to-decimal.html), ceux qui ne peuvent pas et les autres.**  
 
 ##
 * **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
