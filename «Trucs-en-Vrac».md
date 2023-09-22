@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:55
+15:13
 vendredi 22 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -100,7 +100,7 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
 * _Mettre dehors dedans **alors que** dedans est un autre ailleurs._  
 * _OneShot **and** FirstShot_ (ouverture de parenthèse et première impression).  
 * _Philosophe **avec** Philologue_ (l'un conceptualise et l'autre transporte).  
-
+*_ l'exception qui confirme la règle **avec** pile poil l'inverse_ (Qu'est-ce que cette non-règle est venu faire dans les manuels d'école ?)
 
 ## Monde Intérieur
 _Si tu mets l'extérieur à l'intérieur, l'intérieur devient un autre extérieur._
