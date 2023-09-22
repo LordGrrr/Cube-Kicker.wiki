@@ -56,6 +56,9 @@ Yor is for pathway rooting
 
 ### Algo #2: Event Capture, FirstShot Concept
 **FirstShot  occurs when the PGM _Choose_ to follow.**
+* Begining of a sequence
+* Goes into a dedicated buffer (in relation with the OneShot Concept)
+> Memo: Stack is a indexed buffer with a in and out rule.  
   
 > Middleware / Software
 ### Algorithm Time-Linking
