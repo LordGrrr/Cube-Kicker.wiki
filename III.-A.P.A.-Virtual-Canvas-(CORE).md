@@ -55,7 +55,7 @@ Yor is for pathway rooting
 
 
 ### Algo #2: Event Capture, FirstShot Concept
-**FirstShot occurs only when a parenthesis is closed.**
+**FirstShot  occurs when the PGM _Choose_ to follow.**
   
 > Middleware / Software
 ### Algorithm Time-Linking
