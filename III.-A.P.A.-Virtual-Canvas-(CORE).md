@@ -1,5 +1,5 @@
 ### 🇺🇸  & 🇫🇷 
-**Auteurs: Laurent BEYSSON**
+**Auteurs: Laurent BEYSSON**  
 [_"La mémoire défini l'Humanité et nul ne sait définir ce qu'est la mémoire."_](https://ja.wikipedia.org/wiki/GHOST_IN_THE_SHELL_/_%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A)
 
 # Modèle d'agrégation et de stockage dynamique digital 
