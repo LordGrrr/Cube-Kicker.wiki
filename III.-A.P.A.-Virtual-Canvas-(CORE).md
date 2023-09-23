@@ -1,8 +1,10 @@
 ### 🇺🇸  & 🇫🇷 
 **Auteurs: Laurent BEYSSON**
+[_"La mémoire défini l'Humanité et nul ne sait définir ce qu'est la mémoire."_](https://ja.wikipedia.org/wiki/GHOST_IN_THE_SHELL_/_%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A)
+
 # Modèle d'agrégation et de stockage dynamique digital 
 
- 
+
 # Robotics Club
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
