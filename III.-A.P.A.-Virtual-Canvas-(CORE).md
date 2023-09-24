@@ -41,6 +41,15 @@ Yor is for pathway rooting
 
 
 # The Two Algorithms
+(12)⅄ (21)Y
+```
+⚬ for sequence
+
+2 towards 1
+⚬⚫⚪ ⇒ ⚫ OR ⚪
+1 towards 2
+⚫ OR ⚪ ⇒ ⚬⚫⚪ OR ⚫⚫ OR ⚪⚪
+```
 ## Both are Oneway direction
 **It is a causal Reality.**  
 
