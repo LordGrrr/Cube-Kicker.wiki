@@ -67,7 +67,9 @@ _Blockchain_
   
 **DigiCraft Area**  
 * [Fibonacci (12)](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures)  
-* [(12)&#8516; (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)  
+* [(12)⅄ (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)  
+
+
 
 
 ## Pour en finir avec les trous noirs hyper massifs
