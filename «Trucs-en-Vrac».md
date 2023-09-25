@@ -9,7 +9,7 @@ Heure (Paris)
 Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).  
  
 ##
-**_Si la beauté me MANIPULE, c'est à moi d'avoir le CONTRÔLE d'y réster._**
+**_Si la beauté me MANIPULE, c'est à moi d'avoir le CONTRÔLE d'y réster._**  
 @Paula & Fede ❤️ 
 ##
  
