@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:59
+15:12
 lundi 25 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -17,7 +17,7 @@ Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80)
 1. Terre, Soleil, Lune.
 2. Présent Constant _dans lequel il y a tout les mouvements_.
 3. Un espace causal.
-
+4. Un sac de _patates_ avec des quantités et un sac avec des évenements.
 
 ## Réfléchir et Penser
 **Penser** par le langage et **réfléchir** avec son bagage (expérience).
