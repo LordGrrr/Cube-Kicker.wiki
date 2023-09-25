@@ -10,6 +10,7 @@ Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80)
  
 ##
 **_Si la beauté me MANIPULE, c'est à moi d'avoir le CONTRÔLE d'y réster._**
+@Paula & Fede ❤️ 
 ##
  
 ## Tchou-tchou le p'tit train [_(7 à 77ans)_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#escape-game)
