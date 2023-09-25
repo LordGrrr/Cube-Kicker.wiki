@@ -28,7 +28,7 @@ Xand Xand - Xand      Xand Xand - Xor
 ```
 
 ## Yand ≠ Yor
-### Yand is a Vectors list attached to its Sample.
+### Yand is a Vectors list attached to its Sample (YY222).
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/3bfcabfa-f00a-4a8c-96cf-29c5a83e0efe)
 
 **Association can be done by Vector matching as well as by inference.**  
