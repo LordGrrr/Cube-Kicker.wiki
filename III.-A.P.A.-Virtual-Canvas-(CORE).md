@@ -14,17 +14,17 @@
 ```ruby
 HARDWARE:
 XnOr      Xor
-0 0 - 1   0 0 - 0
-0 1 - 0   0 1 - 1
-1 0 - 0   1 0 - 1
-1 1 - 1   1 1 - 0
+0 0 ⇒ 1   0 0 ⇒ 0
+0 1 ⇒ 0   0 1 ⇒ 1
+1 0 ⇒ 0   1 0 ⇒ 1
+1 1 ⇒ 1   1 1 ⇒ 0
 
 MIDDLEWARE & SOFTWARE:
 Xand                  Xor
-Xor Xor   - Xand      Xor Xor   - Xor
-Xor Xand  - Xor       Xor Xand  - Xand
-Xand Xor  - Xor       Xand Xor  - Xand
-Xand Xand - Xand      Xand Xand - Xor
+Xor Xor   ⇒ Xand      Xor Xor   ⇒ Xor
+Xor Xand  ⇒ Xor       Xor Xand  ⇒ Xand
+Xand Xor  ⇒ Xor       Xand Xor  ⇒ Xand
+Xand Xand ⇒ Xand      Xand Xand ⇒ Xor
 ```
 
 ## Yand ≠ Yor
