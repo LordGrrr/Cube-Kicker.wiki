@@ -422,7 +422,7 @@ Pourquoi la réalité dépasse t-elle toujours la fiction?
 Réponse:   
 **La réalité dépasse toujours la fiction car la fiction est issu de la Réalité.**   
 
-De la même manière, on peut dire que la **Conscience** une **Interface** pour l'**Univers** car elle est issue de l'**Univers**.
+De la même manière, on peut dire que la **Conscience** est une **Interface** pour l'**Univers** car elle est issue de l'**Univers**.
 
 ##
 [![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f83b26fd-2195-4377-987d-4fee28080f4b)  
