@@ -1,13 +1,17 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:23
-vendredi 22 septembre 2023 (UTC+2)
+14:59
+lundi 25 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 [![jl0397-1977](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5c5f1cb4-dc30-405b-80be-c638a6fa89a0)  
 Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).  
-  
+ 
+##
+**_Si la beauté me MANIPULE, c'est à moi d'avoir le CONTRÔLE d'y réster._**
+##
+ 
 ## Tchou-tchou le p'tit train [_(7 à 77ans)_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#escape-game)
 0. Cosmogonie, _c'est comme tu as envie de l'[imaginer](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#here-is-the-secret-of-how-does-the-imagination-fuck)_.
 1. Terre, Soleil, Lune.
