@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:05
+15:07
 jeudi 28 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -88,5 +88,5 @@ flowchart LR;
 Therefor a [auto-direction] is taken. A Vector is born.
 ```
 
-## Understanding
+## Understanding through language
 ![Entendement drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f3f7e3a1-40dd-4407-9f9e-61f205fbeced)
