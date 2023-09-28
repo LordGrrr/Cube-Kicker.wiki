@@ -1,4 +1,10 @@
-# _Draft Page_
+![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
+```ruby
+Last update:
+15:05
+jeudi 28 septembre 2023 (UTC+2)
+Heure (Paris)
+```
 
 * _Un Présent Constant dans lequel il y a tous les Mouvements._  
 * _C'est la Nature qui fait le mouvement et nous, nous Vivons dedans._
