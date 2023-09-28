@@ -81,3 +81,6 @@ flowchart LR;
 [Negation] stands for non-semantic-field into the representation.
 Therefor a [auto-direction] is taken. A Vector is born.
 ```
+
+## Understanding
+![Entendement drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f3f7e3a1-40dd-4407-9f9e-61f205fbeced)
