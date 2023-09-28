@@ -34,30 +34,6 @@ Niveau d'Ordination.
 Process 
 
 
-## Syncronisity
-```ruby
-⚪ ▷ ⚫
-Distance
- ├─ Temporal ⚪▷ ─────────────────────┐
- │   ├─ #1 Carrier detection ⚪⚪     │
- │   ├─ #2 First event       ⚫⚪     │
- │   ├─ #3 Second event      ⚪⚫     │
- │   └─ #4 Active-filter     ⚫⚫  ─┐ │ 
- └─ Spatial ⚫▷ ────────────────────┘ │
-     ├─ #1 Spatial detection ⚫⚫     │
-     ├─ #2 First event       ⚪⚫     │
-     ├─ #3 Second event      ⚫⚪     │
-     └─ #4 Active-filter     ⚪⚪  ───┘
-```
-## Time-Linking & Time-Binding, 
-
-```ruby
-Seed (32)   
-Proactif (fil rouge) / Réactif (résultante)  
-Stacks: 1st in Last Out & Last in 1st Out  (rotation)  
-OneShot / FirstTime  
-```
-
 # Sementic-Engine
 ```mermaid
 flowchart LR;
