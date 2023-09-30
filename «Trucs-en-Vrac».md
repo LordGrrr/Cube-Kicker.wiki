@@ -415,8 +415,6 @@ Who can more can less. No more, no less.
 ***
 
 ##
-# DigiCraft
-## Inter-Zones Builder
 ### Inside Physical World
 Pourquoi la réalité dépasse t-elle toujours la fiction?  
 Réponse:   
