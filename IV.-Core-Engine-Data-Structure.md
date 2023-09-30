@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-09:09
-dimanche 17 septembre 2023 (UTC+2)
+18:24
+samedi 30 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 _**“Consciousness is an interface for the Universe because it comes from the Universe”**_
@@ -18,10 +18,10 @@ The **security** status of **critical systems** is the **fastest** thing we need
 > [Safety on Critical Systems](https://en.wikipedia.org/wiki/Life-critical_system)  
 
 **User side**  
-No manipulation error possible.  
+No manipulation error possible.   
   
 **Designer side**  
-No unpredictable configurations possible.
+No unpredictable wrong configurations possible. 
   
 # Turing Strip
 [Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
