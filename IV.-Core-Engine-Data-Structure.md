@@ -26,7 +26,7 @@ No unpredictable wrong configurations possible.
 # Turing Strip
 [Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
 ## Ordination from Random, Order from Chaos
-### Let us consider the ordination part from the Order and the unpredictable part from Chaos.   
+**Let us consider the ordination part from the Order and the unpredictable part from Chaos.**   
 Also that Order as a immanent character property and Chaos a transcendent one.    
   
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip. **A Time sequence occurs**.
