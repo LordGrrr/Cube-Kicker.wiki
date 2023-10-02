@@ -72,7 +72,7 @@ Stream
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b8f49100-1637-41bb-8deb-5194d3245c26)
 
 
-By the Sample's branch, Association process can be perform by inference.  
+By the Sample's branch, association process can be perform by inference.  
   
 ![Sans titre](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/aa5eabe0-0f4f-4a07-b28e-592ba780d7c9)
 
