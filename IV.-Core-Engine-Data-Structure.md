@@ -76,7 +76,7 @@ By the Sample's branch, association process can be perform by inference.
  
 ![FFT-spectrum](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/6cae96d5-edad-4437-a463-86d05a512850)
 
-**Optical CPU**   
+**Same method for Optical _gaps_**   
 ![Sans titre](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/aa5eabe0-0f4f-4a07-b28e-592ba780d7c9)
 
 ```
