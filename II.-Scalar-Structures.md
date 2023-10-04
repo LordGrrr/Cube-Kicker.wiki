@@ -1,22 +1,13 @@
-
-_Model d'agrégation et de stockage dynamique._
-
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-09:24
-mardi 19 septembre 2023 (UTC+2)
-Heure (Paris)
-```
-
-##
+**Research:**  
+_Model d'agrégation et de stockage dynamique._  
+_Aggregation and dynamic storage model_
 
 ## Holographic Structures
 
 
 ## Black implies White and White implies Black  
 ⚫⚪
-### Black Seed First 
+### Black Seed First [Conventional]
 All Geo-structures start with a Black Seed as a **conventional statement**.
 
 ### Transposition
