@@ -1,12 +1,4 @@
-[Quick access](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))  
-##
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-06:00
-mercredi 20 septembre 2023 (UTC+2)
-Heure (Paris)
-```
+
 
 ## ⚠️ This wiki covers Five themes
 ```ruby
@@ -28,113 +20,21 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 > * Because the interface wants to be as WYSIWYG as intuitive into constructions of complexity.
 ### Unity preview of boot interface type
 
-![preview](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/42f2eb4c-39a4-43d5-86ee-c75560d74754)
 
-* Facebook: https://youtu.be/OvcM6eW4V0w
-* YouTube: https://fb.watch/kQhSwhuo8S/
-* _(oops! dyslexia detected)_ [Bonus](https://youtu.be/J0objyJ6628)
-
-Consider creating avatar behaviors as if you were programming a robot as it moves through its environment.
-From the pov of the robot, space is moving as if the robot was static.
-## Concept Game
-* From **Time of the Real** (thinking, cognitive journey) to **Real-Time** (automated process).
-* No tutorial, no predetermination purpose except going into complexity and therefor sophistication.
-* A learning by the heart (understand by Curiosity). Learn while having fun alone and with others (active-filters sharing). From the heart, flavor aggregator.
-
-The player start in an static field of Cubes bigger than her. It's called an orderly space, mainly because nothing is moving into that space.
-At first, the only interaction the player as with the cubes is to kick a cube and split it in 8 smaller Cubes.
-  
-> 1 cube level 1 > 8 cubes level 2
-  
-It does the same thing when the player deals with a cube level 2 and level 3, it split in 8 smaller cubes.
-  
-> 1 cube level 2 > 8 cubes level 3
->  
-> 1 cube level 3 > 8 cubes level 4
-
-From level 2 to 4, cubes moves towards bigger ones by gravitation effect (1/sqrDistance).
-```
-lvl 4 towards lvl 3
-lvl 3 towards lvl 2
-lvl 2 towards lvl 1
-```
-  
-Inside Cubes of lvl 3, physics is lead by Magnetism interaction type, and offer an other interface to the player. A much more abstract and kinetic interface. Those Cubes becomes blocks and have the ability to interact with its external space as well as internal space of other blocks.
-  
-(en) _**Cube Kicker is intended to be an educational tool for learning to dissociate the notion of memory and context through _"algorithmie"_. To dissociate Chrono-Sphere from Holo-Sphere.**_
-  
-(fr) _**Cube Kicker ce veut être un outil pédagogique pour apprendre à dissocier la notion de mémoire et de contexte par l'algorithmie. De dissocier _Chrono-Sphère_ de _Holo-Sphère_.**_
- 
 ##
-# A.P.A. (33)
+# A.P.A. 
 _**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatisé_
   
 The A.P.A. is the interface between the Human, the computer and the Physics. It deals with immanent parameters as well as transcendent, knowing that the transcendent parameters are immanent to the program.
   
 **The player builds his course manually and learns how to manage his A.P.A. (meaming red-wire building)**
+
+The player choose association and the A.P.A. takes over when it understand something (depending on the A.P.A. itself).
   
 The A.P.A.'s **Canvas** Deals with the [seed](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#black-seed-first) **22**:
-```
-2 + 2 = 2 * 2 = 2! + 2! = 2² = 4
 
-Seed (22)
-  ├─ ⚪▷
-  │   ├─ ⚪◁
-  │   └─ ⚫◁
-  └─ ⚫▷
-      ├─ ⚫◁
-      └─ ⚪◁
-```
 ![Decagon_small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fdf70018-49ab-4c96-854a-c4d28c76db48)
 
-## Nexus Digital (44)
-L'A.P.A. représente la confluence de toutes les configurations statiques et dynamiques pouvant être manipulable. Càd Appréhendable par le manuel, par les mains et/ou par la robotique.
-
-```
-Setup (44)
-  ├─ Topological
-  │   ├─ Magnetism   [x]
-  │   └─ Gravitation [ ] 
-  ├─ Dynamic        
-  │   ├─ Run-away A  [ ]  
-  │   ├─ Run-away B  [x]   
-  │   ├─ Run-away C  [ ]  
-  │   └─ Run-away D  [ ]     
-  ├─ Particle (22) 
-  │   ├─ (+1) Catalysis
-  │   │    ├─ Config A
-  │   │    │    └─ [+1] Vector
-  │   │    └─ Config B
-  │   │         └─ [-1] Vector
-  │   └─ (-1) Inhibit
-  │        ├─ Config A
-  │        │    └─ [+1] Vector
-  │        └─ Config B
-  │             └─ [-1] Vector
-  └─ {something_else} 
-```
-![249358484-914bae20-7a77-499c-ae0e-5c5786e36016](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/7f8b023e-3833-4cdf-a8f2-079bdbac6fd0)
-
-## Les Mains de l'Humain
-8 doigts et 2 pouces.
-    
-```
-Seed
- ├─ Main D
- │   ├─ Pouce
- │   └─ Doigts
- │       ├─ A
- │       ├─ B
- │       ├─ C
- │       └─ D
- └─ Main G
-     ├─ Pouce
-     └─ Doigts
-         ├─ A
-         ├─ B
-         ├─ C
-         └─ D
-```
 
 
 
