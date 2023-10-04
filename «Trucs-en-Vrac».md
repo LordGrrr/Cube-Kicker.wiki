@@ -88,8 +88,8 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
 
 
 # René Descartes
-* **A:** Conscience **suit** sensation (Réflexion)
-* **B:** Conscience **est** Sensation  (Instant présent)  
+* **A:** Conscience **suit** sensation.
+* **B:** Conscience **est** Sensation. 
 
 (cf. [_"Je pense donc je suis."_](https://en.wikipedia.org/wiki/Rick_and_Morty))
 
