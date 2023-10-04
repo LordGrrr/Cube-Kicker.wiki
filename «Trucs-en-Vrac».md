@@ -1,58 +1,13 @@
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-16:22
-lundi 25 septembre 2023 (UTC+2)
-Heure (Paris)
-```
-[![jl0397-1977](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5c5f1cb4-dc30-405b-80be-c638a6fa89a0)  
-Laurent Beysson's strategy](https://fr.wikipedia.org/wiki/Les_Joueurs_du_%C4%80).  
- 
-##
-**_Si la beauté me MANIPULE, c'est à moi d'avoir le CONTRÔLE d'y réster._**  
-@Paula & Fede ❤️ 
-##
+De **1st In last Out** à **1st In 1st Out** et vice-versa
  
 ## Tchou-tchou le p'tit train [_(7 à 77ans)_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#escape-game)
 0. Cosmogonie, _c'est comme tu as envie de l'[imaginer](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#here-is-the-secret-of-how-does-the-imagination-fuck)_.
 1. Terre, Soleil, Lune.
 2. Présent Constant _dans lequel il y a tout les mouvements_.
 3. Un espace causal.
-4. Un sac de _patates_ avec des quantités et un sac avec des évenements.
+4. Un sac de _patates_ avec des quantités et un sac avec des évènements.
 
-## Réfléchir et Penser
-**Penser** par le langage et **réfléchir** avec son bagage (expérience).
 
-## 
-**La réalité dépasse toujours la fiction.**  
-_Question:_ _**Pourquoi?**_  
-[[Réponse]](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#inside-physical-world)  
-  
-##
-**Il existe 11 sortes de personnes. Ceux qui peuvent lire le [binaire](https://www.rapidtables.com/convert/number/binary-to-decimal.html), ceux qui ne peuvent pas et les autres.**  
-
-##
-* **me-mate**: "_Born 2 kill_" ([Full metal jacket](https://en.wikipedia.org/wiki/Full_Metal_Jacket))
-* **me-self**__: "_2 young 2 be wise_" ([cf. Secrétaire BEYSSON](https://fr.wikipedia.org/wiki/74e_r%C3%A9giment_d%27artillerie))
-##
-(fr)  
-Maman a **toujours** RAISON.  
-_Mais pas toujours au bon moment...(oops) (oh boy)_  
-  
-Papa n'a **jamais** TORD.  
-_Cube-Kicker c'est Papa! Priorité madame et son propre A.P.A._
-
-(en)  
-Mummy is ALWAYS **right**.  
-Daddy is NEVER **wrong**.  
-##
-### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
-### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
-##
- _Engendrer un gradient de Statique à Versatile et réciproquement._
-##
-Les petites cervelles (alias les cervelles fondues, alias paresse intellectuelle) jugent plus qu'elles ne réfléchissent.  
-##
 
 # La chaîne de Bit-Ā-Q
 ```ruby
@@ -113,64 +68,17 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
 * _Philosophe **avec** Philologue_ (l'un conceptualise et l'autre transporte).  
 * _l'exception qui confirme la règle **avec** pile poil l'inverse_ (Qu'est-ce que cette non-règle est venu faire dans les manuels d'école ?)
 
-## Monde Intérieur
-_Si tu mets l'extérieur à l'intérieur, l'intérieur devient un autre extérieur._
 
-##
-[![Dune-Frank_Herbert_(1965)_First_edition](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/ad7100d2-4b10-4e4c-ae0a-738100e989fc)   
-Frank Herbert](https://en.wikipedia.org/wiki/Dune_(novel))
-> _"[**Paul A**treides](https://en.wikipedia.org/wiki/Paul_Atreides), de la maison des Atreides..."_   
-
-##
 ## Les mots
 * Les mots sont avant tout du **son**, de l'acoustique. Nous les **percevons** grâce et par les zozores dès le plus jeune âge et surtout par contact vibratoire cutané (alias Maman).
 * Les mots sont aussi du muscle. Muscles des poumons, muscles du larynx et muscles de la bouche. Nous les **apprenons** au fil des interactions de notre espèce mais aussi inte-espèce (chien, chat, [hippopotame](https://www.google.com/search?q=girafe&tbm=isch&chips=q:girafe,g_1:savane), ...).
 * Les mots sont une **fonction** qui porte un **fonction** (cf. principe d'[auto-réflexivité](https://www.amazon.fr/Une-carte-nest-pas-territoire/dp/2841620298)).
 
-
-## RÉDUCTION CONCEPTUELLE en progression.
-**NEW COMBINAISONS ON THE WAY. Quantitative easing is NOT for events.**
-> * Quantitative easing => Domaine de gestion financière.
-> * Events => Domaine d'un petit chaos (c.a.d. imprédictible) qui nous fait du bien, qui nous émerveille.
-***
-
+##
 * **Endogène:** Ce qui vient de l'intérieur.
 * **Exogène:** Ce qui vient de l'extérieur.
 
 
-***
-# Référenciel temporel commun
-* Age calendaire => annuel
-* Age saisonnier => annuel * [four saisons](https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)) (printemps, été, automne et hiver)
-###
-**Exemple:** _Si j'ai 50 ans [grégorien](https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien), j'ai déjà vécu environ 200 saisons (+ ou - 2 saisons)._
-***
-### Initiation à la déduction.
-  
-Problème à résoudre:
-* Si vous ne m'aurez pas vivant, quand est-il une fois mort?
-* Et bien, la réponse est: **Encore moins**.
-
-### Initiation à la détection d'un bug:
-_Indice: la réponse est à l'intérieure._
-* Monsieur, vous êtes un connard. Mais rassurez-vous, cela arrive à des gens bien. **(oops)**
-
-### Initiation à la détection d'évidence:
-* Si ma tante en avaient, on l'appellerait mon oncle. **(oh boy)**
-***
-
-
-***
-### Dans chaque salaud il y a un enfant malheureux et dans chaque homme triste (ou malheureux) il y a un enfant qui a été heureux.
-_(Qu'en est-il des orphelins?)_
-  ***
-## Différenciel entre un sac A merde et un sac DE merde
-Le sac A merde est agaçant alors que le sac De merde est rempli de merde.
-> Le sac De merde peut-être également nommé **Connard-Sphérique** car quelque soit l'angle d'approche qu'on lui porte, (sous entendu vers son centre ego-narcissique) il ne délivre que du CACA en retour.
-
-## Ego-narcissique
-Projette son Derche partout et tout le temps n'importe comment sur autrui. Tel Narcisse ne reconnaissant pas le reflet de son propre visage venant de la surface de l'eau, l'ego-narcissisme ne reconnait en autrui les reflets de son propre égo. 
-##
 
 ## Trame temporelle générationnelle
 
@@ -178,61 +86,7 @@ Projette son Derche partout et tout le temps n'importe comment sur autrui. Tel N
 * **Trame noire = le privé.**
 * **Trame blanche = Les structures du réel.**
 
-## 
-![Pentothal_vintage_package_-_truth_serum](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/98834f6a-eeba-4a2c-bf04-bd2eadc757c5)
-## _Psyché vous punis de ne pas savoir ce que vous faites là ou **elle-même/elle m'aime** est face à l'inconnu (cf. [amphétamine](https://fr.wikipedia.org/wiki/S%C3%A9rum_de_v%C3%A9rit%C3%A9))_
-***
-## Je veux et j'exige
-### [Contexte](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.): Je veux **comprendre**!
->* 1- Endogène (en moi-même) => Par moi-même, avec mon temps propre.
->* 2- Exogène (par moi-même) => Par mimétisme et avec le temps **collectif**.
-  
-**Ici, cas de figure 1:**
-* A: Je t'en l'oreille, j'écoute.
-* * _je tente de percevoir dedans avec un reflex pour dehors_ 
-* * _j'ai du mal à me rendre cohérent (oops `inv`ersion psyché/conscience 180°)_
-* B: je resserre, je pousse Volonté vers oreille (_90° du regard_).
-* C: Déduction: [Quand je suis bloqué dans mon cul, je suis coincé entre 90° et 180° là où je suis heureux à 0°.](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0FUCK-THAT-SHIT-(SECURITY))
-* D: Conséquence, pouvoir de nuisance sur autre que ce soi à l'émission (sous-entendu consciemment intentionnel).
-> * _"Ton temps n'est pas le mien monsieur le sac de ceci-cela". cf. [Gérald Darmanin](https://en.wikipedia.org/wiki/Karl_Marx) et [l'entendement](https://fr.wikipedia.org/wiki/Emmanuel_Macron)._
-###
-**Référenciel 0°: En direction du nez, partant du visage.**
-  
-**Transversales 90°: Les oreilles.**
-  
-**45°: Dépend du regard et/ou de l'orientation du cou, de la colonne vertébrale et que dire _avec les pieds_.**
-> * La télépathie n'est qu'une cacaphonie cohérente. Elle est issue d'un mimétisme technologique. Y avait-il de la télépathie avant [le télégraphe](https://en.wikipedia.org/wiki/Electrical_telegraph#Morse_system)?  
-> Imaginez les premiers opérateurs qui communiquaient en morse. Leurs nuits devaient être exaltantes...
 
-(**Comprendre**, sous-entendu par soi-même, en opposition à **apprendre**, [implicado a través de la propiocepción](https://www.google.com/search?q=propiocepci%C3%B3n&ei=YquGZJGKIsODkdUPkLqOwAM&ved=0ahUKEwiRw4Kl_rz_AhXDQaQEHRCdAzgQ4dUDCA8&uact=5&oq=propiocepci%C3%B3n&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgAQyBQgAEIAEMgUIABCABDIFCAAQgARKBAhBGABQAFgAYPYFaABwAXgAgAFEiAFEkgEBMZgBAKABAqABAcABAQ&sclient=gws-wiz-serp).)
-  
-### Conclusion: **La Confiance**, c'est comme plier un parachute. Ce n'est pas celui qui le pli qui s'en sert.
-***
-### Modules et Bots
-Les modules sont relatifs à soi-même alors que les bots sont relatifs à autre que soi-même.
-* Module => interne
-* Bot => externe
-***
-La négritude est du même tenant que les pauvres. [Il s'agit d'une invention des riches](https://fr.wikipedia.org/wiki/Classe_sociale).
-***
-> Comprendre, apprendre, entreprendre, faire. **Warning: Jamais prendre.**
-***
-**Un plan de travail pour travailler sur le plan sans avoir de plan.**
-###
-**Afin de faire tout ce qu'il faut faire pour ce faire.**
-
-***
-
-# Problématique perçu chez les FR:
-## Auto-détection de l'auto-justification du tchou-tchou le petit train un plus un égale un avec auto-validation.
-### Exemple:
-* Mr Connard jr: "_J'ai fait caca dans ma culotte mais c'est parce que je me retenais depuis longtemps._"
-* Beysson: "_Certes, mais je pense que malgré l'odeur, vous vous **auto-justifiez**._"
-* Mr Connard jr: "_En effet je suis vraiment trop fort!_"
-* Beysson: "_Cher ami votre **auto-validation** est de la plus belle des éloquences._"
-* Mr Connard jr: "_Tu m'casses les couilles avec **tes** auto-machin-choses. Je fais auto-ce-que-je-veux d'abord!_" 
-* Beysson: "_A ce sujet, veuillez bien vouloir m'excuser mais j'ai d'autres chats à caresser. Bien à vous, aurevoir._"
- 
 # René Descartes
 * **A:** Conscience **suit** sensation (Réflexion)
 * **B:** Conscience **est** Sensation  (Instant présent)  
@@ -243,26 +97,7 @@ Crédit: [René Descartes](https://fr.wikipedia.org/wiki/Ren%C3%A9_Descartes)
   
 [![260px-Frans_Hals_-_Portret_van_René_Descartes](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/d84ad4b9-3ebe-499a-8834-4542f27dbe01)](https://nl.wikipedia.org/wiki/Frans_Hals)
 
-## Séquences labiales endogène hyper-agaçantes a force de les vivre dans l'exogène:
-* Oui mais ceci-cela. _Contre-mesure: "Non mais oui."_
-* Pourquoi ceci-cela? _Contre-mesure: "Parce que."_
-* J'aimerais comprendre ceci-cela. _Contre-mesure: "Ok."_
-* Et moi j'te dit que ceci-cela? _Contre-mesure: "Et moi je te dis que: 'je te dis que je te dis.'"_
-* Comment ça ceci cela? _Contre-mesure: "Comment ça comment ça ceci-cela?"_
-* moi-je ceci cela? _Contre-mesure: Hélas, pas grand chose à faire, juste "grandi(e) un peu" (sous-entendu, fais un effort)._
-> Plus généralement, tout ce qui est fait pour agacer, du genre émettre une question, appeler par le prénom, imposer son commentaire de merde à autre que soi, PT plus haut que son cul dans son cul croyant que c'est le cul d'un autre alors que non.
 
-### Etre poli ou sincère, il faut choisir 
-**Etre poli ou non peu être non-sincère. Cela dépend du contexte. Du faite, dans l'expression, le contexte peut-être posé avant ou après la politesse.**
-  
-Exemples:
-* Je suis désolé [politesse] de ne pas être désolé [contexte]. Auto-sincérité préservée.
-* Il se fait tard [contexte], merci de bien vouloir partir [politesse]. Sous-entendu avant que je te démonte [façon puzzle](https://fr.wikipedia.org/wiki/Les_Tontons_flingueurs).
-
-***
-***
-# Warning: [H2G2](https://www.primevideo.com/detail/H2G2-Le-Guide-du-voyageur-galactique/0T64258NUYM9KMY549SUWRJK2C?_encoding=UTF8&language=fr_FR) Volume II
-_(timestamp: 10:12am (UTC+2) le 14/06/2023)_
 ## _The final explanation of 42_
 **(Spoiler Alert) The answer is [42](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#natural-division-morphic-42) = XY**
   
@@ -346,29 +181,6 @@ Thank you for reading bleeders.
 
 (oh boy)
 
-## _Mise en relation de et par Psyché._
-Une espèce animale se défini par sa compatibilité sexuelle **(EROS)** et par l'affecte qui lui est rattaché **(PATHOS)**.  
-_L'Univers nous éparpille et Psyché nous rassemble._  
-
-> **Psyché** en est l'interface.
-  
-Soit **[A, B, C, D]**
-* Le couple **A** et **D** sont Conscience.
-* Le couple **B** et **C** sont Psyché.
-  
-> **Warning: Prendre en compte:**
-> * **Vessie & lanterne <=> [De Carabistouilles à Tarabistouilles.](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-jeu-de-lours)**
-> * Contexte de l'émetteur et interprétation du récepteur.
-> Comme au **téléphone Arabe** auquel nous jouions en école primaire, de la source à la sortie il n'y a que des distorsions.
-> _"Quand tu émets une interprétation, tu es **Contexte**. Quand tu reçois, tu es **Interprétation** dans ton propre contexte"_. On dit alors qu'il y a eu **distorsions** d'un contexte à l'autre.
-> * D'un point de vue **algorithmique**, on peut noter la séquence comme suit:
-> * * **Pierre**: [Postule et Emet à Paul]
-> * * Paul: [Reçoit Pierre, Interprète et Emet à Jacques]
-> * * Jacques: [Reçoit Paul, Interprète et  Emet à Jean]
-> * * Jean: [Reçoit Jacques, Interprète et  Emet à **Pierre**]
-> * * **Pierre**: [Reçoit Jean & Compare avec son Postulat]
-  
-***
 
 
 ***
@@ -376,26 +188,13 @@ Symétrie Endogène et Éxogène
 
 Symétrie parallèle et symétrie centrale
 
-```
-(22) Pardonner/Excuser
-Avancer/Reculer
 
-Combis
-  ├ 
-```
 
-> Attention au Prosélytisme exacerbé: Ne pas dire à l'autre 2 trucs
+> Fuck that shit #1: What he has to do.
 >  
-> Truc numéro #1: What he has to do.
->  
-> truc numéro #2: What he has to be.
+> Fuck that shit #2: What he has to be.
   
-Exemple à ne pas suivre:
-_"Le monde ce divisant en deux catégorie, nous pouvons établir de façon strictement rigoureuse qu'il existe ceux qui ont un flingue et ceux qui ont une pelle._
-  
-_Toi, tu creuses."_
 
-[extrait](https://youtu.be/hCRZicO9Bhk)
 
 ***
 Qui peut le plus peut le moins. Ni plus, ni moins.
@@ -413,17 +212,3 @@ Who can more can less. No more, no less.
 
 [**LordGrrr**](https://www.facebook.com/laurent.beysson)
 ***
-
-##
-### Inside Physical World
-Pourquoi la réalité dépasse t-elle toujours la fiction?  
-Réponse:   
-**La réalité dépasse toujours la fiction car la fiction est issu de la Réalité.**   
-
-De la même manière, on peut dire que la **Conscience** est une **Interface** pour l'**Univers** car elle est issue de l'**Univers**.
-
-##
-[![download](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f83b26fd-2195-4377-987d-4fee28080f4b)  
-Laurent Beysson's escape strategy](https://youtu.be/tBxYzhIRCRo?si=MV1fTCocMC01ywfY)  
-  
-[With all my Love Mister Gilliam](https://www.google.com/search?q=terry+gilliam)  
