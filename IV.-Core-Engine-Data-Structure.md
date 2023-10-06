@@ -34,7 +34,9 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 ```
 1; 2; 22222222222222222222222222222222222222222222222222...
                       ↑
-                 [-1; 0; +1; +2]             
+                 [-1; 0; +1; +2]  
+                      ↕
+             [-2; -1; 0; +1]               
 ```
 ## Cube-Kicker Engine
 **Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location**  
