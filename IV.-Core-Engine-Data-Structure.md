@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:26
+19:35
 vendredi 6 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -31,7 +31,7 @@ Also that Order as a immanent character property and Chaos a transcendent one.
   
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip. **A Time sequence occurs**.
 
-### Twenty two of the First-Time
+### Twenty two of the First-Time (Reading mode)
 ```
                              [-2; -1; 0; +1] 
                                       ↕
