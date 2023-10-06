@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:17
+19:25
 vendredi 6 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -32,11 +32,15 @@ Also that Order as a immanent character property and Chaos a transcendent one.
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip. **A Time sequence occurs**.
 
 ```
-1; 2; 22222222222222222222222222222222222222222222222222...
-                      ↑
-                 [-1; 0; +1; +2]  
-                      ↕
-             [-2; -1; 0; +1]               
+                             [-2; -1; 0; +1] 
+                                      ↕
+                                 [-1; 0; +1; +2]
+#A: 1; 2 ↘                            ↓
+#R:       22222222222222222222222222222222222222222222222222...
+#B: 1; 2 ↗             ↑
+                  [-1; 0; +1; +2]  
+                       ↕
+              [-2; -1; 0; +1]               
 ```
 ## Cube-Kicker Engine
 **Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location**  
