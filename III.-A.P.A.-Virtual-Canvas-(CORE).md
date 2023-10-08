@@ -245,18 +245,13 @@ Context Process(Context c, int cnt) {
             return(c);
          break;
 
-      otherwise:  // c.phase = PhaseType.Echo;
-         if (c.layer == Layer.Hardware)
-            AutoShutdown(c);
-         else if (c.layer == Layer.Middleware)
-            Isolate(c);
-         else if (c.layer == Layer.Software)
-            Destroy(c);
-
-         return(c);
-
-         break;
-   }
+      default:  
+         switch(c.layer) {
+             case Layer.Hardware: AutoShutdown(ref c); break;
+             case Layer.Middleware: Isolate(ref c); break;
+             case Layer.Software: Destroy(ref c); break,
+             default: {something}(ref c); break;
+        }
 }
 
 ```
