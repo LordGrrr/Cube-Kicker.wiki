@@ -37,6 +37,15 @@ Xand Xand ⇒ Xand      Xand Xand ⇒ Xor
 Related to Fourier series.
 ### Yor, Navigation A path or B path
 Yor is for pathway rooting  
+```
+switch(x) {
+    case A: {something_a}; break;
+    case B: {something_b}; break;
+    default:
+        {exception};
+        break;
+}
+```
   
 ![rooting Yor drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/53eae767-468e-4988-a8cd-7cca2cabfe43)
 
