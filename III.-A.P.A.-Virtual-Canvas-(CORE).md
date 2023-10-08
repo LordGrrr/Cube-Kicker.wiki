@@ -41,6 +41,7 @@ Yor is for pathway rooting
 switch(x) {
     case A: {something_a}; break;
     case B: {something_b}; break;
+    case n: ...; break;
     default:
         {exception};
         break;
