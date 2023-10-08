@@ -37,7 +37,7 @@ Xand Xand ⇒ Xand      Xand Xand ⇒ Xor
 Related to Fourier series.
 ### Yor, Navigation A path or B path
 Yor is for pathway rooting  
-```
+```C#
 switch(x) {
     case A: {something_a}; break;
     case B: {something_b}; break;
