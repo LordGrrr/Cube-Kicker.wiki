@@ -86,7 +86,8 @@ Stream
 
 By the Sample's branch, association process can be perform by inference.  
  
-![FFT-spectrum](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/6cae96d5-edad-4437-a463-86d05a512850)
+![images](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/0dc04bbf-cf92-43d8-a63a-7731571efae4)
+![271861417-6cae96d5-edad-4437-a463-86d05a512850](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/a777dcb2-a8c3-4315-9313-4ea0ca36c832)
 
 **Same method for Optical _gaps_**   
 ![Sans titre](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/aa5eabe0-0f4f-4a07-b28e-592ba780d7c9)
