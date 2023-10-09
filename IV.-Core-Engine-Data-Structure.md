@@ -49,7 +49,7 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 (unpredectible) ⇒ (exchange run-away, magnetism & gravity) ⇔ (delay, strategy) ⇒   (means of action)
   (Hardware)    ⇒             (Middleware)                 ⇔    (Softawre)     ⇒ (Middleware/Hardware) 
 ```
-
+* 2 fields (gravity and magnetism) overlapping for topology, 4 run-away trajectories to build structures and therefor interact with the 2 fields.
   
 ## Protocol
 ### Club Spirit
