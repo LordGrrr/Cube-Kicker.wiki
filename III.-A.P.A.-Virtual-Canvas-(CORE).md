@@ -33,6 +33,7 @@ Xand Xand ⇒ Xand      Xand Xand ⇒ Xor
 
 **Association can be done by Vector matching as well as by inference.**  
 ![images](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/0dc04bbf-cf92-43d8-a63a-7731571efae4)
+![271861417-6cae96d5-edad-4437-a463-86d05a512850](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/a777dcb2-a8c3-4315-9313-4ea0ca36c832)
 
 Related to Fourier series.
 ### Yor, Navigation A path or B path
