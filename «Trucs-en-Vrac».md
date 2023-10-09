@@ -5,7 +5,7 @@ De **1st In last Out** à **1st In 1st Out** et vice-versa
 1. Terre, Soleil, Lune.
 2. Présent Constant _dans lequel il y a tout les mouvements_.
 3. Un espace causal.
-4. Un sac de _patates_ avec des quantités et un sac avec des évènements.
+4. Un ensemble avec des quantités et un ensemble avec des évènements.
 
 
 
