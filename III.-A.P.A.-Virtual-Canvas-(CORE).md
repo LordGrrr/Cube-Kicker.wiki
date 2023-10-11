@@ -93,7 +93,8 @@ switch(x) {
 ![Cube-Kicker_ algo drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/839eaecb-6825-482b-bd51-789c3920c422)
  
 
-## It's full of Vectors
+# It's full of Vectors
+## Main Carrier
 ```
                              [-2; -1; 0; +1] 
                                       ↕
