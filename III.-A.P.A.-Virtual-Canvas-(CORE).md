@@ -203,11 +203,11 @@ void Treat(Context c) {
 _There is always a Delta between two things._  
 
 ```C#
-~ Depends on.
+~ Depends on. 
 - Causal.
-Time sequence: [0][1][2]~[3]-[4]
-
-PhaseType = {Echo, Support, Trigger, Reconstruction, Buffering,  Vector}
+Time sequence: [0][1][2]~[3]-[4] 
+             
+PhaseType = {Echo, Support, Trigger, Reconstruction, Buffering,  Vector} 
 
 Phase description:
    #0:[A/D] Impulse / Echo
@@ -215,12 +215,16 @@ Phase description:
    #2:[C/B] Reconstruction / Support 
    #3:[D/A] Vector / Impulse
 
-int cnt = Iteration Counter [0 to 4]
+PhaseType.Echo => Kinetics 
+PhaseType.Vector => Motion
+PhaseType.Trigger => Iteration(+1)
+PhaseType.Support => Representation 
+PhaseType.Reconstruction => Representation 
 ```
 ```C#
-Context Process(Context c, int cnt) {
+Context Process(Context c, int cnt) { 
 
-   switch(Context.phase) {
+   switch(Context.phase) { 
       case PhaseType.Impulsion: 
          if (c.association)
             Context.phase = PhaseType.Support;
