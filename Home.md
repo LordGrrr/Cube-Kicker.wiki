@@ -4,7 +4,7 @@
 ```ruby
 🥇 Algorithmie   
 🥈 Chrono-Sphere aggregation   
-🥉 Semantic Search Engine (In partnership with Google as futur buyer)
+🥉 Semantic Search Engine
 👍 Core-Engine of Escape-Game tech workout project
 👍 First Game: CubeKicker  
 ```
