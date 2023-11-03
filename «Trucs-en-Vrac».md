@@ -64,7 +64,7 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
 * _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).  
 * _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
 * _Mettre dehors dedans **alors que** dedans est un autre ailleurs._  
-* _OneShot **and** FirstShot_ (ouverture de parenthèse et première impression).  
+* _OneShot **and** FirstTime_ (ouverture de parenthèse et première impression).  
 * _Philosophe **avec** Philologue_ (l'un conceptualise et l'autre transporte).  
 * _l'exception qui confirme la règle **avec** pile poil l'inverse_ (Qu'est-ce que cette non-règle est venu faire dans les manuels d'école ?)
 
