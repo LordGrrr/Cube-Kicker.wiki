@@ -447,10 +447,10 @@ Weight Division
 
 Par analogie avec Conscience:
 * A: Lucide
-* B: Cogitium
+* B: Cogitium  
 ----- plan conscient
 * C: Harmonie
-* D: épiphénomène
+* D: épiphénomène  
 ----- support du plan conscient
 
 ## Switches (22)
