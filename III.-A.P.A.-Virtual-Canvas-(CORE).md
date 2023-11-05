@@ -445,6 +445,12 @@ Weight Division
 ```
 > Α:_1x 4 et Ω:11 x 2_
 
+Par analogie avec Conscience:
+* A: Lucide
+* B: Cogitium
+* C: Harmonie
+* D: épiphénomène
+
 ## Switches (22)
 
 <details>
