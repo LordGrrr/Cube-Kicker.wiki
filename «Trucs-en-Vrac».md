@@ -69,11 +69,11 @@ Si les galaxies s'effondrent sur elles-mêmes à l'infini, cela ne donnerait-il 
 * _Bouillabaisse_ **avec** _vert caca d'oie_ (point de départ **avec** point d'arrivé).  
 * _Constante de Planck_ **avec** _le nombre PI_ (linéaire scalaire **avec** linéaire circulaire).  
 * _Trajectoire de moindre énergie_ **avec** _trajectoire de moindre effort_.  
-* _Mettre dehors dedans **alors que** dedans est un autre ailleurs._  
-* _OneShot **and** FirstTime_ (ouverture de parenthèse et première impression).  
-* _Philosophe **avec** Philologue_ (l'un conceptualise et l'autre transporte).  
-* _l'exception qui confirme la règle **avec** pile poil l'inverse_ (Qu'est-ce que cette non-règle est venu faire dans les manuels d'école ?)
-
+* _Mettre dehors dedans_ **alors que** _dedans est un autre ailleurs._  
+* _OneShot_ **and** _FirstTime_ (ouverture de parenthèse et première impression).  
+* _Philosophe_ **avec** _Philologue_ (l'un conceptualise et l'autre transporte).  
+* _l'exception qui confirme_ la règle **avec** _pile poil l'inverse_ (Qu'est-ce que cette non-règle est venu faire dans les manuels d'école ?).
+* _Qui ne dit rien consent_ **avec** _tais-toi et fait ce que l'on te dit esclave_ (Bande de petites merdes. Vous êtes morts).
 
 ## Les mots
 * Les mots sont avant tout du **son**, de l'acoustique. Nous les **percevons** grâce et par les zozores dès le plus jeune âge et surtout par contact vibratoire cutané (alias Maman).
