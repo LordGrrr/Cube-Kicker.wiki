@@ -290,10 +290,21 @@ Unité
 * Second Coding generate data coding itself
   
 ![rosas drawio _f9](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b19c8b31-d4db-4fd4-ac18-bd8c0fcdc91c)
-
+# Generator, Motor and Engine
+Where Generator = Stream + Filter
+```ruby
+Module set:
+lv 1- Stream 
+lv 2- Filtering
+lv 3- Motor (Going to one state to another) 
+lv 4- Engine (macro-moteur) (Generate combinations) 
+```
+![generator_engine_motor drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/daf769a1-83e1-41cb-ab1f-750204f781af)
 ## Diagrams of factorial 4
 ### 1-2-3-4 & 1-3-2-4
+
 ![factorial 4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/84e864ef-10d1-48a5-9aac-21b193a55518)
+
 
 # Stereoscopy
 ## Optical Matrices
