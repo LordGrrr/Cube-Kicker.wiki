@@ -1,4 +1,7 @@
-### 🇺🇸  & 🇫🇷 
+#
+![First-one](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/1a24bb32-b618-435e-aef8-38ce5685a5a9)
+
+## 🇺🇸  & 🇫🇷 
 **Auteurs: Laurent BEYSSON**  
 パワー: [_"La mémoire défini l'Humanité et nul ne sait définir ce qu'est la mémoire."_](https://ja.wikipedia.org/wiki/GHOST_IN_THE_SHELL_/_%E6%94%BB%E6%AE%BB%E6%A9%9F%E5%8B%95%E9%9A%8A)
 
