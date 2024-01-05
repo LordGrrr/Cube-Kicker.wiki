@@ -68,7 +68,7 @@ steps:
 5. #4 action, or NOT
 ```
 ## CANVAS
-### Modes
+### Methods
 ```
 Additive Mode: (Navigation, process, ...)
 Nothing OR something [0,1]
@@ -78,7 +78,7 @@ Differential Mode: (Measurement, analysis, ...)
 Difference of something [+, -]
 
 ```
-Buffer 'n' Stack
+### Buffer 'n' Stack
 ```
 Mode A:
 _Additive Mode_ feeds Differential **Buffer**.  
