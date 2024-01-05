@@ -82,19 +82,19 @@ Difference of something [+, -]
 ```
 Mode A:
 Additive Mode feeds Differential **Buffer**.  
-Differential Mode feed Additive **Stack**.  
+Differential Mode feeds Additive **Stack**.  
 
 Mode B:
 Additive Mode feeds Differential **Stack**.  
-Differential Mode feed Additive **Buffer**.  
+Differential Mode feeds Additive **Buffer**.  
 
 Mode C:
 Additive Mode feeds Differential **Buffer**.  
-Differential Mode feed Additive **Buffer**.  
+Differential Mode feeds Additive **Buffer**.  
 
 Mode D:
 _Additive Mode_ feeds Differential **Stack**.  
-_Differential Mode_ feed Additive **Stack**.  
+_Differential Mode_ feeds Additive **Stack**.  
 ```
 ##
 ## Time _Topology_ from Sequences of Events
