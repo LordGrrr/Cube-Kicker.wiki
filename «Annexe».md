@@ -30,7 +30,7 @@ fabric / tissu
 8! ⇝ 9!  = (3 'x '2)
 9! ⇝ 10!  = (3)(288)
 ```
-Note:  Negation can come from the an absence of semantic fabric Or a contraindication
+Note:  Negation can come from an absence of semantic fabric that leads to a contradiction
 ##
 ## Nexus Digital (44)
 ```
