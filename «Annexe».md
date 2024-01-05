@@ -67,12 +67,17 @@ steps:
 4. {something}
 5. #4 action, or NOT
 ```
+###
+_Additive Mode_ feeds Differential **Buffer**.  
+_Differential Mode_ feed Additive **Stack**.  
+
 ```
 Additive Mode: (Navigation, process, ...)
 Nothing OR something [0,1]
 
 Differential Mode: (Measurement, analyse, ...) 
 Difference of something [+, -]
+
 ```
 ##
 ## Time _Topology_ from Sequences of Events
