@@ -93,8 +93,8 @@ Additive Mode feeds Differential **Buffer**.
 Differential Mode feeds Additive **Buffer**.  
 
 Mode D:
-_Additive Mode_ feeds Differential **Stack**.  
-_Differential Mode_ feeds Additive **Stack**.  
+Additive Mode feeds Differential **Stack**.  
+Differential Mode feeds Additive **Stack**.  
 ```
 ##
 ## Time _Topology_ from Sequences of Events
