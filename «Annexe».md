@@ -81,16 +81,16 @@ Difference of something [+, -]
 ### Buffer 'n' Stack
 ```
 Mode A:
-_Additive Mode_ feeds Differential **Buffer**.  
-_Differential Mode_ feed Additive **Stack**.  
+Additive Mode feeds Differential **Buffer**.  
+Differential Mode feed Additive **Stack**.  
 
 Mode B:
-_Additive Mode_ feeds Differential **Stack**.  
-_Differential Mode_ feed Additive **Buffer**.  
+Additive Mode feeds Differential **Stack**.  
+Differential Mode feed Additive **Buffer**.  
 
 Mode C:
-_Additive Mode_ feeds Differential **Buffer**.  
-_Differential Mode_ feed Additive **Buffer**.  
+Additive Mode feeds Differential **Buffer**.  
+Differential Mode feed Additive **Buffer**.  
 
 Mode D:
 _Additive Mode_ feeds Differential **Stack**.  
