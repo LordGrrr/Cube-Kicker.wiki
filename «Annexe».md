@@ -67,17 +67,34 @@ steps:
 4. {something}
 5. #4 action, or NOT
 ```
-###
-_Additive Mode_ feeds Differential **Buffer**.  
-_Differential Mode_ feed Additive **Stack**.  
-
+## CANVAS
+### Modes
 ```
 Additive Mode: (Navigation, process, ...)
 Nothing OR something [0,1]
-
-Differential Mode: (Measurement, analyse, ...) 
+```
+```
+Differential Mode: (Measurement, analysis, ...) 
 Difference of something [+, -]
 
+```
+Buffer 'n' Stack
+```
+Mode A:
+_Additive Mode_ feeds Differential **Buffer**.  
+_Differential Mode_ feed Additive **Stack**.  
+
+Mode B:
+_Additive Mode_ feeds Differential **Stack**.  
+_Differential Mode_ feed Additive **Buffer**.  
+
+Mode C:
+_Additive Mode_ feeds Differential **Buffer**.  
+_Differential Mode_ feed Additive **Buffer**.  
+
+Mode D:
+_Additive Mode_ feeds Differential **Stack**.  
+_Differential Mode_ feed Additive **Stack**.  
 ```
 ##
 ## Time _Topology_ from Sequences of Events
