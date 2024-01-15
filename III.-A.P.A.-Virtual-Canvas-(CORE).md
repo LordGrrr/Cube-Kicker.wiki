@@ -9,9 +9,9 @@
 # Aggregation and dynamic digital storage model
 ## Agrégation et Entropie
 ```ruby
-Structures <-> Informations
-Informations -> Structures = Agrégation
-Structures -> Informations = Entropie
+Structures ⇔ Informations
+Informations ⇒ Structures = Agrégation
+Structures ⇒ Informations = Entropie
 ```
 ## Modèle d'agrégation et de stockage dynamique digital 
 # Robotics Club
