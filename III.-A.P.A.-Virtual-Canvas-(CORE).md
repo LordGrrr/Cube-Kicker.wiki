@@ -10,8 +10,8 @@
 ## Agrégation et Entropie
 ```ruby
 Structures ⇔ Informations
-Informations ⇒ Structures = Agrégation
-Structures ⇒ Informations = Entropie
+Agrégation: Informations ⇒ Structures 
+Entropie: Structures ⇒ Informations 
 ```
 ## Modèle d'agrégation et de stockage dynamique digital 
 # Robotics Club
