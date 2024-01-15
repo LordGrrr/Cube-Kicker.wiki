@@ -5,6 +5,8 @@ Informations -> Structures = Agrégation
 Structures -> Informations = Entropie
 ```
 ## sub
+![First-one](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/1a24bb32-b618-435e-aef8-38ce5685a5a9)
+###
 ![20231114_094319](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/97d2bb25-60c4-4b92-8b0f-3c7c53779eda)
 ![20231114_094533](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/7bbc2456-4e9f-4006-b4f5-c078812fb940)
 
