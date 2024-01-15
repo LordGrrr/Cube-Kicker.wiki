@@ -7,6 +7,12 @@
 
 
 # Aggregation and dynamic digital storage model
+## Agrégation et Entropie
+```ruby
+Structures <-> Informations
+Informations -> Structures = Agrégation
+Structures -> Informations = Entropie
+```
 ## Modèle d'agrégation et de stockage dynamique digital 
 # Robotics Club
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
