@@ -13,6 +13,11 @@ Structures ⇔ Informations
 Agrégation: Informations ⇒ Structures 
 Entropie: Structures ⇒ Informations 
 ```
+> **Example: The digestive tract**  
+> What enters the mouth is highly sophisticated and comes from gardening and cooking.  
+> The food structure is decompose to take from it what the body needs and rearranged as poo for further process outside the body. 
+  
+> The cold crosses the heat and therefore, the heat _knows_ how to go towards the cold.
 ## Modèle d'agrégation et de stockage dynamique digital 
 # Robotics Club
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
