@@ -4,7 +4,7 @@ Structures <-> Informations
 Informations -> Structures = Agrégation
 Structures -> Informations = Entropie
 ```
-
+##
 De **1st In last Out** à **1st In 1st Out** et vice-versa
 ## 
 **Qu'est-ce qu'un fantassin?**
