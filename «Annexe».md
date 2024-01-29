@@ -5,7 +5,9 @@ Informations -> Structures = Agrégation
 Structures -> Informations = Entropie
 ```
 It all started from that:  
-![20240129_063058](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/aaa676b2-8bcc-432d-b0a8-a49e27e19d03)
+![20240129_063058](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/aaa676b2-8bcc-432d-b0a8-a49e27e19d03)  
+F pour Filles (Girls)  
+G pour Garçons (Boys)  
 
 ## sub
 ![First-one](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/1a24bb32-b618-435e-aef8-38ce5685a5a9)
