@@ -195,7 +195,7 @@ o⚪⚫⚪⚫ #3a
 > **Attract and Repulse**
   
 **Attraction** et **Répulsion** sont les deux actions possibles sur une **Particule** dans son Champs (ensemble de **Block-Field**).
-* **Classique**: _Magnétisme ou Similitude_
+* **Classique**: _Magnétisme où Similitude_
    
 **OU**
   
