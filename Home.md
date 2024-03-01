@@ -22,7 +22,7 @@ Cube-Kicker belongs to the **manufactured intelligence** field. Manufactured int
 
 
 ##
-# A.P.A. 
+# A.P.A._(c.h.e.)_
 _**A**utomated **P**ilot **A**ssistant / **A**ssistant **P**ilote **A**utomatisé_
   
 The A.P.A. is the interface between the Human, the computer and the Physics. It deals with immanent parameters as well as transcendent, knowing that the transcendent parameters are immanent to the program.
