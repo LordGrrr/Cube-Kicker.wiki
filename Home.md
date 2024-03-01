@@ -35,9 +35,10 @@ The A.P.A.'s **Canvas** Deals with the [seed](https://github.com/LordGrrr/Cube-K
 
 ![Decagon_small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fdf70018-49ab-4c96-854a-c4d28c76db48)
   
-Conceptuellement parlant, un A.P.A. est destiné **aux systèmes critiques**. C.à.d. ayant en charge du vivant.
+🇫🇷 Conceptuellement parlant, un A.P.A. est destiné **aux systèmes critiques**. C.à.d. ayant en charge du vivant.
 Le contrôle doit donc impérativement rester à l'humain. L'A.P.A. se doit donc d'avoir une réponse instantanée lors d'une action effectuée par un humain car si cela ne répond pas il faut alors immédiatement pouvoir trouver une autre action à entreprendre afin de garantir un maximum de sécurité.
 
+🇺🇸 Conceptually speaking, an A.P.A. is intended for critical systems. I.e. responsible for the living. Control must therefore imperatively remain with humans. The A.P.A. must therefore have an instantaneous response during an action carried out by a human because if this does not respond we must then immediately be able to find another action to undertake in order to guarantee maximum security.
 
 ## Inspiration
 * [Jean-Pierre PETIT](https://www.jp-petit.org/)
