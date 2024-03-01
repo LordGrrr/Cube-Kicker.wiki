@@ -34,8 +34,9 @@ The player choose association and the A.P.A. takes over when it understand somet
 The A.P.A.'s **Canvas** Deals with the [seed](https://github.com/LordGrrr/Cube-Kicker/wiki/II.-Scalar-Structures#black-seed-first) **22**:
 
 ![Decagon_small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fdf70018-49ab-4c96-854a-c4d28c76db48)
-
-
+  
+Conceptuellement parlant, un A.P.A. est destiné **aux systèmes critiques**. C.à.d. ayant en charge du vivant.
+Le contrôle doit donc impérativement rester à l'humain. L'A.P.A. se doit donc d'avoir une réponse instantanée lors d'une action effectuée par un humain car si cela ne répond pas il faut alors immédiatement pouvoir trouver une autre action à entreprendre afin de garantir un maximum de sécurité.
 
 
 ## Inspiration
