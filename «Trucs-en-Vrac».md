@@ -210,9 +210,9 @@ Symétrie parallèle et symétrie centrale
 
 
 ***
-Qui peut le plus peut le moins. Ni plus, ni moins.
+Qui peut le plus peut le moins, sinon cela est autre chose. Ni plus, ni moins.
   
-Who can more can less. No more, no less.
+Who can do more can do less, otherwise it's something else. No more, no less.
 ***
 (en) _"We operate on our invariants (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
