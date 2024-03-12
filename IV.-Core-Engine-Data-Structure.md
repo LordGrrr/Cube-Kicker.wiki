@@ -42,7 +42,7 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
 set {0; 1; 2; 3; 4}
 operators {-1; +1; inv}
 Gravific Engine: Look n Say (22) only (LnS)
-   ↓ Natural itération
+                 ↓ Natural itération
 * for detection (ex: symetric sym* and/or similitude)
 ⇄ can be derived in a rotation.
 (0) Transversal linkable
