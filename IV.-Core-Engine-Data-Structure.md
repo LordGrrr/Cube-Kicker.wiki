@@ -24,7 +24,10 @@ No unpredictable wrong configurations possible.
 Also that Order as a immanent character property and Chaos a transcendent one.    
   
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip. **A Time sequence occurs**.
-
+## Cube-Kicker Engine
+**Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location**  
+  
+**Système d'auto-gestion dynamique, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux**
 ### Twenty two of the First-Time (Reading mode)
 ```
                              [-2; -1; 0; +1] 
@@ -58,11 +61,8 @@ seq:             LnS
                  ..        (21*) ⇒ 2(0) ⇒ bank
                  ↓↓
 ```
-## Cube-Kicker Engine
-**Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location**  
-  
-**Système d'auto-gestion dynamique, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux**
 
+![Canvas_A P A drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/4419665f-3bf4-4051-b94f-414cb2310dd2)
 
 ##
 ``` 
