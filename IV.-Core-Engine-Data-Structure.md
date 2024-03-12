@@ -25,6 +25,7 @@ No unpredictable wrong configurations possible.
 Also that Order as a immanent character property and Chaos a transcendent one.    
   
 Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. Therefor an _auto-organisation_ take place and the data start to evoluate on its strip. **A Time sequence occurs**.
+Tag: Les boites de mimiChedru. Order emerge from chaos (tempo part).
 ## Cube-Kicker Engine
 **Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location**  
   
