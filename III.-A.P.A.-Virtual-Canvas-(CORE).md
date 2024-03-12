@@ -135,7 +135,7 @@ Exogenous: What comes from outside.
 
 1 +> 1 ⇒ 1
 1 -> 1 ⇒ 0
-Either there is something or there is nothing.
+Either there is something or there is nothing. 
 Soit il y a quelque chose, soit il n'y a rien.
 ```
 
@@ -218,7 +218,7 @@ void Treat(Context c) {
 ```
 ## Tempo
 ### Recursive Process
-_There is always a Delta between two things._  
+_There is always a Delta between two things. Otherwise it is the same thing._  
 
 ```C#
 ~ Depends on. 
