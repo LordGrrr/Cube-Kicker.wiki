@@ -72,7 +72,7 @@ seq:             LnS
 (unpredectible) ⇒ (exchange run-away, magnetism & gravity) ⇔ (delay, strategy) ⇒   (means of action)
   (Hardware)    ⇒             (Middleware)                 ⇔    (Softawre)     ⇒ (Middleware/Hardware) 
 ```
-* 3 fields (gravity, electro-magnetism and both combined) overlapping for topology, 4 run-away trajectories to build structures and therefor interact with the 3 fields. From trajectories emerge a third field with it's own topology.
+* 3 fields (gravity, electro-magnetism and both combined) overlapping for topology, 4 run-away trajectories to build structures and therefor interact with the 3 fields. From trajectories emerge a new dimension with it's own topology.
   
 ## Protocol
 ### Club Spirit
