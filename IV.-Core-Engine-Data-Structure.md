@@ -37,6 +37,27 @@ Data flows from _somewhere_ towards a **Strip**. It appears randomly all along. 
                        ↕
               [-2; -1; 0; +1]               
 ```
+```
+1 stream of 2 cats and 2 elts
+set {0; 1; 2; 3; 4}
+operators {-1; +1; inv}
+Gravific Engine: Look n Say (22) only (LnS)
+* for detection (ex: symetric sym* and/or similitude)
+⇄ can be derived in a rotation.
+↓ Natural itération
+(0) Transversal linkable
+
+seq:             LnS
+                 22
+                 22 [-1] ⇒  21   ⇒ 2(0) ⇒ bank
+                 22         inv
+ 24 ⇐ 23 ⇐ [+1] 22         12   ⇒  11  ⇒ 1(0)
+ inv  inv        ..          ↓      sym*
+ 42   32         ..          ↓      1⇄1 ⇒ (0)2 ⇒ bank
+                 ..         LnS     inv          
+                 ..        (21*) ⇒ 2(0) ⇒ bank
+                 ↓↓
+```
 ## Cube-Kicker Engine
 **Dynamic self-management system, tracing the evolution of each situation according to each locality or action at location**  
   
