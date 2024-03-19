@@ -44,25 +44,30 @@ _Tag: **Les boites** de mimiChedru. Order (recurrence part) emerge from chaos (t
 ```
 ```
 1 stream of 2 cats and 2 elts
-set {0; 1; 2; 3; 4}
+set {0*; 1; 2; 3; 4*}
+* stop digit
 operators {-1; +1; inv}
 Gravific Engine: Look n Say (22) only (LnS)
                  ↓ Natural itération
-* for detection (ex: symetric sym* and/or similitude)
 ⇄ can be derived in a rotation.
 (0) Transversal linkable
 
-seq:             LnS
-                 22
-                 22 [-1] ⇒  21   ⇒ 2(0) ⇒ bank
-                 22         inv
- 24 ⇐ 23 ⇐ [+1] 22         12   ⇒  11  ⇒ 1(0)
- inv  inv        ..          ↓      sym*
- 42   32         ..          ↓      1⇄1 ⇒ (0)2 ⇒ bank
-                 ..         LnS               
-                 ..        (21*) ⇒ 2(0) ⇒ bank
-                 ↓↓
-```
+seq:                                LnS
+                                     22
+                                     22 [-1] ⇒  21   ⇒ 2(0) ⇒ bank
+                                     22         inv
+                     24 ⇐ 23 ⇐ [+1] 22         12   ⇒  11  ⇒ 1(0)
+                     inv   ↓         ..                 sym
+          44 ⇐ 43 ⇐ 42    ↓         ..                 1⇄1 ⇒ (0)2 ⇒ bank
+           ↓   inv        inv        ..                         
+          sym  34 ⇐ 33 ⇐ 32         ..         
+          4⇄4  ↓     ↓    ↓          ..
+               ↓     ↓    ↓          ..
+              LnS   sym   ↓          ..
+             (34)⇐ 3⇄3   ↓          ..
+                         inv         ..
+                         (23)
+``` 
 
 ![Canvas_A P A drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/4419665f-3bf4-4051-b94f-414cb2310dd2)
 
