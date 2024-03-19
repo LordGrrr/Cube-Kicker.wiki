@@ -579,6 +579,10 @@ $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
 Dream Team Alpha BEYSSON online.
 Same player shoot again et bonne journée.
 ```
+
+# Main CORE
+![curves drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/08ad6b0c-c735-42f3-af40-dd0ec7115a43)
+
 ## Domaine de Psyché
 **Relation** entre distance spatiale & distance temporelle
 ## Domaine de Conscience
