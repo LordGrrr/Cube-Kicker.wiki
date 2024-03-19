@@ -581,7 +581,8 @@ Same player shoot again et bonne journée.
 ```
 
 # Main CORE
-![curves drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/08ad6b0c-c735-42f3-af40-dd0ec7115a43)
+![curves drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/4734865a-2e9a-40cf-950b-b141ca8a39ff)
+_Big up to Makseans Denis for the red line._
 
 ## Domaine de Psyché
 **Relation** entre distance spatiale & distance temporelle
