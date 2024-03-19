@@ -44,7 +44,7 @@ _Tag: **Les boites** de mimiChedru. Order (recurrence part) emerge from chaos (t
 ```
 ```
 1 stream of 2 cats and 2 elts
-set {0*; 1; 2; 3; 4*}
+set {0*; 1; 2; 3; 4}
 * stop digit
 operators {-1; +1; inv}
 Gravific Engine: Look n Say (22) only (LnS)
