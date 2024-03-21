@@ -107,7 +107,8 @@ switch(x) {
   
 > Middleware / Software
 ### Algorithm Time-Linking
-![Cube-Kicker_ algo drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/839eaecb-6825-482b-bd51-789c3920c422)
+![Cube-Kicker_ algo drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/839eaecb-6825-482b-bd51-789c3920c422)  
+![algo-reduction drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f587d0b9-a318-4edb-8a5c-f2e21bcb0d07)
  
 
 # It's full of Vectors
