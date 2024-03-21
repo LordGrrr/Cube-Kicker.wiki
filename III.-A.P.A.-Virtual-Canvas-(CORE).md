@@ -25,6 +25,8 @@ Entropie: Structures ⇒ Informations
 # Robotics Club
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
+## Pass and Iterations
+A pass in composed of several Iterations.
 ## Xand and Xor
 **Hardware to Software**
 
