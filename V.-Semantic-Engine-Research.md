@@ -65,4 +65,5 @@ Therefor a [auto-direction] is taken. A Vector is born.
 ```
 
 ## Understanding through language
-![Entendement drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f3f7e3a1-40dd-4407-9f9e-61f205fbeced)
+![Entendement drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/f3f7e3a1-40dd-4407-9f9e-61f205fbeced)  
+![TempsZero drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/afed8831-f906-43e7-9270-b551cb490205)
