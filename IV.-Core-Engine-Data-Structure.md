@@ -1,4 +1,3 @@
-# This page is a synthesis of Paula, Fede & Lolo's work! BE AWARE (Grrrrrrrrr)
 ## It's a WORK IN PROGRESS
 _**“Consciousness is an interface for the Universe because it comes from the Universe”**_
   
