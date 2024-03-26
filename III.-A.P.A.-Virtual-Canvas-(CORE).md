@@ -47,7 +47,10 @@ Xand Xand ⇒ Xand      Xand Xand ⇒ Xor
 ```
 
 ## Yand ≠ Yor
-### Yand is a Vectors list attached to its Sample (YY222).
+**YOR** laisse une trace.  
+**YAND** Chemine en (21) YOR (12).  
+
+### (YY222) is a Vectors list attached to its Sample.
 ![Streams YY222 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b8f49100-1637-41bb-8deb-5194d3245c26)
 
 **Association can be done by Vector matching as well as by inference.**  
