@@ -55,16 +55,14 @@ seq:
                                      22 [-1] ⇒  21   ⇒ 20*
                                      22         inv
                      24*⇐ 23 ⇐ [+1] 22         12   ⇒  11  ⇒ 10*
-                     inv   ↓         ..          ↓      sym
-          44*⇐ 43 ⇐ 42    ↓         ..          ↓      1⇄1
-               inv        inv        ..         inv              
-               34*⇐ 33 ⇐ 32         ..        (21)
-                      ↓    ↓         ..
-                      ↓    ↓         ..
-                     sym   ↓         ..
-⇒                   3⇄3   ↓         ..
-                         inv         ..
-                         (23)
+                     inv   ↓         ..                 sym
+          44*⇐ 43 ⇐ 42    ↓         ..                 1⇄1
+               inv        inv        ..                        
+               34*⇐ 33 ⇐ 32         ..         
+                      ↓              ..
+                      ↓              ..
+                     sym             ..
+⇒                   3⇄3             ..
 ``` 
 ![(r2d2) drawio](https://github.com/LordGrrr/LordGrrr/assets/134517577/6fe432bc-3daf-48b0-80c7-b7228ceddeff)  
 ![Canvas_A P A drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/4419665f-3bf4-4051-b94f-414cb2310dd2)
