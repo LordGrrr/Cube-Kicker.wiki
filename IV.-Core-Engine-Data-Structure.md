@@ -46,12 +46,11 @@ _Tag: **Les boites** de mimiChedru. Order (recurrence part) emerge from chaos (t
 set {0*; 1; 2; 3; 4*}
 * stop digit
 operators {-1; +1; inv}
-Gravific Engine: Look n Say (22) only (LnS)
-                 ↓ Natural itération
+Gravific Engine: ↓ Natural itération
 ⇄ can be derived in a rotation.
 (0) Transversal linkable
 
-seq:                                LnS
+seq:                                 
                                      22
                                      22 [-1] ⇒  21   ⇒ 2(0)
                                      22         inv
