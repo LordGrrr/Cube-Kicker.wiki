@@ -481,7 +481,7 @@ Par analogie avec Conscience:
 ## Switches (22)
 
 <details>
-<summary> <b>2! + 2!</b> </summary>
+<summary> <b>2! * 2</b> </summary>
   
 ```
 a  (A  B)    b  (A  B) 
