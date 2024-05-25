@@ -181,58 +181,7 @@ Endo = Exo
 ```
 
 ### Stack Exception 
-```C#
-ExceptionType = {none, overflow, overload}
 
-void OnOverflow(Context c) {
-   c.exception = ExceptionType.overflow;
-   Treat(c);
-}
-
-void OnOverload(Context c) {
-   c.exception = ExceptionType.overload;
-   Treat(c);
-}
-
-void Treat(Context c) {
-
-   switch(c.layer) {
-      case Layer.hardware:
-         switch(c.exception) {
-            case ExceptionType.overload: {case_A}; break;
-            case ExceptionType.overflow: {case_B}; break;
-            default:
-               {something_else}
-               break;
-         }
-         break;
-
-      case Layer.middleware:
-         switch(c.exception) {
-            case ExceptionType.overload: {case_C}; break;
-            case ExceptionType.overflow: {case_D}; break;
-            default:
-               {something_else}
-               break;
-         }
-         break;
-
-      case Layer.software:
-         switch(c.exception) {
-            case ExceptionType.overload: {case_E};break;
-            case ExceptionType.overflow: {case_F};break;
-            default:
-               {something_else}
-               break;
-         }
-         break;
-
-      default:
-         {something_else}
-         break;
-   }
-}
-```
 ## Tempo
 ### Recursive Process
 _There is always a Delta between two things. Otherwise it is the same thing._  
@@ -256,60 +205,7 @@ PhaseType.Trigger => Iteration(+1)
 PhaseType.Support => Representation 
 PhaseType.Reconstruction => Representation 
 ```
-```C#
-Context Process(Context c, int cnt) { 
 
-   switch(Context.phase) { 
-      case PhaseType.Impulsion: 
-         if (c.association)
-            Context.phase = PhaseType.Support;
-         else
-            Context.phase = PhaseType.Reconstruction;
-
-         c = Process(c, 1);
-         break;
-
-      case PhaseType.Support:  
-         c.phase = PhaseType.Buffer;
-         c = Process(c, -1);
-         c.phase = PhaseType.Trigger;
-         if (c.association) {
-            Update_Buffer_Weight();
-            c = Process(c, 4);
-         }
-         else
-            c = Process(c, 2)
-         break;
-
-      case PhaseType.Trigger:
-         {something}
-         break; 
-
-      case PhaseType.Vector:
-         c = Process({something_else}, 0);
-         break; 
-
-      case PhaseType.Reconstruction:
-         c.phase = PhaseType.Buffering;
-         c = Process(c, 2); 
-
-         if !c.association
-            phase = PhaseType.Vector; 
-            c = Process({something_else}, 0);
-         else
-            return(c);
-         break;
-
-      default:  
-         switch(c.layer) {
-             case Layer.Hardware: AutoShutdown(ref c); break;
-             case Layer.Middleware: Isolate(ref c); break;
-             case Layer.Software: Destroy(ref c); break,
-             default: {something}(ref c); break;
-        }
-}
-
-```
   
 ```ruby
 > Quantity ⇒ Middleware/Software.   
