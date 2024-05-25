@@ -268,7 +268,7 @@ else if [cnt].phase == PhaseType.Association {
    fn = {something}
    exception  = ExceptionType.Association;
 }
-else if {
+else {
    #if Layer.hardware
       AutoShutdown({module});
    #end_if
@@ -280,9 +280,6 @@ else if {
    #if Layer.software
       Destroy({module});
    #end_if
-}
-else {
-   {what_the_duck}
 }
 
 Continue(A,B);
