@@ -281,6 +281,9 @@ else if {
       Destroy({module});
    #end_if
 }
+else {
+   {what_the_duck}
+}
 
 Continue(A,B);
 ```
