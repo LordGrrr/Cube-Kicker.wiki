@@ -113,8 +113,17 @@ switch(x) {
   
 > Middleware / Software
 ### Algorithm Time-Linking
+```
+Look'n'Say (J. Conway)
+seed (22) itération non-compressée:
+#0: 22
+#1: 12 12
+#1.1: 21 21 (rotation)
+#1.2: (22-1) -> 1 + 21 | 21 + 1 <- (22-1)
+             tempo  a(22)     b(22)
+```
 ![Cube-Kicker_ algo drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/839eaecb-6825-482b-bd51-789c3920c422)  
-![algo-reduction drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/8f092cca-4f17-4bd5-a7e2-049797db4e43)
+
 
 
 
