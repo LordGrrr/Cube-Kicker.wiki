@@ -14,7 +14,7 @@ Entropie: Structures ⇒ Informations
 ```
 ### Examples:
 
-**The digestive tract:**    
+**The digestive track:**    
 > What enters the mouth is highly sophisticated and comes from gardening and cooking.  
 > The food structure is decompose to take from it what the body needs and rearranged as poo for further process outside the body. 
   
