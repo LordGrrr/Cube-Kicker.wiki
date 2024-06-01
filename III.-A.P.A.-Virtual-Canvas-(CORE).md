@@ -22,6 +22,8 @@ Entropie: Structures ⇒ Informations
 > The cold crosses the heat and therefore, the heat _knows_ how to go towards the cold.
 
 ## Modèle d'agrégation et de stockage dynamique digital 
+![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b0725634-5294-499b-b2b6-6d949853f9f4)
+
 # Robotics Club
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
