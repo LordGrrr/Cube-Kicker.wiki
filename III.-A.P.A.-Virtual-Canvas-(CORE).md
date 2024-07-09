@@ -36,6 +36,8 @@ Entropie: Structures ⇒ Informations
 (33) = 18 combos - Cultural
 (44) = 96 combos - Technological
 (55) = 600 combos - Manual
+(..)
+(99) = 3 265 920 combos - Space
 (above) Hardware (ex: (###))
 ```
   
