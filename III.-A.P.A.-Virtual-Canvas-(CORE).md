@@ -24,18 +24,23 @@ Entropie: Structures ⇒ Informations
 # Modèle d'agrégation et de stockage dynamique digital 
 
 ## The Seed (Conventional) 
+  
 
+  
 (**#**#) 1st digit factorial from 0 to 5.  
 (#**#**) 2nd digit coefficient.
 ```
-(10) Natural
-(11) Natural
-(22) Practical
-(33) Cultural
-(44) Technological
-(55) Manual
+(10) = 0 combo - Natural
+(11) = 1 combo - Natural
+(22) = 4 combos - Practical
+(33) = 18 combos - Cultural
+(44) = 96 combos - Technological
+(55) = 600 combos - Manual
 (above) Hardware (ex: (###))
 ```
+  
+![The seed small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/d15ca9de-3bc3-4713-b705-c1b9b2c4a1e1)
+  
 ![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b0725634-5294-499b-b2b6-6d949853f9f4)
 
 ![Par_conscience drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/71460820-5e16-44a1-94a0-baf37899d4dd)
