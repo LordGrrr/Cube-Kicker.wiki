@@ -6,6 +6,12 @@ For the love of my life. Work in Progress
 
 
 # Aggregation and dynamic digital storage model
+## Modèle d'agrégation et de stockage dynamique digital
+## Static version
+[![Stanford-Dragon-model-subdivided-into-small-bounding-boxes-Light-areas-represent-high](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/348fcd11-9e61-4c64-bb4a-cb67e695e1c9)](https://www.researchgate.net/figure/Stanford-Dragon-model-subdivided-into-small-bounding-boxes-Light-areas-represent-high_fig2_257571726)  
+[Coding Adventure: Optimizing a Ray Tracer (by building a BVH)](https://youtu.be/C1H4zIiCOaI?si=w6lqJ1-hb8lvX0Vt)
+
+
 ## Agrégation et Entropie
 ```ruby
 Structures ⇔ Informations
@@ -20,15 +26,14 @@ Entropie: Structures ⇒ Informations
   
 **Thermodynamics:**
 > The cold crosses the heat and therefore, the heat _knows_ how to go towards the cold.
-
-# Modèle d'agrégation et de stockage dynamique digital 
+ 
 ### Towards GPU and Ray-marching
 <img width="361" alt="og_image" src="https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fab4d7bd-b718-4526-b590-3299eec59992">
 
 
 ## The Seed (Conventional) 
   
-
+**Each seed is a type of data.**  
   
 (**#**#) 1st digit factorial from 0 to 5.  
 (#**#**) 2nd digit coefficient.
@@ -43,13 +48,15 @@ Entropie: Structures ⇒ Informations
 (99) = 3 265 920 combos - Space
 (above) Hardware (ex: (###))
 ```
-## Designer side  
-![The seed small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/d15ca9de-3bc3-4713-b705-c1b9b2c4a1e1)
+## Designer side 
+![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/43bed20f-ccc7-4807-8d2b-11d40afbb80b)
+
  
 
-![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b0725634-5294-499b-b2b6-6d949853f9f4)
 ## User side 
-![Par_conscience drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b3fc6750-70cf-4446-bb9b-1c4df854993f)
+
+![Par_conscience drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/250b853d-c7dd-4407-883e-ee1bde354e3a)
+
 
 # Robotics Club / Club de robotique
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
