@@ -22,6 +22,9 @@ Entropie: Structures ⇒ Informations
 > The cold crosses the heat and therefore, the heat _knows_ how to go towards the cold.
 
 # Modèle d'agrégation et de stockage dynamique digital 
+### Towards GPU and Ray-marching
+<img width="361" alt="og_image" src="https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fab4d7bd-b718-4526-b590-3299eec59992">
+
 
 ## The Seed (Conventional) 
   
@@ -40,12 +43,14 @@ Entropie: Structures ⇒ Informations
 (99) = 3 265 920 combos - Space
 (above) Hardware (ex: (###))
 ```
-  
+## Designer side  
 ![The seed small](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/d15ca9de-3bc3-4713-b705-c1b9b2c4a1e1)
-  
-![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b0725634-5294-499b-b2b6-6d949853f9f4)
+ 
 
-![Par_conscience drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/71460820-5e16-44a1-94a0-baf37899d4dd)
+![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b0725634-5294-499b-b2b6-6d949853f9f4)
+## User side 
+![Par_conscience drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b3fc6750-70cf-4446-bb9b-1c4df854993f)
+
 # Robotics Club / Club de robotique
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
