@@ -21,10 +21,24 @@ Entropie: Structures ⇒ Informations
 **Thermodynamics:**
 > The cold crosses the heat and therefore, the heat _knows_ how to go towards the cold.
 
-## Modèle d'agrégation et de stockage dynamique digital 
-![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b0725634-5294-499b-b2b6-6d949853f9f4)
-![Par_conscience drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/71460820-5e16-44a1-94a0-baf37899d4dd)
+# Modèle d'agrégation et de stockage dynamique digital 
 
+## The Seed (Conventional) 
+
+(**#**#) 1st digit factorial from 0 to 5.  
+(#**#**) 2nd digit coefficient.
+```
+(10) Natural
+(11) Natural
+(22) Practical
+(33) Cultural
+(44) Technological
+(55) Manual
+(above) Hardware (ex: (###))
+```
+![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b0725634-5294-499b-b2b6-6d949853f9f4)
+
+![Par_conscience drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/71460820-5e16-44a1-94a0-baf37899d4dd)
 # Robotics Club / Club de robotique
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
