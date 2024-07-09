@@ -105,11 +105,22 @@ switch(x) {
 ```
 ## Both are Oneway direction
 **It is a causal Reality.**  
-
+```ruby
+Construction / Deconstruction (engine)
+Reconstruction (inter-action inter-process)
+```
 ### Algo #1: Main Carrier detector, OneShot Concept
 > Hardware / Middleware  
   
-**OneShot Open a parenthesis and never close it.**
+**OneShot Open a parenthesis and never close it. It's feed by many first-time.**
+
+```
+Parentheses Priority:
+#1: '|'
+#2: '{','}'
+#3: '[', ']'
+#4: "(', ')'
+```
 ### Algorithm (12)on(22): the OneShots that never stop  
 ![265223652-86f56935-ad05-4e02-90fc-d3987bb3fe48](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/5e2adc60-3ab8-4858-a079-4e8196d525d8)  
 ![265223655-fe2e7cc5-761d-42c5-aaf7-45a8724c6032](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/52fc16a3-aace-4e31-b6cf-aefe35c4563f)
