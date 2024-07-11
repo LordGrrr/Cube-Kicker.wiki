@@ -11,12 +11,14 @@ The **security** status of **critical systems** is the **fastest** thing we need
 [Edward A. Murphy Jr (1916-1990)](https://en.wikipedia.org/wiki/Edward_A._Murphy_Jr)  
 > [Safety on Critical Systems](https://en.wikipedia.org/wiki/Life-critical_system)  
 
-[III. A.P.A. Virtual Canvas (CORE)](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#designer-side)  
+
+**Designer side**  
+No unpredictable wrong configurations possible. 
+  
 **User side**  
 No manipulation error possible.   
   
-**Designer side**  
-No unpredictable wrong configurations possible. 
+[III. A.P.A. Virtual Canvas (CORE)](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#designer-side)  
   
 # Turing Strip
 [Alan Turing  (1912-1954)](https://en.wikipedia.org/wiki/Alan_Turing)  
