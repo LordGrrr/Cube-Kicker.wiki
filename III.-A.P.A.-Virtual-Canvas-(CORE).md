@@ -63,6 +63,7 @@ Entropie: Structures ⇒ Informations
 
 ## Pass and Iterations
 A pass in composed of several Iterations.
+![Canvas_A P A drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/4419665f-3bf4-4051-b94f-414cb2310dd2)
 ## Xand and Xor
 **Hardware to Software**
 
