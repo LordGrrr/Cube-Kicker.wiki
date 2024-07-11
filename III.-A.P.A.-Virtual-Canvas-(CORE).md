@@ -33,7 +33,7 @@ Entropie: Structures ⇒ Informations
 
 ## The Seed (Conventional) 
   
-**Each seed is a type of data.**  
+**Each seed is a type of data structure.**  
   
 (**#**#) 1st digit factorial from 0 to 5.  
 (#**#**) 2nd digit coefficient.
