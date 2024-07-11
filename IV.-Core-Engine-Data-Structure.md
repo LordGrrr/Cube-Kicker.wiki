@@ -63,7 +63,7 @@ seq:
          4⇄4       3⇄3              ..
 ``` 
 
-![Canvas_A P A drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/4419665f-3bf4-4051-b94f-414cb2310dd2)
+
 ### no name
 ![hsdrhe](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/a121cd4f-9145-493e-9b15-27504e92587c)
 
