@@ -302,7 +302,7 @@ lv 4- Engine (macro-moteur) (Generate combinations)
 ```
 ![generator_engine_motor drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/daf769a1-83e1-41cb-ab1f-750204f781af)
 ## Diagrams of factorial 4
-### 1-2-3-4 & 1-3-2-4
+### 1-2-3-4 & 1-3-2-4 (rotation 23-32)
 
 ![factorial 4 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/84e864ef-10d1-48a5-9aac-21b193a55518)
 
