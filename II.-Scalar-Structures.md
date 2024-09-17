@@ -315,6 +315,10 @@ lv 4- Engine (macro-moteur) (Generate combinations)
 ## Nexus minimal
 ![triangle_cercle drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/242ff4a7-8f3d-4df2-881c-cff79db1f2cc)
 
+
+## Look'n'Say
+![KessKinEstPasCarré drawio](https://github.com/user-attachments/assets/0990ec2d-169d-400c-b480-5beaa58b7b3b)
+
 ## A.P.A.
 ```
 Stream Root
@@ -454,7 +458,7 @@ Linked
           └─ ⚪
 ```
   
-##
+## DNA inspiration
 ```
 Seed (22)                                   Seed (22)
   ├─ ⚪                                      ⚫ ─┤
