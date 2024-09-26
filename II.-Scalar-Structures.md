@@ -287,7 +287,7 @@ Unité
 ### Example
 🇺🇸 
 ```
-Symmetric model (XAND) for asymmetric relationship:
+Symmetric model (XAND) for asymmetric relationship (XOR):
 Reference (13): [#A: {#a1:Nano <> #a2:Micro (pivot) <> #a3:Macro}];
 
 (23): [#A: {#a1: Female <> #a2: Feminity <> #a3: Woman} , #B: {#b1: Male <> #b2: masculinity <> #b3: Man}];
@@ -297,7 +297,7 @@ Context:
 ```
 🇫🇷 
 ```
-Modèle symétrique (XAND) pour relation asymétrique:
+Modèle symétrique (XAND) pour relation asymétrique (XOR):
 Référence (13): [#A: {#a1:Nano <> #a2:Micro (pivot) <> #a3:Macro}];
 
 (23): [#A: {#a1: Femelle <> #a2: Féminin <> #a3: Femme} , #B: {#b1: Mâle <> #b2: Masculin <> #b3: Homme}];
