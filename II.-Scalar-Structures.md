@@ -284,6 +284,28 @@ Unité
 
 </details>
 
+### Example
+🇺🇸 
+```
+Symmetric model for asymmetric relationship:
+Reference (13): [#A: {#a1:Nano <> #a2:Micro (pivot) <> #a3:Macro}];
+
+(23): [#A: {#a1: Female <> #a2: Feminity <> #a3: Woman} , #B: {#b1: Male <> #b2: masculinity <> #b3: Man}];
+
+Context:
+(12): [#A: {#a1: "We are not born as woman, we become one." (Simone de Beauvoir), #a2: "We are not born as man, we become one.." (Laurent Beysson)}];
+```
+🇫🇷 
+```
+Modèle symétrique pour relation asymétrique:
+Référence (13): [#A: {#a1:Nano <> #a2:Micro (pivot) <> #a3:Macro}];
+
+(23): [#A: {#a1: Femelle <> #a2: Féminin <> #a3: Femme} , #B: {#b1: Mâle <> #b2: Masculin <> #b3: Homme}];
+
+Contexte:
+(12): [#A: {#a1: "On ne nait pas femme, on le devient." (Simone de Beauvoir), #a2: "Il en va de même pour un homme." (Laurent Beysson)}];
+```
+
 ## _Rosas_, Asymmetric Coding on Symmetric Coding
 
 * First Coding generate data structures
