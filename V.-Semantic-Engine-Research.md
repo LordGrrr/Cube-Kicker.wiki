@@ -39,7 +39,7 @@ Les **distances** `spatiales` _diminuées_ et les **distances** `temporelles` _d
 ## Code Nominal
 ### Example
 ```
-Modèle symétrique (XAND) pour relation asymétrique (XOR):
+Modèle symétrique (XAND) pour relation (<>) asymétrique (XOR):
 Référence (13): [#A: {#a1:Nano <> #a2 (pivot) :Micro <> #a3:Macro}];
 
 (23): [#A: {#a1: Femelle <> #a2: Féminin <> #a3: Femme},
