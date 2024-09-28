@@ -4,7 +4,22 @@ Structures <-> Informations
 Informations -> Structures = Agrégation
 Structures -> Informations = Entropie
 ```
-##
+## Incertitude, Indétermination & non-décidable
+Le principe d'Heisenberg dit d'incertitude et/ou d'incomplétude avec bonus d'explication du phénomène de décohérence Naturel.  
+  
+Il s'agit d'une fonction qui change d'état quand on la lit.  
+  
+**Que ce passe t-il quand l'on veut connaitre l'état de cette fonction?**   
+C'est facile, après lecture, l'état à été modifié car la lecture implique une modification d'état de la fonction elle-même (**auto-réflectivité**).  
+  
+Donc, au moment ou l'on connait la lecture, l'état est devenu autre.  
+* Dans le cadre de la décision, si cette fonction est seule à décider, le système se trouver dans une boucle dite d'**indécidabilité**.
+* Dans le cadre d'une analyse, la lecture offre la trace d'un processus.
+* Dans me cadre d'un doute, il s'agit d'une **incertitude** anticipatoire d'une action,
+## Buffer 'n' Stacks
+* **Buffer** as tank.
+* **Stacks** as structured buffer.
+
 De **1st In last Out** à **1st In 1st Out** et vice-versa
 ## 
 **Qu'est-ce qu'un fantassin?**
