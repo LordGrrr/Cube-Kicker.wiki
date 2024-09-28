@@ -7,6 +7,25 @@ Work in Progress
 Face à un problème du Vivant, il est Impossible de prendre en compte l'ensemble des paramètres. Il convient de considérer les Éléments les plus fondamentaux à prendre en compte, à se les représentés a plat (2D) afin de pouvoir opérer une transformation relationnelle (3D)(Passe) sans enlever un seul des éléments à chaque instants (itérations), afin de pouvoir visualiser un contexte sous le plus de _coutures_ possibles et 
 ainsi dans déterminer la relation avec une autre représentation. Le bénéfice étant une inter-représentation des deux situations engrammer l'une dans l'autre et offrant un partage contextuel aux deux représentations sources.
 
+## Agrégation et Entropie
+```ruby
+Structures <-> Informations
+Informations -> Structures = Agrégation
+Structures -> Informations = Entropie
+```
+## Incertitude, Indétermination & non-décidable
+Le principe d'Heisenberg dit d'incertitude et/ou d'incomplétude avec bonus d'explication du phénomène de décohérence Naturel:  
+  
+### Il s'agit d'une fonction qui change d'état quand on la lit. 
+  
+**Que ce passe t-il quand l'on veut connaitre l'état de cette fonction?**   
+C'est facile, après lecture, l'état à été modifié car la lecture implique une modification d'état de la fonction elle-même (**auto-réflectivité**). Un des paramètres de la fonction étant lire ou non.  
+  
+Donc, au moment ou l'on connait la lecture, l'état est devenu autre.  
+* Dans le cadre de la décision, si cette fonction est seule à décider, le système se trouver dans une boucle dite d'**indécidabilité**.
+* Dans le cadre d'une analyse, la lecture offre la trace d'un processus.
+* Dans me cadre d'un doute, il s'agit d'une **incertitude** anticipatoire d'une action.
+
 ### XOR
 Les **distances** `spatiales` _augmentes_ et les **distances** `temporelles` _diminuées_.  
 Les **distances** `spatiales` _diminuées_ et les **distances** `temporelles` _augmentes_.  
