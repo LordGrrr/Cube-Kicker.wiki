@@ -64,7 +64,7 @@ Merci de régler ce petit détail de "constante cosmologique" avant d'ériger vo
 ***
 
 ## Pour en finir avec les trous noirs hyper massifs
-### (qui ne sont que des _objets_ théoriques à des fins _pédagogique_) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
+### (qui ne sont que des _objets_ théoriques à des fins _pédagogiques_) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
 
 ![457403643_7851329584977617_6259392259253729619_n](https://github.com/user-attachments/assets/5a50a314-55ce-48f9-9d6a-4595e6d28dc8)  
 Objet pédagogique expliquant pourquoi la **topologie** en matière de _calcul sur la gravitation_ est un [torus](https://www.google.com/search?sca_esv=82c6bcc348304624&sca_upv=1&rlz=1C1ONGR_frFR1081FR1081&sxsrf=ADLYWIJuKrsrC2paA9iuJE1mkOdj_HUSeg:1727526143604&q=torus&udm=2&fbs=AEQNm0CbCVgAZ5mWEJDg6aoPVcBgTlosgQSuzBMlnAdio07UCId2t1azIRgowYJD0nDbqEIN7XYIyS3uBYzHmWPp2pnW1aUeS8cvBgTxtkh0oXYZb9sk4SqfagNzG1TA2KSV_2hYbehaG5o57MYKXrNlP11_11VIo5gzHsHhWWSF5ToeyQTImhU&sa=X&ved=2ahUKEwjSzISx0OWIAxUyU6QEHRlYGgcQtKgLegQIChAB&biw=1088&bih=918&dpr=1) et non une [sphère](https://www.google.com/search?q=sph%C3%A8re&sca_esv=82c6bcc348304624&sca_upv=1&rlz=1C1ONGR_frFR1081FR1081&udm=2&biw=1088&bih=918&sxsrf=ADLYWIKgz3KwV2m0yPEa_MuUiE1pmliFMg%3A1727526105747&ei=2fT3ZqSpLa2mkdUP2obnkQg&ved=0ahUKEwjk-f2e0OWIAxUtU6QEHVrDOYIQ4dUDCBA&uact=5&oq=sph%C3%A8re&gs_lp=Egxnd3Mtd2l6LXNlcnAiB3NwaMOocmUyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESI4PUABYlwxwAHgAkAEAmAEuoAHqAaoBATa4AQPIAQD4AQGYAgagAv4BwgIEECMYJ8ICChAAGIAEGEMYigXCAgsQABiABBixAxiDAcICCBAAGIAEGLEDwgIOEAAYgAQYsQMYgwEYigXCAg0QABiABBixAxhDGIoFwgIEEAAYA5gDAJIHATagB_Ye&sclient=gws-wiz-serp).
