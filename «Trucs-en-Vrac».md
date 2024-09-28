@@ -4,12 +4,17 @@
 * **Stacks** as structured buffer.
 
 De **1st In last Out** à **1st In 1st Out** et vice-versa
-## 
+
+***
+
+## Mémo
 **Qu'est-ce qu'un fantassin?**
 > Un fantassin est un pilote de chasse sans avion.
   
 **Qu'est-ce que n'est pas un fantassin?**
 > Un fantassin n'est pas un assassin.
+
+***
 
 ## Tchou-tchou le p'tit train [_(7 à 77ans)_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#escape-game)
 0. Cosmogonie, _c'est comme tu as envie de l'[imaginer](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABTrucs-en-Vrac%C2%BB#here-is-the-secret-of-how-does-the-imagination-fuck)_.
@@ -18,7 +23,7 @@ De **1st In last Out** à **1st In 1st Out** et vice-versa
 3. Un espace causal.
 4. Un ensemble avec des quantités et un ensemble avec des évènements.
 
-
+***
 
 # La chaîne de Bit-Ā-Q
 ```ruby
@@ -41,10 +46,29 @@ _Blockchain_
 * [(12)⅄ (21)Y](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE)#robotics-club)  
 
 
+***
 
+
+## Constante Cosmologique
+E = Ec*2 quand 'v' va (très) vite multiplié par un truc, multiplié par une "fonction".
+```
+E = mc²
+Ec = ½*mv²
+```
+**⚠️  Au personnel enseignant de la recherche.fr ⚠️ 
+Merci de régler ce petit détail de "constante cosmologique" avant d'ériger vos principes en lois et de les imposer aux plus grand nombre.**
+
+**Du point de vue de la matière, la lumière à une vitesse.**  
+**Du point de vue de la lumière, ??????**  
+
+***
 
 ## Pour en finir avec les trous noirs hyper massifs
-### (qui ne sont que des _objets_ théoriques) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
+### (qui ne sont que des _objets_ théoriques à des fins _pédagogique_) et l'anti-gravité (qui n'est qu'un point de vue relativiste):
+
+![457403643_7851329584977617_6259392259253729619_n](https://github.com/user-attachments/assets/5a50a314-55ce-48f9-9d6a-4595e6d28dc8)  
+Objet pédagogique expliquant pourquoi la **topologie** en matière de _calcul sur la gravitation_ est un [torus](https://www.google.com/search?sca_esv=82c6bcc348304624&sca_upv=1&rlz=1C1ONGR_frFR1081FR1081&sxsrf=ADLYWIJuKrsrC2paA9iuJE1mkOdj_HUSeg:1727526143604&q=torus&udm=2&fbs=AEQNm0CbCVgAZ5mWEJDg6aoPVcBgTlosgQSuzBMlnAdio07UCId2t1azIRgowYJD0nDbqEIN7XYIyS3uBYzHmWPp2pnW1aUeS8cvBgTxtkh0oXYZb9sk4SqfagNzG1TA2KSV_2hYbehaG5o57MYKXrNlP11_11VIo5gzHsHhWWSF5ToeyQTImhU&sa=X&ved=2ahUKEwjSzISx0OWIAxUyU6QEHRlYGgcQtKgLegQIChAB&biw=1088&bih=918&dpr=1) et non une [sphère](https://www.google.com/search?q=sph%C3%A8re&sca_esv=82c6bcc348304624&sca_upv=1&rlz=1C1ONGR_frFR1081FR1081&udm=2&biw=1088&bih=918&sxsrf=ADLYWIKgz3KwV2m0yPEa_MuUiE1pmliFMg%3A1727526105747&ei=2fT3ZqSpLa2mkdUP2obnkQg&ved=0ahUKEwjk-f2e0OWIAxUtU6QEHVrDOYIQ4dUDCBA&uact=5&oq=sph%C3%A8re&gs_lp=Egxnd3Mtd2l6LXNlcnAiB3NwaMOocmUyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESI4PUABYlwxwAHgAkAEAmAEuoAHqAaoBATa4AQPIAQD4AQGYAgagAv4BwgIEECMYJ8ICChAAGIAEGEMYigXCAgsQABiABBixAxiDAcICCBAAGIAEGLEDwgIOEAAYgAQYsQMYgwEYigXCAg0QABiABBixAxhDGIoFwgIEEAAYA5gDAJIHATagB_Ye&sclient=gws-wiz-serp).
+
 
 ### [Contexte:](https://www.larousse.fr/dictionnaires/synonymes/contexte/5046#:~:text=cadre%2C%20climat%2C%20environnement%2C%20situation.)
 > * Je suis super génial, donc je peux me jeter dans un trou noir hyper-massif. Avant cela, je suis prudent et je jette [_une pierre_](https://de.wikipedia.org/wiki/Albert_Einstein) à laquelle j'attache une montre à cadran et/ou atomique.
