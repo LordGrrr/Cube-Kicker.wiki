@@ -22,7 +22,9 @@ Le principe d'Heisenberg dit d'incertitude et/ou d'incomplétude avec bonus d'ex
 C'est facile, après lecture, l'état à été modifié car la lecture implique une modification d'état de la fonction elle-même (**auto-réflectivité**). Un des paramètres de la fonction étant lire ou non.  
   
 Donc, au moment ou l'on connait la lecture, l'état est devenu autre.  
-* Dans le cadre de la décision, si cette fonction est seule à décider, le système se trouver dans une boucle dite d'**indécidabilité**.
+* Dans le cadre de la décision, si cette fonction est seule à décider, le système se trouver dans une boucle dite d'**indécidabilité** car si la décision d'action est valable avant la lecture, elle peut ne plus l'être après. Chez les êtres humains (psychologie), cette fonction est implicite quand dans le cadre relationnel l'on demande à quelqu'un comment il va ou de décrire se qu'il ressent.  
+⚠️ ego sur ego = délétère, même sous couvert de bonnes manières.  
+
 * Dans le cadre d'une analyse, la lecture offre la trace d'un processus.
 * Dans me cadre d'un doute, il s'agit d'une **incertitude** anticipatoire d'une action.
 
