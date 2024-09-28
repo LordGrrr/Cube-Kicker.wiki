@@ -25,7 +25,7 @@ Donc, au moment ou l'on connait la lecture, l'état est devenu autre.
 * Dans le cadre de la décision, si cette fonction est seule à décider, le système se trouver dans une boucle dite d'**indécidabilité** car si la décision d'action est valable avant la lecture, elle peut ne plus l'être après. Chez les êtres humains (psychologie), cette fonction est implicite quand, dans le cadre relationnel, l'on demande à quelqu'un comment il va ou de décrire se qu'il ressent.  
 ⚠️ ego sur ego = délétère, même sous couvert de bonnes manières.  
 
-* Dans le cadre d'une analyse, la lecture offre la trace d'un processus.
+* Dans le cadre d'une analyse, la lecture offre la trace d'un processus en action.
 * Dans me cadre d'un doute, il s'agit d'une **incertitude** anticipatoire d'une action.
 
 ### XOR
