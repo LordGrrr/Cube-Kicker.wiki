@@ -15,6 +15,19 @@ Les **distances** `spatiales` _diminuées_ et les **distances** `temporelles` _a
 Les **distances** `spatiales` _augmentes_ et les **distances** `temporelles` _augmentes_.  
 Les **distances** `spatiales` _diminuées_ et les **distances** `temporelles` _diminuées_.  
 
+## Code Nominal
+### Example
+```
+Modèle symétrique (XAND) pour relation asymétrique (XOR):
+Référence (13): [#A: {#a1:Nano <> #a2 (pivot) :Micro <> #a3:Macro}];
+
+(23): [#A: {#a1: Femelle <> #a2: Féminin <> #a3: Femme},
+       #B: {#b1: Mâle <> #b2: Masculin <> #b3: Homme}];
+
+Contexte:
+(12): [#A: {#a1: "On ne nait pas femme, on le devient." (Simone de Beauvoir),
+            #a2: "Il en va de même pour un homme." (Laurent Beysson)}];
+```
 ## Terminologie
 Process Nodal.  
 Process Déporté.  
