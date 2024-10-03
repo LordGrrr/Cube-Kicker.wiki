@@ -53,7 +53,7 @@ Contexte:
 ```
 Seed (24):
 2 séquences de 2 éléments "différents" chacuns soit 2x2 = 4
-[#A: #a1:{"La déguelasserie"}, #a2:{"ruisselle."}, #B: #b1:{La bienveillance", #b2:{"rayonne."}]
+[#A: #a1:{"La déguelasserie"}, #a2:{"ruisselle."}, #B: #b1:{"La bienveillance", #b2:{"rayonne."}]
 
 Pour passer en mode (42), posez la graine (24) dans un contexte "spécifique" et voyez ce qu'il en sort.
 ```
