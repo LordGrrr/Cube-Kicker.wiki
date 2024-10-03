@@ -37,7 +37,7 @@ Les **distances** `spatiales` _augmentes_ et les **distances** `temporelles` _au
 Les **distances** `spatiales` _diminuées_ et les **distances** `temporelles` _diminuées_.  
 
 ## Code Nominal
-### Example
+### Examples
 ```
 Modèle symétrique (XAND) pour relation (<>) asymétrique (XOR):
 Référence (13): [#A: {#a1:Nano <> #a2 (pivot) :Micro <> #a3:Macro}];
@@ -57,6 +57,8 @@ Seed (24):
 
 Pour passer en mode (42), posez la graine (24) dans un contexte "spécifique" et voyez ce qu'il en sort.
 ```
+![461991147_8116962565080983_8798186150080136088_n](https://github.com/user-attachments/assets/1ca346fe-a2e6-414a-a5fe-cbf2f093aa3a)
+
 ## Terminologie
 Process Nodal.  
 Process Déporté.  
