@@ -232,7 +232,7 @@ Endo = Exo
 
 ## Tempo
 ### Recursive Process
-_There is always a Delta between two things. Otherwise it is the same thing._  
+_There is always a Delta between two things. Otherwise it is the same thing (treated as echo)._  
 
 ```C#
 ~ Depends on. 
