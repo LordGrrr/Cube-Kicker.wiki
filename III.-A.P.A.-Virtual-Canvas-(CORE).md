@@ -61,7 +61,7 @@ Entropie: Structures ⇒ Informations
 # Robotics Club / Club de robotique
 ![r2d2_robby](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/ef23f8a0-8f24-4a0b-88fb-2806426ac8ca)
 
-## Pass and Iterations
+## Passes and Iterations
 A pass in composed of several Iterations.
 ![Canvas_A P A drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/4419665f-3bf4-4051-b94f-414cb2310dd2)
 ## Xand and Xor
