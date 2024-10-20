@@ -121,7 +121,7 @@ switch(x) {
 2 towards 1
 ⚬⚫⚪ ⇒ ⚫ OR ⚪
 1 towards 2
-⚫ OR ⚪ ⇒ ⚬⚫⚪ OR ⚫⚫ OR ⚪⚪ OR ⚬⚪⚫
+⚫ OR ⚪ ⇒ ⚫⚪ OR ⚫⚫ OR ⚪⚪ OR ⚪⚫
 ```
 ## Both are Oneway direction
 **It is a causal Reality.**  
