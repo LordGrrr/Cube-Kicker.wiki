@@ -26,7 +26,7 @@ Donc, au moment ou l'on connait la lecture, l'état est devenu autre.
 ⚠️ ego sur ego = délétère, même sous couvert de bonnes manières.  
 
 * Dans le cadre d'une **analyse**, la lecture offre la trace d'un processus en action.
-* Dans me cadre d'un doute, il s'agit d'une **incertitude** anticipatoire d'une action.
+* Dans le cadre d'un doute, il s'agit d'une **incertitude** anticipatoire d'une action.
 
 ### XOR
 Les **distances** `spatiales` _augmentes_ et les **distances** `temporelles` _diminuées_.  
