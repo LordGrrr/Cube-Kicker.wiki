@@ -35,8 +35,8 @@ Entropie: Structures ⇒ Informations
   
 **Each seed is a type of data structure.**  
   
-("#"#) 1st digit factorial.  
-(#"#") 2nd digit coefficient.
+(**#**#) 1st digit factorial.  
+(#**#**) 2nd digit coefficient.
 ```
 (10) = 0 combo - Natural
 (11) = 1 combo - Natural
