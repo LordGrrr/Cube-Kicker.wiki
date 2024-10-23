@@ -92,10 +92,8 @@ Xand Xand ⇒ Xand      Xand Xand ⇒ Xor
 
 **Association can be done by Vector matching as well as by inference.**  
 ![images](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/0dc04bbf-cf92-43d8-a63a-7731571efae4)  
-![algo-reduction didactic](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b484b52a-8ba7-4abf-b1c4-e93fd8875ada)  
 
 
-Related to Fourier series.
 ### Yor, Navigation A path or B path
 Yor is for pathway rooting  
 ```C#
@@ -111,7 +109,8 @@ switch(x) {
   
 ![rooting Yor drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/53eae767-468e-4988-a8cd-7cca2cabfe43)
 
-
+## Deep-learning bricks
+![algo-reduction didactic](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/b484b52a-8ba7-4abf-b1c4-e93fd8875ada)  
 
 # The Two Algorithms
 (12)⅄ (21)Y
