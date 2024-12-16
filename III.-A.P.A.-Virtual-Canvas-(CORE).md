@@ -46,7 +46,7 @@ Entropie: Structures ⇒ Informations
 (55) = 600 combos - Manual
 (..)
 (99) = 3 265 920 combos - Space
-(above) Hardware (ex: (###))
+(above) Hardware and/or Motor (ex: (###))
 ```
 ## Designer side 
 ![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/43bed20f-ccc7-4807-8d2b-11d40afbb80b)
