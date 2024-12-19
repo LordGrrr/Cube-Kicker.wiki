@@ -25,7 +25,7 @@ Donc, au moment ou l'on connait la lecture, l'état est devenu autre.
 * Dans le cadre de la décision, si cette fonction est seule à décider, le système se trouver dans une boucle dite d'**indécidabilité** car si la décision d'action est valable avant la lecture, elle peut ne plus l'être après, un **système critique** se devant de vérifier l'information avant de l'envoyer pour action (double check). Chez les êtres humains (psychologie), cette fonction est implicite quand, dans le cadre relationnel, l'on demande à quelqu'un comment il va ou de décrire se qu'il ressent.  
 ⚠️ ego sur ego = délétère, même sous couvert de bonnes manières.  
 
-> Système Critique (C.R.): Qui à en charge du Vivant.
+> Système Critique (C.R.): Qui à en charge du Vivant.  
 > ex: Un état est GO pour lancement d'action. Le système vérifie les paramètres, cela prenant un temps de traitement (delay). En revenant sur l'état GO ou No-GO, le système doit pouvoir lire une deuxième fois GO.  
 
 * Dans le cadre d'une **analyse**, la lecture offre la trace d'un processus en action.
