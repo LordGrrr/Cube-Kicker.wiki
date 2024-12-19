@@ -26,7 +26,7 @@ Donc, au moment ou l'on connait la lecture, l'état est devenu autre.
 ⚠️ ego sur ego = délétère, même sous couvert de bonnes manières.  
 
 > **Système Critique (C.R.): Qui à en charge du Vivant.**  
-> ex: Un état est GO pour lancement d'action. Le système vérifie les paramètres, cela prenant un temps de traitement (delay). En revenant sur l'état GO ou No-GO, le système doit pouvoir lire une deuxième fois GO avant d'exécuter la suite des process. (0)  
+> DOUBLE-CHECK: Un état est GO pour lancement d'action. Le système vérifie les paramètres, cela prenant un temps de traitement (delay). En revenant sur l'état GO ou No-GO, le système doit pouvoir lire une deuxième fois GO avant d'exécuter la suite des process. (0)  
 
 * Dans le cadre d'une **analyse**, la lecture offre la trace d'un processus en action.
 * Dans le cadre d'un doute, il s'agit d'une **incertitude** anticipatoire d'une action.
