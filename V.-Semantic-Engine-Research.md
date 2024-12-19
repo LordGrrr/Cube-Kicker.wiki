@@ -79,6 +79,7 @@ Process
 ![TempsZero drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/afed8831-f906-43e7-9270-b551cb490205)
 
 ## Exemple de construction utilisateur
+**Wisiwig and straight forward**  
 ```mermaid
 flowchart LR;
     A((Concept))-->Terminology;
