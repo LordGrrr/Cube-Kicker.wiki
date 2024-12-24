@@ -247,4 +247,4 @@ La résultante étant douleur, souffrance, désolation et mo(r)t.
 La mo(r)t étant surtout un problème pour ceux qui ne sont pas mo(r)t...
 
 ## What's Human scale ?
-Human scale depends on one of the other depending of a vector called "distance de soi".
+Human scale depends on one or the other based of a vector called **self-distance**.  
