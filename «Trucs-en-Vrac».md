@@ -261,4 +261,5 @@ Human scale depends on one or the other based of a vector called **self-distance
 
 ## Dit moi papy Beysson d'où viennent les choses?
 Sur un plan fondamental, tout, absolument tout part de soi. Partant de soi non pas en terme de conscience mais de Conscience passant par physiologie.  
-Il est à noté que sur le plan de Conscience, tout ne revient pas à soi.
+La conscience étant propulsé par la physiologie. 
+Il est à noté que sur le plan de Conscience, tout ne revient pas à soi. (exemple: un questionnement, une envie, un désir, une volonté,...)
