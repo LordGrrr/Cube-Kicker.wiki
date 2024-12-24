@@ -258,3 +258,6 @@ La mo(r)t étant surtout un problème pour ceux qui ne sont pas mo(r)t...
 
 ## What's Human scale ?
 Human scale depends on one or the other based of a vector called **self-distance**.  
+
+Sur un plan fondamental, tout, absolument tout part de soi. Partant de soi non pas en terme de conscience mais de physiologie.  
+Il est à noté qu sur le plan de Conscience, tout ne revient pas à soi.
