@@ -239,3 +239,12 @@ Who can do more can do less, otherwise it's something else. No more, no less.
 (en) _"We operate on our invariant (unconscious and/or acquired) which present themselves to us as certainties (conscious structures) or beliefs (challenged) when vibrating, in order to perfect our observation of the moment (Resultant)."_
 
 
+***
+## _"Ce qui NE tue PAS rend PLUS fort."_ (Is it?)
+
+Dans un sens oui mais uniquement d'un humain sur un autre humain car cela est vrai au minimum sur le plan PSYCHIQUE.  
+La résultante étant douleur, souffrance, désolation et mo(r)t.
+La mo(r)t étant surtout un problème pour ceux qui ne sont pas mo(r)t...
+
+## What's Human scale ?
+Human scale depends on one of the other depending of a vector called "distance de soi".
