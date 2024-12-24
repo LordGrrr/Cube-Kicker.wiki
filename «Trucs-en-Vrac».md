@@ -251,6 +251,7 @@ Who can do more can do less, otherwise it's something else. No more, no less.
 
 ***
 ## _"Ce qui NE tue PAS rend PLUS fort."_ (Is it?)
+> ⚠️ Négation avec surperlatif.  
 
 Dans un sens oui mais uniquement d'un humain sur un autre humain car cela est vrai au minimum sur le plan PSYCHIQUE.  
 La résultante étant douleur, souffrance, désolation et mo(r)t.
