@@ -54,6 +54,16 @@ E = Ec*2 quand 'v' va (très) vite multiplié par un truc, multiplié par une "f
 ```
 E = mc²
 Ec = ½*mv²
+
+E = ½*m(v*?)² + ½*m(v*?)²
+E = 2*½*m(v*?)²
+E/(v*?)² = m
+1/(v*?)² = E*m
+(v*?)² = 1/E*m
+(v*?) = Sqrt(1/E*m)
+? = Sqrt(1/E*m) / v
+
+
 ```
 **⚠️  Au personnel enseignant de la recherche.fr ⚠️ 
 Merci de régler ce petit détail de "constante cosmologique" avant d'ériger vos principes en lois et de les imposer aux plus grand nombre.**
