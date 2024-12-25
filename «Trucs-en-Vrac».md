@@ -260,7 +260,7 @@ La mo(r)t étant surtout un problème pour ceux qui ne sont pas mo(r)t...
 ## What's Human scale ?
 Human scale depends on one or the other based of a vector called **self-distance**.  
 
-## Dit moi papy Beysson d'où viennent les choses?
+## Dis moi papy Beysson d'où viennent les choses?
 Sur un plan fondamental, tout, absolument tout part de soi. Partant de soi non pas en terme de **Conscience** comme point de départ mais de **Conscience** passant par **Physiologie**.  
 La _conscience_ émanant de la _physiologie_. 
 Il est à noté que sur le plan de **Conscience**, tout ne revient pas à soi. (exemple: un questionnement, une envie, un désir, une volonté,...)
