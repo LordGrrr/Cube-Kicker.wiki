@@ -364,5 +364,5 @@ I⚪1⚪ - I⚪2⚫ - II⚫1⚫ - II⚫2⚪
 
 ### ......................
 ```
-Sementic ⇔ terminology ⇔ taxonomie ⇔ syntaxe
+lexical field = [Sementic ⇔ terminology ⇔ taxonomie ⇔ syntaxe]
 ```
