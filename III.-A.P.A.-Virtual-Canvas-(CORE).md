@@ -25,7 +25,8 @@ Entropie: Structures ⇒ Informations
 > The food structure is decompose to take from it what the body needs and rearranged as poo for further process outside the body. 
   
 **Thermodynamics:**
-> The cold crosses the heat and therefore, the heat _knows_ how to go towards the cold.
+> The old is denser than the Hot 
+> The cold crosses the heat and therefore, the hot _knows_ how to go towards the cold.
  
 ## Navigation tools
 * **Nano** _(Inside)_
