@@ -217,8 +217,8 @@ Exogenous: What comes from outside.
 
 1 +> 1 ⇒ 1
 1 -> 1 ⇒ 0
-Either there is something or there is nothing. 
-Soit il y a quelque chose, soit il n'y a rien.
+Either there is something or there is nothing. It's never negative.
+Soit il y a quelque chose, soit il n'y a rien. Ce n'est jamais négatif.
 ```
 
 ```ruby
