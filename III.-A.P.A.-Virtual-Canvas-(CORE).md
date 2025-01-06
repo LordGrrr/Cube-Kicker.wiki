@@ -18,12 +18,13 @@ Structures ⇔ Informations
 Agrégation: Informations ⇒ Structures 
 Entropie: Structures ⇒ Informations 
 ```
-### Examples:
-
+### Sequencial example
 **The digestive track:**    
 > What enters the mouth is highly sophisticated and comes from gardening and cooking.  
-> The food structure is decompose to take from it what the body needs and rearranged as poo for further process outside the body. 
+> The food structure is decompose to take from it what the body needs and rearranged as poo for further process outside the body.  
+> Therefore, excrement is like gold for standards of living lower than those for which it is produced.
   
+### Dynamic example
 **Thermodynamics:**
 > _The cold is denser than the Hot._  
 > The cold crosses the heat and therefore, the hot _knows_ how to go towards the cold.
@@ -46,7 +47,7 @@ inter-zone            ⇓       ⇅
 <img width="361" alt="og_image" src="https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fab4d7bd-b718-4526-b590-3299eec59992">
 
 
-## The Seed (Conventional) 
+## Binary Seed (2 digit base 10) 
   
 **Each seed is a type of data structure.**  
   
@@ -61,8 +62,10 @@ inter-zone            ⇓       ⇅
 (55) = 600 combos - Manual
 (..)
 (99) = 3 265 920 combos - Space
-(above) Hardware and/or Motor (ex: (###))
 ```
+## Ternary seed (3 digit base 5)
+to do
+
 ## Designer side 
 ![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/43bed20f-ccc7-4807-8d2b-11d40afbb80b)
 
