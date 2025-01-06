@@ -66,12 +66,8 @@ inter-zone            ⇓       ⇅
 ## Ternary seed (3 digits base 5)
 to do
 
-## Designer side 
+## Designer side ⇔ User side 
 ![Nexus00 drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/43bed20f-ccc7-4807-8d2b-11d40afbb80b)
-
- 
-
-## User side 
 
 ![Par_conscience drawio](https://github.com/LordGrrr/Cube-Kicker/assets/134517577/250b853d-c7dd-4407-883e-ee1bde354e3a)
 
