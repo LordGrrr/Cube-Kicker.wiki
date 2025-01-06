@@ -21,7 +21,7 @@ Entropie: Structures ⇒ Informations
 ### Sequencial example
 **The digestive track:**    
 > What enters the mouth is highly sophisticated and comes from gardening and cooking.  
-> The food structure is decompose to take from it what the body needs and rearranged as poo for further process outside the body.  
+> The food structure is decompose to take from it what the body needs and rearranged as poop for further process outside the body.  
 > Therefore, excrement is like gold for standards of living lower than those for which it is produced.
   
 ### Dynamic example
