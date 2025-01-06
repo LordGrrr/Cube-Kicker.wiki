@@ -35,9 +35,9 @@ Entropie: Structures ⇒ Informations
 ### Navigation:
 ```
 #0: Macro ⇒ Micro ⇒ Nano
-inter-zone    ⇓
+inter-zone    ⇓       ⇅
 #1:         Macro ⇒ Micro ⇒ Nano
-inter-zone            ⇓
+inter-zone            ⇓       ⇅
 #2:                 Macro ⇒ Micro ⇒ Nano
 ```
 
