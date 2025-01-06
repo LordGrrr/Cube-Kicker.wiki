@@ -34,11 +34,11 @@ Entropie: Structures ⇒ Informations
 
 ### Navigation:
 ```
-Macro ⇒ Micro ⇒ Nano
-          ⇓
-        Macro ⇒ Micro ⇒ Nano
-                  ⇓
-                Macro ⇒ Micro ⇒ Nano
+#0: Macro ⇒ Micro ⇒ Nano
+inter-zone    ⇓
+#1:         Macro ⇒ Micro ⇒ Nano
+inter-zone            ⇓
+#2:                 Macro ⇒ Micro ⇒ Nano
 ```
 
 ### Towards GPU and Ray-marching
