@@ -27,6 +27,20 @@ Entropie: Structures ⇒ Informations
 **Thermodynamics:**
 > The cold crosses the heat and therefore, the heat _knows_ how to go towards the cold.
  
+## Navigation tools
+* **Nano** _(Inside)_
+* **Micro** _(Consciousness)_
+* **Macro** _(Outside)_
+
+### Navigation:
+```
+Macro ⇒ Micro ⇒ Nano
+          ⇓
+        Macro ⇒ Micro ⇒ Nano
+                  ⇓
+                Macro ⇒ Micro ⇒ Nano
+```
+
 ### Towards GPU and Ray-marching
 <img width="361" alt="og_image" src="https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fab4d7bd-b718-4526-b590-3299eec59992">
 
