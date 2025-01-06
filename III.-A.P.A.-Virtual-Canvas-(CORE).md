@@ -47,7 +47,7 @@ inter-zone            ⇓       ⇅
 <img width="361" alt="og_image" src="https://github.com/LordGrrr/Cube-Kicker/assets/134517577/fab4d7bd-b718-4526-b590-3299eec59992">
 
 
-## Binary Seed (2 digit base 10) 
+## Binary Seed (2 digits base 10) 
   
 **Each seed is a type of data structure.**  
   
@@ -63,7 +63,7 @@ inter-zone            ⇓       ⇅
 (..)
 (99) = 3 265 920 combos - Space
 ```
-## Ternary seed (3 digit base 5)
+## Ternary seed (3 digits base 5)
 to do
 
 ## Designer side 
