@@ -1,4 +1,6 @@
 
+![0](https://github.com/user-attachments/assets/860f8047-308e-40fe-9b4e-1aafcc5b1e06)
+
 ## Buffer 'n' Stacks
 * **Buffer** as tank.
 * **Stacks** as structured buffer.
